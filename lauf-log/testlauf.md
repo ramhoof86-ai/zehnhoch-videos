@@ -1,6 +1,6 @@
 # Testlauf 2026-12-06 (Europe/Berlin 11:12, zweiter Lauf, vom Auftraggeber ausgelöst)
 
-Modus: `testlauf: true`, `start_ab: 2026-12-07`. Es wurde nichts erzeugt, veröffentlicht oder bezahlt.
+Modus: `testlauf: true`, `start_ab: 2026-12-07`. Es wurde nichts erzeugt, veröffentlicht oder bezahlt. (Stand zu Laufbeginn)
 
 | Punkt | Ergebnis |
 |---|---|
@@ -15,4 +15,4 @@ Modus: `testlauf: true`, `start_ab: 2026-12-07`. Es wurde nichts erzeugt, veröf
 
 Hinweise:
 - `add_repo` / `register_repo_root` standen in dieser Sitzung nicht zur Verfügung; das Repository war bereits geklont. Kein Hindernis.
-- Zum Start der Produktion `state/modus.json` auf `"testlauf": false` setzen. Der erste echte Lauf veröffentlicht dann Folge 2 um 18:00 Uhr.
+- Beim Push war `state/modus.json` im Repository bereits auf Betrieb ab 2026-12-07 freigegeben (Commit 042a2fa); dieser Lauf war davor gestartet.
