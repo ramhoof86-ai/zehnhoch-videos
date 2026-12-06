@@ -1,0 +1,31 @@
+{
+ "id": "folge-02-erdgeschichte-24-stunden",
+ "sentences": [
+  {"text": "Die Erde ist viereinhalb Milliarden Jahre alt.", "sub": "Die Erde ist viereinhalb\nMilliarden Jahre alt."},
+  {"text": "Stell dir diese Zeit als einen einzigen Tag vor.", "sub": "Stell dir diese Zeit als\neinen einzigen Tag vor."},
+  {"text": "Um null Uhr entsteht die Erde.", "sub": "Um null Uhr entsteht die Erde."},
+  {"text": "Die Vielfalt der Tiere beginnt erst kurz nach einundzwanzig Uhr.", "sub": "Die Vielfalt der Tiere beginnt\nerst kurz nach einundzwanzig Uhr."},
+  {"text": "Die großen Dinosaurier sterben um dreiundzwanzig Uhr neununddreißig aus.", "sub": "Die großen Dinosaurier sterben\num dreiundzwanzig Uhr neununddreißig aus."},
+  {"text": "Und der Mensch?", "sub": "Und der Mensch?"},
+  {"text": "Der taucht rund sechs Sekunden vor Mitternacht auf.", "sub": "Der taucht rund sechs Sekunden\nvor Mitternacht auf."},
+  {"text": "Unsere ganze Geschichte dauert nur einen Atemzug.", "sub": "Unsere ganze Geschichte\ndauert nur einen Atemzug."},
+  {"text": "Folge mir für mehr Zahlen, die man nicht fühlen kann.", "sub": "Folge mir für mehr Zahlen,\ndie man nicht fühlen kann."}
+ ],
+ "scenes": [
+  {"first": 0, "type": "counter", "title": "Alter der Erde", "color": "amber", "from": 0, "to": 4.54, "decimals": 2, "unit": "Milliarden Jahre", "note": "= 1 Tag (24 Stunden)", "note_at": 1, "note_color": "teal"},
+  {"first": 2, "type": "timeline", "title": "Die Erdgeschichte als ein Tag", "color": "teal", "top": "00:00 Uhr", "bottom": "24:00 Uhr",
+   "markers": [
+    {"at": 2, "pos": 0.0, "time": "00:00", "label": "Die Erde entsteht", "color": "teal"},
+    {"at": 3, "pos": 0.8813, "time": "21:09", "label": "Vielfalt der Tiere", "color": "amber"},
+    {"at": 4, "pos": 0.9855, "time": "23:39", "label": "Große Dinosaurier sterben aus", "color": "red"}]},
+  {"first": 5, "type": "timeline", "title": "Die letzten 21 Minuten", "color": "red", "top": "23:39 Uhr", "bottom": "24:00 Uhr",
+   "markers": [
+    {"at": 5, "pos": 0.0, "time": "23:39", "label": "Dinosaurier", "color": "red"},
+    {"at": 6, "pos": 0.9955, "time": "23:59:54", "label": "Der Mensch", "color": "pink"}]},
+  {"first": 7, "type": "cards", "brand": true, "items": [
+    {"label": "Erde entsteht", "value": "00:00", "color": "teal"},
+    {"label": "Vielfalt der Tiere", "value": "21:09", "color": "amber"},
+    {"label": "Dinosaurier weg", "value": "23:39", "color": "red"},
+    {"label": "Mensch", "value": "23:59:54", "color": "pink"}]}
+ ]
+}
