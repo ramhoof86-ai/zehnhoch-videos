@@ -1,0 +1,4 @@
+{
+ "testlauf": false,
+ "hinweis": "true = Lauf pr\u00fcft nur Zugriffe (Repo, ElevenLabs, Windsor) und ver\u00f6ffentlicht nichts"
+}

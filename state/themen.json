@@ -1,0 +1,21 @@
+{
+ "regel": "Jedes Thema nur einmal. Vor der Wahl state/folgen.json und diese Liste lesen. Neue Themen müssen eine Größenordnung, einen Maßstab oder einen Vergleich erklären, der sich animieren lässt, und jede Kernzahl braucht eine Primär- oder Behördenquelle.",
+ "vorgemerkt": [
+  {
+   "thema": "Sonnenlicht ist 8 Minuten alt",
+   "idee": "Licht braucht ca. 499 Sekunden von der Sonne zur Erde; Quelle z. B. NASA/IAU-Konstanten prüfen"
+  },
+  {
+   "thema": "Der Everest im Marianengraben",
+   "idee": "Tiefe Challenger-Tief vs. Höhe Everest; Quellen NOAA/NASA/Nepal-China-Vermessung prüfen"
+  },
+  {
+   "thema": "Papier 42-mal falten bis zum Mond",
+   "idee": "Verdopplung; Dicke 0,1 mm, Entfernung Mond; Quellen prüfen"
+  }
+ ],
+ "verbraucht": [
+  "1 Million vs. 1 Milliarde Sekunden",
+  "Erdgeschichte als 24-Stunden-Tag"
+ ]
+}

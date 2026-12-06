@@ -1,0 +1,37 @@
+{
+  "profil_version": 1,
+  "gewaehlt_am": "2026-12-06",
+  "auswahl": "B (Version 2) ohne Änderungen",
+  "anbieter": "ElevenLabs (über den verbundenen Connector)",
+  "stimme": {
+    "name": "Chris - Erzählstimme - Sanft",
+    "voice_id": "V0F28cOOP3tX9DJ9XoxM",
+    "kategorie": "professional (Library-Stimme)",
+    "beschreibung": "Männlich, Anfang 30, natürlich, klar, sympathisch, mittleres Tempo, warm und ruhig",
+    "sprache": "de",
+    "akzent": "de-standard"
+  },
+  "modell": "eleven_v4",
+  "referenzprobe": {
+    "flow_id": "YUwPfNlXHHaiERKgTHpO",
+    "node_id": "2CgfUoBI4Bi6VuhWlNkV",
+    "generation_id": "o8c54Uq0yWYK5Mqsx2Rm",
+    "regieanweisungen": "[alert, curious, lively] am Anfang, [short pause] vor dem kurzen Satz, [genuinely curious] vor der Schlussfrage"
+  },
+  "unterstuetzte_einstellungen": {
+    "hinweis": "Über den Connector-Aufruf creative_generate_speech sind nur model_id, voice_id, prompt und generations_count einstellbar. Tempo, Stabilität und Ähnlichkeit sind dort nicht als Parameter verfügbar. Betonung und Pausen laufen über Audio-Tags im Text.",
+    "audio_tags_in_der_probe_genutzt": ["[alert, curious, lively]", "[short pause]", "[genuinely curious]"],
+    "generations_count_im_produktionslauf": 1
+  },
+  "aussprachehinweise": {
+    "status": "Startregeln, noch nicht gegen die Aufnahme geprüft",
+    "regeln": [
+      "Zahlen im Sprechtext ausschreiben, zum Beispiel 'elfeinhalb Tage' statt '11,5 Tage'",
+      "Abkürzungen ausschreiben oder lautlich schreiben",
+      "Fremde Namen bei Bedarf in Lautschrift im Sprechtext notieren; die Untertitel behalten die normale Schreibweise",
+      "Nach jeder Aufnahme per Transkription gegenprüfen und bei Abweichung neu aufnehmen"
+    ],
+    "woerterbuch": {}
+  },
+  "ausfall_regel": "Wenn die Stimme nicht mehr verfügbar ist oder die Aufnahme fehlschlägt: Veröffentlichung pausieren und den Nutzer informieren. Nicht automatisch auf eine andere Stimme wechseln."
+}

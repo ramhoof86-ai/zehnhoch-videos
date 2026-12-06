@@ -1,0 +1,38 @@
+{
+ "kanal": {
+  "name": "Zehnhoch",
+  "youtube_konto_windsor": "160236",
+  "reihe": "Zahlen, die man nicht fühlen kann"
+ },
+ "folgen": [
+  {
+   "nr": 1,
+   "thema": "1 Million vs. 1 Milliarde Sekunden",
+   "titel": "1 Million vs. 1 Milliarde Sekunden: So groß ist der Unterschied #Shorts",
+   "status": "oeffentlich",
+   "video_id": "d8yr5AZW0Y8",
+   "link": "https://www.youtube.com/watch?v=d8yr5AZW0Y8",
+   "datum": "2026-12-06",
+   "quellen": [
+    "https://doi.org/10.1351/goldbook.Y06723",
+    "https://www.britannica.com/science/large-number",
+    "https://mathworld.wolfram.com/Billion.html"
+   ]
+  },
+  {
+   "nr": 2,
+   "thema": "Erdgeschichte als 24-Stunden-Tag",
+   "titel": "Die Erdgeschichte als ein Tag: Wann kommt der Mensch? #Shorts",
+   "status": "bereit_privat",
+   "video_id": "ZO2khZaibH4",
+   "link": "https://www.youtube.com/watch?v=ZO2khZaibH4",
+   "datum": null,
+   "quellen": [
+    "https://pubs.usgs.gov/gip/geotime/age.html",
+    "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf",
+    "https://doi.org/10.1038/nature22336"
+   ],
+   "hinweis": "Privat hochgeladen am 2026-12-06 als Test der Audioübergabe. Der erste geplante Lauf veröffentlicht diese Folge (update_video_details privacy_status public)."
+  }
+ ]
+}
