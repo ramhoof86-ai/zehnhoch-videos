@@ -1,4 +1,5 @@
 {
- "testlauf": false,
- "hinweis": "true = Lauf pr\u00fcft nur Zugriffe (Repo, ElevenLabs, Windsor) und ver\u00f6ffentlicht nichts"
+ "testlauf": true,
+ "hinweis": "true = Lauf pr\u00fcft nur Zugriffe (Repo, ElevenLabs, Windsor) und ver\u00f6ffentlicht nichts",
+ "start_ab": "2026-12-07"
 }
