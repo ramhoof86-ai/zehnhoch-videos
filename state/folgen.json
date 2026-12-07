@@ -23,16 +23,15 @@
    "nr": 2,
    "thema": "Erdgeschichte als 24-Stunden-Tag",
    "titel": "Die Erdgeschichte als ein Tag: Wann kommt der Mensch? #Shorts",
-   "status": "bereit_privat",
+   "status": "oeffentlich",
    "video_id": "ZO2khZaibH4",
    "link": "https://www.youtube.com/watch?v=ZO2khZaibH4",
-   "datum": null,
+   "datum": "2026-12-07",
    "quellen": [
     "https://pubs.usgs.gov/gip/geotime/age.html",
     "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf",
     "https://doi.org/10.1038/nature22336"
-   ],
-   "hinweis": "Privat hochgeladen am 2026-12-06 als Test der Audioübergabe. Der erste geplante Lauf veröffentlicht diese Folge (update_video_details privacy_status public)."
+   ]
   }
  ]
 }
