@@ -1,28 +1,117 @@
 {
  "id": "folge-03-sonnenlicht-acht-minuten",
  "sentences": [
-  {"text": "Wie alt ist das Sonnenlicht, wenn es bei uns ankommt?", "sub": "Wie alt ist das Sonnenlicht,\nwenn es bei uns ankommt?"},
-  {"text": "Die Sonne ist rund hundertfünfzig Millionen Kilometer entfernt.", "sub": "Die Sonne ist rund 150 Millionen\nKilometer entfernt."},
-  {"text": "Licht schafft fast dreihunderttausend Kilometer in jeder Sekunde.", "sub": "Licht schafft fast 300.000\nKilometer in jeder Sekunde."},
-  {"text": "Trotzdem ist das Licht, das du gerade siehst, acht Minuten und neunzehn Sekunden alt.", "sub": "Trotzdem ist es 8 Minuten\nund 19 Sekunden alt."},
-  {"text": "Würde die Sonne jetzt erlöschen, bliebe es für uns noch gut acht Minuten hell.", "sub": "Würde die Sonne jetzt erlöschen,\nbliebe es noch gut 8 Minuten hell."},
-  {"text": "Du siehst die Sonne also nie, wie sie jetzt ist.", "sub": "Du siehst die Sonne nie,\nwie sie jetzt ist."},
-  {"text": "Sondern immer so, wie sie vor gut acht Minuten war.", "sub": "Sondern so, wie sie vor\ngut 8 Minuten war."},
-  {"text": "Folge mir für mehr Zahlen, die man nicht fühlen kann.", "sub": "Folge mir für mehr Zahlen,\ndie man nicht fühlen kann."}
+  {
+   "text": "Wie alt ist das Sonnenlicht, wenn es bei uns ankommt?",
+   "sub": "Wie alt ist das Sonnenlicht,\nwenn es bei uns ankommt?"
+  },
+  {
+   "text": "Die Sonne ist rund hundertfünfzig Millionen Kilometer entfernt.",
+   "sub": "Die Sonne ist rund 150 Mio.\nKilometer entfernt."
+  },
+  {
+   "text": "Licht schafft fast dreihunderttausend Kilometer in jeder Sekunde.",
+   "sub": "Licht schafft fast 300.000\nKilometer in jeder Sekunde."
+  },
+  {
+   "text": "Trotzdem ist das Licht, das du gerade siehst, acht Minuten und neunzehn Sekunden alt.",
+   "sub": "Trotzdem ist es 8 Minuten\nund 19 Sekunden alt."
+  },
+  {
+   "text": "Würde die Sonne jetzt erlöschen, bliebe es für uns noch gut acht Minuten hell.",
+   "sub": "Würde die Sonne erlöschen,\nwäre es noch 8 Min. hell."
+  },
+  {
+   "text": "Du siehst die Sonne also nie, wie sie jetzt ist.",
+   "sub": "Du siehst die Sonne nie,\nwie sie jetzt ist."
+  },
+  {
+   "text": "Sondern immer so, wie sie vor gut acht Minuten war.",
+   "sub": "Sondern so, wie sie vor\ngut 8 Minuten war."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen, die man nicht fühlen kann.",
+   "sub": "Folge mir für mehr Zahlen,\ndie man nicht fühlen kann."
+  }
  ],
  "scenes": [
-  {"first": 0, "type": "counter", "title": "Abstand Sonne bis Erde", "color": "amber", "from": 0, "to": 150, "decimals": 0, "unit": "Millionen Kilometer"},
-  {"first": 2, "type": "timeline", "title": "Der Weg des Lichts", "color": "amber", "top": "Sonne", "bottom": "Erde",
+  {
+   "first": 0,
+   "type": "counter",
+   "title": "Abstand Sonne bis Erde",
+   "color": "amber",
+   "from": 0,
+   "to": 150,
+   "decimals": 0,
+   "unit": "Millionen Kilometer"
+  },
+  {
+   "first": 2,
+   "type": "timeline",
+   "title": "Der Weg des Lichts",
+   "color": "amber",
+   "top": "Sonne",
+   "bottom": "Erde",
    "markers": [
-    {"at": 2, "pos": 0.0, "time": "0 s", "label": "Licht verlässt die Sonne", "color": "amber"},
-    {"at": 3, "pos": 1.0, "time": "8 min 19 s", "label": "Licht erreicht die Erde", "color": "teal"}]},
-  {"first": 4, "type": "cards", "brand": false, "items": [
-    {"label": "Sonne erlischt", "value": "jetzt", "color": "red"},
-    {"label": "Bei uns noch hell", "value": "8 min 19 s", "color": "amber"},
-    {"label": "Wir sehen sie so wie vor", "value": "8 min 19 s", "color": "teal"}]},
-  {"first": 7, "type": "cards", "brand": true, "items": [
-    {"label": "Abstand", "value": "150 Mio. km", "color": "amber"},
-    {"label": "Lichtgeschwindigkeit", "value": "299.792 km/s", "color": "teal"},
-    {"label": "Reisezeit", "value": "8 min 19 s", "color": "pink"}]}
+    {
+     "at": 2,
+     "pos": 0.0,
+     "time": "0 s",
+     "label": "Licht verlässt die Sonne",
+     "color": "amber"
+    },
+    {
+     "at": 3,
+     "pos": 1.0,
+     "time": "8 min 19 s",
+     "label": "Licht erreicht die Erde",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Sonne erlischt",
+     "value": "jetzt",
+     "color": "red"
+    },
+    {
+     "label": "Bei uns noch hell",
+     "value": "8 min 19 s",
+     "color": "amber"
+    },
+    {
+     "label": "Bild so alt",
+     "value": "8 min 19 s",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "type": "cards",
+   "brand": true,
+   "items": [
+    {
+     "label": "Abstand",
+     "value": "150 Mio. km",
+     "color": "amber"
+    },
+    {
+     "label": "Lichttempo",
+     "value": "299.792 km/s",
+     "color": "teal"
+    },
+    {
+     "label": "Reisezeit",
+     "value": "8 min 19 s",
+     "color": "pink"
+    }
+   ]
+  }
  ]
 }
