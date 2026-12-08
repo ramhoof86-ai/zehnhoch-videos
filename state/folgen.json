@@ -32,6 +32,19 @@
     "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf",
     "https://doi.org/10.1038/nature22336"
    ]
+  },
+  {
+   "nr": 3,
+   "thema": "Sonnenlicht ist 8 Minuten alt",
+   "titel": null,
+   "status": "in_arbeit",
+   "video_id": null,
+   "link": null,
+   "datum": null,
+   "quellen": [
+    "https://syrte.obspm.fr/IAU_resolutions/Res_IAU2012_B2.pdf",
+    "https://www.bipm.org/en/measurement-units/si-defining-constants"
+   ]
   }
  ]
 }
