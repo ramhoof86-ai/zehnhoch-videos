@@ -57,7 +57,8 @@ def _arm(layer, d, x0, y0, u, i, t):
                 d.ellipse((cx_ - rr, cy_ - rr, cx_ + rr, cy_ + rr), fill=SUCK + (255,))
     return pts
 
-def draw_okto(img, cx, cy, size, mood="calm", t=0.0):
+def okto_sprite(size, mood="calm", t=0.0):
+    """liefert Okto als RGBA-Bild (Breite 2.5*size, Hoehe 2*size); Kopfmitte bei 37 % der Hoehe"""
     n = int(size * 2.5); nh = int(size * 2.0); W, H = n * S, nh * S
     u = size * S / 100.0; ox, oy = W / 2, H * 0.37
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
@@ -99,7 +100,8 @@ def _arm(layer, d, x0, y0, u, i, t):
                 d.ellipse((cx_ - rr, cy_ - rr, cx_ + rr, cy_ + rr), fill=SUCK + (255,))
     return pts
 
-def draw_okto(img, cx, cy, size, mood="calm", t=0.0):
+def okto_sprite(size, mood="calm", t=0.0):
+    """liefert Okto als RGBA-Bild (Breite 2.5*size, Hoehe 2*size); Kopfmitte bei 37 % der Hoehe"""
     n = int(size * 2.5); nh = int(size * 2.0); W, H = n * S, nh * S
     u = size * S / 100.0; ox, oy = W / 2, H * 0.37
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
@@ -165,7 +167,10 @@ def draw_okto(img, cx, cy, size, mood="calm", t=0.0):
         ld.ellipse((ex - w_ - u, ey - h_ - u, ex + w_ + u, ey + h_ + u), fill=255); ld.rectangle((0, cut, W, H), fill=0)
         layer.paste(Image.new("RGBA", (W, H), (150, 46, 92, 255)), (0, 0), lm)
         d.line((ex - w_, cut, ex + w_, cut), fill=(92, 26, 70, 255), width=int(1.2 * u))
-    sm = layer.resize((n, nh), Image.LANCZOS)
+    return layer.resize((n, nh), Image.LANCZOS)
+
+def draw_okto(img, cx, cy, size, mood="calm", t=0.0):
+    sm = okto_sprite(size, mood, t); n, nh = sm.size
     img.paste(sm, (int(cx - n / 2), int(cy - nh * 0.37)), sm)
 
 if __name__ == "__main__":

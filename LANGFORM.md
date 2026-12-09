@@ -16,6 +16,12 @@ Okto, ein vereinfacht-realistischer Oktopus (Farbverlauf Violett bis Koralle, wa
 ## Erstes Thema (Vorschlag)
 "Zehnhoch: eine Reise durch 27 Zehnerpotenzen" (vom Atomkern bis zum sichtbaren Universum), Kapitel: 10^-15 Atomkern, 10^-10 Atom, 10^-6 Zelle, 10^0 Mensch, 10^7 Erde, 10^11 Sonnensystem, 10^21 Milchstraße, 10^26 sichtbares Universum. Jede Größe vor der Produktion mit Primärquelle belegen.
 
-## Stand
-- Okto gezeichnet (Vorschau: maskottchen/okto-vorschau.png).
-- Noch zu bauen: tools/render_long.py (Querformat, Okto-Szenen, Kapitelkarten), Zeitplan (wöchentliche Aufgabe), erste Produktion nach Freigabe des Auftraggebers.
+## Technik (Stand 2026-12-09)
+- Okto: `tools/maskottchen.py` (vom Auftraggeber freigegeben). Renderer: `tools/render_long.py` (getestet mit Testton, 1920x1080, 24 fps, Szenen hook, scale, counter, bars, cards, outro, Okto-Stimmungen calm/alert/focus pro Szene oder Satz).
+- Episodenformat wie bei den Shorts (`sentences` mit `text`, `sub`, optional `mood`; `scenes` mit `first`, `type`, `chapter`). Exponenten in Texten als Unicode (10⁻¹⁵ m), im Typ `scale` und `hook` zeichnet der Renderer sie selbst.
+- Renderzeit (Test, 2 Kerne): ca. 0,75 s je Videosekunde. Im ElevenLabs-Flow ist die Laufzeit je Sandbox-Knoten auf 180 s begrenzt, deshalb das Video in Teilen rendern: `--from SEK --to SEK` (ca. 150 s Video je Lauf, size large, Workers 4), danach die Teile mit `ffmpeg -f concat -c copy` in einem eigenen Knoten verbinden. Ton, Wortzeiten und Episodendatei sind in jedem Teil dieselben.
+- Sprechtext Langformat: Zahlen ausgeschrieben (wie bei den Shorts), 900 bis 1.100 Wörter, Wortzahl je Satz muss mit `text` übereinstimmen.
+
+## Offen
+- Wöchentliche Aufgabe (Zeitplan) und erste Produktion: erst nach Freigabe der Credit-Kosten (ca. 6.000 bis 8.000) und des Themas durch den Auftraggeber.
+- Thumbnail als Datei bereitstellen (Auftraggeber lädt es im Studio hoch).
