@@ -1,0 +1,122 @@
+{
+ "id": "folge-04-eine-billion-sekunden",
+ "sentences": [
+  {
+   "text": "Eine Billion Sekunden sind über einunddreißigtausend Jahre.",
+   "sub": "Eine Billion Sekunden sind\nüber 31.000 Jahre."
+  },
+  {
+   "text": "Ein Jahr hat gut einunddreißig Millionen Sekunden.",
+   "sub": "Ein Jahr hat gut\n31 Millionen Sekunden."
+  },
+  {
+   "text": "Eine Million Sekunden sind nur rund elfeinhalb Tage.",
+   "sub": "Eine Million Sekunden sind\nnur rund 11,5 Tage."
+  },
+  {
+   "text": "Eine Milliarde Sekunden sind über einunddreißig Jahre.",
+   "sub": "Eine Milliarde Sekunden sind\nüber 31 Jahre."
+  },
+  {
+   "text": "Jeder Schritt ist tausendmal größer als der davor.",
+   "sub": "Jeder Schritt ist\ntausendmal größer."
+  },
+  {
+   "text": "Vor einer Billion Sekunden gab es weder Ackerbau noch Schrift.",
+   "sub": "Vor einer Billion Sekunden gab es\nweder Ackerbau noch Schrift."
+  },
+  {
+   "text": "Darum sind eine Billion Sekunden über einunddreißigtausend Jahre.",
+   "sub": "Darum sind eine Billion Sekunden\nüber 31.000 Jahre."
+  },
+  {
+   "text": "Was schätzt du, wie viele Jahre eine Billion Minuten sind?",
+   "sub": "Was schätzt du: Wie viele Jahre\nsind eine Billion Minuten?"
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "title": "Eine Billion Sekunden",
+   "color": "amber",
+   "from": 0,
+   "to": 31688,
+   "decimals": 0,
+   "unit": "Jahre",
+   "note": "1 Jahr = 31.557.600 s",
+   "note_at": 1,
+   "note_color": "teal"
+  },
+  {
+   "first": 2,
+   "type": "bars",
+   "title": "Immer mal tausend",
+   "color": "teal",
+   "note": "Jeder Schritt: mal 1.000 (nicht maßstabsgetreu)",
+   "note_at": 4,
+   "items": [
+    {
+     "at": 2,
+     "label": "1 Million Sekunden",
+     "value": 0.06,
+     "text": "rund 11,5 Tage",
+     "color": "teal"
+    },
+    {
+     "at": 3,
+     "label": "1 Milliarde Sekunden",
+     "value": 0.4,
+     "text": "über 31 Jahre",
+     "color": "amber"
+    },
+    {
+     "at": 3,
+     "label": "1 Billion Sekunden",
+     "value": 1.0,
+     "text": "über 31.000 Jahre",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Vor 1 Billion s",
+     "value": "kein Ackerbau",
+     "color": "amber"
+    },
+    {
+     "label": "Vor 1 Billion s",
+     "value": "keine Schrift",
+     "color": "teal"
+    },
+    {
+     "label": "Zeitraum",
+     "value": "31.688 Jahre",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "type": "cards",
+   "brand": true,
+   "items": [
+    {
+     "label": "Deine Schätzung?",
+     "value": "Ab in die Kommentare",
+     "color": "amber"
+    },
+    {
+     "label": "1 Billion Minuten",
+     "value": "???",
+     "color": "pink"
+    }
+   ]
+  }
+ ]
+}
