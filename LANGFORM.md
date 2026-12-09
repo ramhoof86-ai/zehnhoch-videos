@@ -4,7 +4,7 @@ Ziel: öffentliche Sehstunden für das YPP (Shorts-Feed-Stunden zählen nicht, s
 Der Auftraggeber gibt jedes Langvideo wie die Shorts selbst frei (Lauf lädt privat hoch, veröffentlicht nie selbst).
 
 ## Maskottchen
-Okto, ein rosa Oktopus mit "10" auf dem Kopf (eigene Figur, per Code gezeichnet: `tools/maskottchen.py`, Stimmungen happy, surprised, thinking). Er führt durch das Video und erscheint kurz am Ende der Shorts (Karte mit Okto statt nur Schrift, ab Folge 4 optional).
+Okto, ein Oktopus mit Farbverlauf (Violett bis Koralle) und leuchtender "10" auf dem Mantel (eigene Figur, per Code gezeichnet: `tools/maskottchen.py`, Stimmungen happy, surprised, thinking). Er führt durch das Video und erscheint kurz am Ende der Shorts (Karte mit Okto statt nur Schrift, ab Folge 4 optional).
 
 ## Format
 - 16:9, 1920x1080, 6 bis 8 Minuten gesprochen (ca. 900 bis 1.100 Wörter), gleiche Stimme laut state/stimmprofil.json, Modell eleven_v4.
