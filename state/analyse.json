@@ -1,0 +1,42 @@
+{
+ "stand": "2026-12-09",
+ "quelle": "YouTube Studio (Screenshot Auftraggeber) und Windsor",
+ "folgen": [
+  {
+   "nr": 1,
+   "aufrufe_studio": 2144,
+   "windsor": {
+    "aufrufe": 1907,
+    "engaged_views": 968,
+    "avg_view_pct": 100.3,
+    "likes": 21,
+    "kommentare": 0,
+    "teilen": 0,
+    "abos": 1,
+    "shorts_feed_anteil": 0.93
+   }
+  },
+  {
+   "nr": 2,
+   "aufrufe_studio": 1140
+  },
+  {
+   "nr": 3,
+   "aufrufe_studio": 468
+  }
+ ],
+ "kanal_28_tage": {
+  "bis_zum_ende_gesehen": 0.445,
+  "weggewischt": 0.555
+ },
+ "tests": [
+  {
+   "folge": 4,
+   "schluss": "Schleife + Kommentarfrage, ohne Folge-mir"
+  },
+  {
+   "folge": 5,
+   "schluss": "Schleife + kurzes Folge-mir"
+  }
+ ]
+}

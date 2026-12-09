@@ -8,6 +8,30 @@
   {
    "thema": "Papier 42-mal falten bis zum Mond",
    "idee": "Verdopplung; Dicke 0,1 mm, Entfernung Mond; Quellen prüfen"
+  },
+  {
+   "thema": "Eine Billion Sekunden",
+   "idee": "Hook: über dreißigtausend Jahre; Rechnung 10^12 s / 31.557.600 s; Quelle Jahreslänge IAU/BIPM prüfen"
+  },
+  {
+   "thema": "Zellen im Körper",
+   "idee": "Hook: rund dreißig Billionen Zellen; Quelle Sender/Fuchs/Milo 2016 (PLOS Biology) prüfen"
+  },
+  {
+   "thema": "Herzschläge im Leben",
+   "idee": "Hook: rund zweieinhalb Milliarden Schläge; Quelle Herzfrequenz/Lebenserwartung (WHO/Destatis) prüfen und selbst rechnen"
+  },
+  {
+   "thema": "Reiskörner auf dem Schachbrett",
+   "idee": "Hook: 2^64 minus 1 Körner; reine Rechnung, Masse je Korn per Quelle prüfen"
+  },
+  {
+   "thema": "Das Licht der Nachbarsterne",
+   "idee": "Hook: Proxima Centauri 4,2 Lichtjahre; Quelle NASA/ESA prüfen"
+  },
+  {
+   "thema": "Atome im Wassertropfen",
+   "idee": "Hook: Zahl Wassermoleküle je Tropfen; Avogadro-Konstante BIPM, Tropfenmasse als Annahme kennzeichnen"
   }
  ],
  "verbraucht": [

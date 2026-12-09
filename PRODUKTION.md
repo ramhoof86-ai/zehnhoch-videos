@@ -5,6 +5,8 @@ Jeder Lauf ist eine neue Sitzung ohne Gedächtnis. Alles Dauerhafte steht in die
 (ramhoof86-ai/zehnhoch-videos): `state/folgen.json`, `state/themen.json`, `state/stimmprofil.json`,
 `state/modus.json`, `tools/render.py`, `episodes/`, `lauf-log/`.
 
+**Wachstumsregeln (Hook, Schleife, Schluss-Test, Analyse jeden Lauf): siehe `WACHSTUM.md`; sie gelten ab Folge 4 und gehen dem Satz zum letzten "Folge mir"-Satz unten vor.**
+
 ## Harte Regeln
 - Stimme: nur die Stimme aus `state/stimmprofil.json` (voice_id V0F28cOOP3tX9DJ9XoxM, Modell eleven_v4, eine Aufnahme `generations_count 1`). Bei Ausfall der Stimme oder des Modells: NICHT veröffentlichen, NICHT auf eine andere Stimme wechseln, Grund in `lauf-log/` eintragen, Lauf beenden.
 - **Freigabe (ab 2026-12-07):** Der Lauf veröffentlicht NIE selbst. Er lädt die Folge bis spätestens 16:50 Uhr Europe/Berlin PRIVAT hoch; der Auftraggeber sieht sie an und gibt sie selbst für 17:00 Uhr frei (Veröffentlichungszeit ab 2026-12-08 immer 17:00 Uhr). Eine `bereit_privat`-Folge wird nie vom Lauf auf öffentlich gestellt.
