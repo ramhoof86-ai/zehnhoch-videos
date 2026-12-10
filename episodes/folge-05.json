@@ -1,0 +1,147 @@
+{
+ "id": "folge-05-papier-42-mal-falten",
+ "sentences": [
+  {
+   "text": "Ein Blatt Papier, zweiundvierzigmal gefaltet, reicht bis zum Mond.",
+   "sub": "Ein Blatt Papier, 42-mal gefaltet,\nreicht bis zum Mond."
+  },
+  {
+   "text": "Das Papier ist angenommen ein Zehntel Millimeter dick.",
+   "sub": "Angenommen: Das Papier ist\n0,1 Millimeter dick."
+  },
+  {
+   "text": "Jede Faltung verdoppelt die Dicke.",
+   "sub": "Jede Faltung\nverdoppelt die Dicke."
+  },
+  {
+   "text": "Nach zehn Faltungen ist er gut zehn Zentimeter hoch.",
+   "sub": "Nach 10 Faltungen:\ngut 10 Zentimeter."
+  },
+  {
+   "text": "Nach dreißig Faltungen ist er über hundert Kilometer hoch.",
+   "sub": "Nach 30 Faltungen:\nüber 100 Kilometer."
+  },
+  {
+   "text": "Nach einundvierzig Faltungen fehlt noch ein Stück.",
+   "sub": "Nach 41 Faltungen\nfehlt noch ein Stück."
+  },
+  {
+   "text": "Die zweiundvierzigste Faltung bringt ihn auf rund vierhundertvierzigtausend Kilometer.",
+   "sub": "Die 42. Faltung:\nrund 440.000 Kilometer."
+  },
+  {
+   "text": "Der Mond ist im Schnitt nur dreihundertvierundachtzigtausend Kilometer entfernt.",
+   "sub": "Der Mond ist im Schnitt nur\n384.000 Kilometer entfernt."
+  },
+  {
+   "text": "Darum reicht ein Blatt, zweiundvierzigmal gefaltet, bis zum Mond.",
+   "sub": "Darum reicht ein Blatt,\n42-mal gefaltet, bis zum Mond."
+  },
+  {
+   "text": "Was schätzt du, wie hoch wären dreiundvierzig Faltungen?",
+   "sub": "Was schätzt du: Wie hoch\nwären 43 Faltungen?"
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "title": "Faltungen",
+   "color": "amber",
+   "from": 0,
+   "to": 42,
+   "decimals": 0,
+   "unit": "Faltungen",
+   "note": "Dicke 0,1 mm (Annahme), jede Faltung mal 2",
+   "note_at": 1,
+   "note_color": "teal"
+  },
+  {
+   "first": 3,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "10 Faltungen",
+     "value": "gut 10 cm",
+     "color": "teal"
+    },
+    {
+     "label": "30 Faltungen",
+     "value": "über 100 km",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "type": "bars",
+   "title": "Der Stapel und der Mond",
+   "color": "teal",
+   "note": "nicht maßstabsgetreu",
+   "note_at": 5,
+   "items": [
+    {
+     "at": 5,
+     "label": "41 Faltungen",
+     "value": 0.5,
+     "text": "rund 220.000 km",
+     "color": "amber"
+    },
+    {
+     "at": 6,
+     "label": "42 Faltungen",
+     "value": 1.0,
+     "text": "rund 440.000 km",
+     "color": "pink"
+    },
+    {
+     "at": 7,
+     "label": "Mond (Schnitt)",
+     "value": 0.87,
+     "text": "384.400 km",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Papier",
+     "value": "0,1 mm",
+     "color": "teal"
+    },
+    {
+     "label": "42 Faltungen",
+     "value": "440.000 km",
+     "color": "pink"
+    },
+    {
+     "label": "Mond",
+     "value": "384.400 km",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "type": "cards",
+   "brand": true,
+   "items": [
+    {
+     "label": "Deine Schätzung?",
+     "value": "Ab in die Kommentare",
+     "color": "amber"
+    },
+    {
+     "label": "43 Faltungen",
+     "value": "???",
+     "color": "pink"
+    }
+   ]
+  }
+ ]
+}
