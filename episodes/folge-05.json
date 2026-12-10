@@ -3,11 +3,11 @@
  "sentences": [
   {
    "text": "Ein Blatt Papier, zweiundvierzigmal gefaltet, reicht bis zum Mond.",
-   "sub": "Ein Blatt Papier, 42-mal gefaltet,\nreicht bis zum Mond."
+   "sub": "Ein Blatt Papier, 42-mal\ngefaltet, reicht zum Mond."
   },
   {
    "text": "Das Papier ist angenommen ein Zehntel Millimeter dick.",
-   "sub": "Angenommen: Das Papier ist\n0,1 Millimeter dick."
+   "sub": "Angenommen ist das Papier\n0,1 mm dick."
   },
   {
    "text": "Jede Faltung verdoppelt die Dicke.",
@@ -31,11 +31,11 @@
   },
   {
    "text": "Der Mond ist im Schnitt nur dreihundertvierundachtzigtausend Kilometer entfernt.",
-   "sub": "Der Mond ist im Schnitt nur\n384.000 Kilometer entfernt."
+   "sub": "Der Mond ist im Schnitt\nnur 384.400 km entfernt."
   },
   {
    "text": "Darum reicht ein Blatt, zweiundvierzigmal gefaltet, bis zum Mond.",
-   "sub": "Darum reicht ein Blatt,\n42-mal gefaltet, bis zum Mond."
+   "sub": "Darum reicht ein Blatt,\n42-mal gefaltet, zum Mond."
   },
   {
    "text": "Was schätzt du, wie hoch wären dreiundvierzig Faltungen?",
@@ -52,7 +52,7 @@
    "to": 42,
    "decimals": 0,
    "unit": "Faltungen",
-   "note": "Dicke 0,1 mm (Annahme), jede Faltung mal 2",
+   "note": "Papier: 0,1 mm",
    "note_at": 1,
    "note_color": "teal"
   },
@@ -132,8 +132,8 @@
    "brand": true,
    "items": [
     {
-     "label": "Deine Schätzung?",
-     "value": "Ab in die Kommentare",
+     "label": "Dein Tipp?",
+     "value": "Kommentare",
      "color": "amber"
     },
     {
