@@ -63,13 +63,14 @@
    "nr": 5,
    "thema": "Papier 42-mal falten bis zum Mond",
    "titel": "42-mal gefaltet: Wie hoch wird ein Blatt Papier? #Shorts",
-   "status": "bereit_privat_ungeprueft",
-   "video_id": "OngUugX-ZtA",
-   "link": "https://www.youtube.com/watch?v=OngUugX-ZtA",
+   "status": "video_geloescht_upload_ausstehend",
+   "video_id": null,
+   "link": null,
    "datum": null,
    "quellen": [
     "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
-   ]
+   ],
+   "hinweis": "Erste Fassung OngUugX-ZtA vom Auftraggeber geloescht (Layout). Neue Fassung gerendert (ElevenLabs-Flow riRQVQaUXCFp9Y8pKFQn, Sandbox-Knoten sGMeicwFh7GL223kYhPt, Aufnahme vorhanden, nicht neu erzeugen). Upload scheiterte: Windsor-Limit 1 Upload/Tag erreicht; Reset 00:00 Pacific = 09:00 Berlin am Folgetag. Vor dem Upload Knoten neu rendern (content_url laeuft ab), privat hochladen."
   }
  ]
 }
