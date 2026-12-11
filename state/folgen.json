@@ -77,9 +77,9 @@
    "format": "lang",
    "thema": "Zehnhoch: eine Reise durch die Zehnerpotenzen (Proton bis Universum)",
    "titel": "Vom Proton bis zum Universum: 42 Zehnerpotenzen",
-   "status": "upload_gestartet",
-   "video_id": null,
-   "link": null,
+   "status": "bereit_privat",
+   "video_id": "bpL-SrM4lYc",
+   "link": "https://www.youtube.com/watch?v=bpL-SrM4lYc",
    "datum": null,
    "quellen": [
     "https://arxiv.org/abs/2409.03787",
@@ -89,7 +89,8 @@
     "https://syrte.obspm.fr/IAU_resolutions/Res_IAU2012_B2.pdf",
     "https://imagine.gsfc.nasa.gov/features/cosmic/milkyway_info.html",
     "https://www.britannica.com/topic/observable-universe"
-   ]
+   ],
+   "dauer": "4:21"
   }
  ]
 }

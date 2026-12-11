@@ -2,10 +2,6 @@
  "regel": "Jedes Thema nur einmal. Vorab Quellen je Zahl, Dauer 5 bis 6 Minuten solange das Credit-Budget knapp ist.",
  "vorgemerkt": [
   {
-   "thema": "Zehnhoch: eine Reise durch 27 Zehnerpotenzen",
-   "idee": "Vom Atomkern (10^-15 m) bis zum sichtbaren Universum (10^26 m); Kapitel: Das Kleinste, Zellen und Menschen, Erde und Sonnensystem, Sterne und Galaxien, Das ganze Universum. Quellen: NIST/CODATA, IAU/BIPM, NASA, ESA prüfen"
-  },
-  {
    "thema": "Eine Million bis eine Billion: Zahlen, die man nicht fühlen kann",
    "idee": "Sekunden, Euro-Stapel, Schritte; jede Größe mit Quelle und Rechnung"
   },
@@ -18,5 +14,11 @@
    "idee": "Entfernungen auf ein Fußballfeld oder eine Stadt skaliert; NASA/JPL-Werte prüfen"
   }
  ],
- "verbraucht": []
+ "verbraucht": [
+  {
+   "thema": "Zehnhoch: eine Reise durch 27 Zehnerpotenzen",
+   "idee": "Vom Atomkern (10^-15 m) bis zum sichtbaren Universum (10^26 m); Kapitel: Das Kleinste, Zellen und Menschen, Erde und Sonnensystem, Sterne und Galaxien, Das ganze Universum. Quellen: NIST/CODATA, IAU/BIPM, NASA, ESA prüfen",
+   "hinweis": "Umgesetzt als Langvideo 1 (Proton bis Universum, 42 Zehnerpotenzen) mit Mond-Abstecher"
+  }
+ ]
 }
