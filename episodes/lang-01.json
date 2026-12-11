@@ -1,0 +1,466 @@
+{
+ "id": "lang-01-zehnerpotenzen",
+ "title": "Vom Proton bis zum Universum: 42 Zehnerpotenzen",
+ "sentences": [
+  {
+   "text": "Zwischen Proton und Universum liegen zweiundvierzig Zehnerpotenzen.",
+   "sub": "Zwischen Proton und Universum:\n42 Zehnerpotenzen",
+   "mood": "alert"
+  },
+  {
+   "text": "Ich bin Okto, und ich zeige dir den ganzen Weg.",
+   "sub": "Ich bin Okto und zeige\ndir den ganzen Weg.",
+   "mood": "calm"
+  },
+  {
+   "text": "Eine Zehnerpotenz heißt: zehnmal größer als die Stufe davor.",
+   "sub": "Eine Zehnerpotenz:\nzehnmal größer als davor."
+  },
+  {
+   "text": "Zehn hoch zwei sind hundert, zehn hoch drei tausend, zehn hoch sechs eine Million.",
+   "sub": "10² = 100, 10³ = 1.000,\n10⁶ = 1.000.000"
+  },
+  {
+   "text": "Wir besuchen fünf Stationen und rechnen alles nach, damit du nichts glauben musst.",
+   "sub": "5 Stationen,\nalles nachgerechnet"
+  },
+  {
+   "text": "Die Quellen stehen in der Beschreibung.",
+   "sub": "Quellen: in der\nBeschreibung"
+  },
+  {
+   "text": "Wir starten ganz unten, beim Proton.",
+   "sub": "Wir starten ganz unten:\nbeim Proton.",
+   "mood": "focus"
+  },
+  {
+   "text": "Kapitel eins: das Proton, der Kern eines Wasserstoffatoms.",
+   "sub": "Kapitel 1: das Proton,\nKern des Wasserstoffs"
+  },
+  {
+   "text": "Sein Radius beträgt rund null Komma acht vier Femtometer.",
+   "sub": "Radius: rund\n0,84 Femtometer"
+  },
+  {
+   "text": "Teilst du einen Millimeter in eine Billion gleiche Teile, ist ein Teil ein Femtometer.",
+   "sub": "1 Millimeter ÷ 1 Billion\n= 1 Femtometer"
+  },
+  {
+   "text": "Das ist zehn hoch minus fünfzehn Meter.",
+   "sub": "= 10⁻¹⁵ Meter"
+  },
+  {
+   "text": "Zehn hoch minus fünfzehn heißt: Die Eins steht erst an der fünfzehnten Stelle nach dem Komma.",
+   "sub": "10⁻¹⁵ = 0,000 000 000 000 001"
+  },
+  {
+   "text": "Eine Billion Protonen nebeneinander wären nur rund eins Komma sieben Millimeter lang.",
+   "sub": "1 Billion Protonen\n= nur rund 1,7 mm"
+  },
+  {
+   "text": "Schon eine Million Protonen nebeneinander messen nur rund eins Komma sieben Nanometer.",
+   "sub": "1 Million Protonen\n= rund 1,7 Nanometer"
+  },
+  {
+   "text": "Kleiner geht es auf dieser Reise nicht.",
+   "sub": "Kleiner geht es\nauf dieser Reise nicht."
+  },
+  {
+   "text": "Von hier an wird jede Stufe zehnmal größer als die davor.",
+   "sub": "Jede Stufe:\nzehnmal größer"
+  },
+  {
+   "text": "Zähl mit, wie viele wir bis zum Universum schaffen.",
+   "sub": "Zähl mit!"
+  },
+  {
+   "text": "Kapitel zwei: die Erde.",
+   "sub": "Kapitel 2: die Erde"
+  },
+  {
+   "text": "Ihr mittlerer Radius beträgt sechstausenddreihunderteinundsiebzig Kilometer.",
+   "sub": "Mittlerer Radius:\n6.371 Kilometer"
+  },
+  {
+   "text": "Das sind rund zehn hoch sechs Komma acht Meter.",
+   "sub": "ca. 10⁶,⁸ Meter"
+  },
+  {
+   "text": "Der Umfang am Äquator beträgt rund vierzigtausend Kilometer.",
+   "sub": "Umfang am Äquator:\nrund 40.000 Kilometer"
+  },
+  {
+   "text": "Vom Proton bis zur Erde sind es knapp zweiundzwanzig Zehnerpotenzen.",
+   "sub": "Proton bis Erde:\nknapp 22 Zehnerpotenzen"
+  },
+  {
+   "text": "Wer ohne Pause mit fünf Kilometern pro Stunde um die Erde läuft, braucht gut dreihundertdreißig Tage.",
+   "sub": "Zu Fuß um die Erde:\ngut 330 Tage"
+  },
+  {
+   "text": "Ein Flugzeug mit neunhundert Kilometern pro Stunde schafft es in fünfundvierzig Stunden.",
+   "sub": "Im Flugzeug:\n45 Stunden"
+  },
+  {
+   "text": "Jetzt verlassen wir die Erde und fliegen zur nächsten Station.",
+   "sub": "Weiter zur\nnächsten Station"
+  },
+  {
+   "text": "Auf dem Weg zur Sonne machen wir einen Abstecher zum Mond.",
+   "sub": "Abstecher: der Mond"
+  },
+  {
+   "text": "Er ist der nächste Nachbar der Erde.",
+   "sub": "Der nächste Nachbar"
+  },
+  {
+   "text": "Im Mittel ist der Mond dreihundertvierundachtzigtausendvierhundert Kilometer von uns entfernt.",
+   "sub": "Mittlere Entfernung:\n384.400 Kilometer"
+  },
+  {
+   "text": "Das sind rund zehn hoch acht Komma sechs Meter.",
+   "sub": "ca. 10⁸,⁶ Meter"
+  },
+  {
+   "text": "Das ist gut sechzigmal der Erdradius.",
+   "sub": "Gut 60-mal\nder Erdradius"
+  },
+  {
+   "text": "Zwischen Erde und Mond passen rund dreißig Erden nebeneinander.",
+   "sub": "Dazwischen passen\nrund 30 Erden"
+  },
+  {
+   "text": "Bleibt die Erde eine Erbse, liegt der Mond dreißig Zentimeter von ihr entfernt.",
+   "sub": "Erde = Erbse:\nMond 30 cm entfernt"
+  },
+  {
+   "text": "Licht braucht für diese Strecke rund eins Komma drei Sekunden.",
+   "sub": "Licht: rund 1,3 Sekunden"
+  },
+  {
+   "text": "Ein Flugzeug mit neunhundert Kilometern pro Stunde bräuchte knapp achtzehn Tage.",
+   "sub": "Im Flugzeug:\nknapp 18 Tage"
+  },
+  {
+   "text": "Zu Fuß mit fünf Kilometern pro Stunde, ohne Pause, wären es fast neun Jahre.",
+   "sub": "Zu Fuß ohne Pause:\nfast 9 Jahre"
+  },
+  {
+   "text": "Merk dir die Zahl: zehn hoch acht Komma sechs.",
+   "sub": "Merk dir: 10⁸,⁶"
+  },
+  {
+   "text": "Bis zum Universum fehlen dann noch gut achtzehn Zehnerpotenzen.",
+   "sub": "Bis zum Universum:\nnoch gut 18 Stufen"
+  },
+  {
+   "text": "Gleich wird es sehr viel größer.",
+   "sub": "Gleich wird es\nviel größer."
+  },
+  {
+   "text": "Kapitel drei: die Sonne.",
+   "sub": "Kapitel 3: die Sonne",
+   "mood": "alert"
+  },
+  {
+   "text": "Ihr Radius beträgt sechshundertfünfundneunzigtausendsiebenhundert Kilometer.",
+   "sub": "Radius der Sonne:\n695.700 Kilometer"
+  },
+  {
+   "text": "Das ist gut hundertneunmal der Erdradius.",
+   "sub": "Gut 109-mal\nder Erdradius"
+  },
+  {
+   "text": "In die Sonne passen mehr als eine Million Erden.",
+   "sub": "In die Sonne passen\nüber 1 Million Erden."
+  },
+  {
+   "text": "Mach die Erde zu einer Erbse mit einem Zentimeter Durchmesser.",
+   "sub": "Die Erde als Erbse:\n1 Zentimeter"
+  },
+  {
+   "text": "Dann wäre die Sonne ein Ball von über einem Meter Durchmesser.",
+   "sub": "Die Sonne dann:\nüber 1 Meter Durchmesser"
+  },
+  {
+   "text": "Und er läge rund hundertsiebzehn Meter von der Erbse entfernt.",
+   "sub": "Abstand dann:\nrund 117 Meter"
+  },
+  {
+   "text": "Von der Erde bis zur Sonne sind es rund hundertneunundvierzig Komma sechs Millionen Kilometer.",
+   "sub": "Erde bis Sonne:\nrund 149,6 Mio. Kilometer"
+  },
+  {
+   "text": "Das sind rund zweihundertfünfzehn Sonnenradien.",
+   "sub": "ca. 215 Sonnenradien"
+  },
+  {
+   "text": "Licht braucht dafür gut acht Minuten.",
+   "sub": "Licht: gut 8 Minuten"
+  },
+  {
+   "text": "Ein Flugzeug mit neunhundert Kilometern pro Stunde bräuchte dafür fast neunzehn Jahre.",
+   "sub": "Im Flugzeug:\nfast 19 Jahre"
+  },
+  {
+   "text": "Die Sonne ist nur ein Stern unter sehr vielen, also verlassen wir das Sonnensystem.",
+   "sub": "Wir verlassen\ndas Sonnensystem"
+  },
+  {
+   "text": "Kapitel vier: die Milchstraße.",
+   "sub": "Kapitel 4:\ndie Milchstraße"
+  },
+  {
+   "text": "Ihr Durchmesser beträgt etwa hunderttausend Lichtjahre.",
+   "sub": "Durchmesser:\netwa 100.000 Lichtjahre"
+  },
+  {
+   "text": "Ein Lichtjahr sind rund neun Komma fünf Billionen Kilometer.",
+   "sub": "1 Lichtjahr ca.\n9,5 Billionen Kilometer"
+  },
+  {
+   "text": "Hunderttausend Lichtjahre sind damit fast zehn hoch einundzwanzig Meter.",
+   "sub": "ca. 10²¹ Meter"
+  },
+  {
+   "text": "Von der Sonne bis zum Zentrum braucht Licht über sechsundzwanzigtausend Jahre.",
+   "sub": "Sonne bis Zentrum:\nLicht braucht 26.000 Jahre"
+  },
+  {
+   "text": "Der Abstand von der Erde zur Sonne passt gut sechs Milliarden Mal in die ganze Scheibe.",
+   "sub": "Erde bis Sonne passt\n6 Mrd. Mal in die Scheibe"
+  },
+  {
+   "text": "Bleibt die Erde eine Erbse, ist die Milchstraße über siebenhundert Millionen Kilometer breit.",
+   "sub": "Erde = Erbse:\nMilchstraße über 700 Mio. km"
+  },
+  {
+   "text": "Das ist fast fünfmal weiter, als die Erde von der Sonne entfernt ist.",
+   "sub": "Fast 5-mal weiter als\nErde bis Sonne"
+  },
+  {
+   "text": "Kapitel fünf: das beobachtbare Universum.",
+   "sub": "Kapitel 5: das\nbeobachtbare Universum",
+   "mood": "alert"
+  },
+  {
+   "text": "Sein Durchmesser beträgt rund dreiundneunzig Milliarden Lichtjahre.",
+   "sub": "Durchmesser:\nrund 93 Mrd. Lichtjahre"
+  },
+  {
+   "text": "Das sind etwa acht Komma acht mal zehn hoch sechsundzwanzig Meter.",
+   "sub": "ca. 8,8 · 10²⁶ Meter"
+  },
+  {
+   "text": "Das Universum ist dreizehn Komma acht Milliarden Jahre alt.",
+   "sub": "Alter: 13,8 Mrd. Jahre"
+  },
+  {
+   "text": "Beobachtbar heißt: Wir sehen nur den Teil, dessen Licht uns erreichen konnte.",
+   "sub": "Beobachtbar = Licht\nkonnte uns erreichen"
+  },
+  {
+   "text": "Rund neunhundertdreißigtausend Milchstraßen passen nebeneinander hinein.",
+   "sub": "ca. 930.000 Milchstraßen\nnebeneinander"
+  },
+  {
+   "text": "Bleibt die Erde eine Erbse, wäre das Universum rund dreiundsiebzig Lichtjahre breit.",
+   "sub": "Erde = Erbse:\nUniversum ca. 73 Lichtjahre"
+  },
+  {
+   "text": "Auch das ist nur der Teil, der für uns sichtbar ist.",
+   "sub": "Nur der sichtbare Teil"
+  },
+  {
+   "text": "Rückblick: Wir sind von zehn hoch minus fünfzehn bis zehn hoch sechsundzwanzig gereist.",
+   "sub": "Von 10⁻¹⁵ bis 10²⁶ Meter"
+  },
+  {
+   "text": "Das Proton, die Erde, die Sonne, die Milchstraße, das Universum.",
+   "sub": "Proton, Erde, Sonne,\nMilchstraße, Universum"
+  },
+  {
+   "text": "Von der Erde bis zum Universum sind es gut zwanzig Zehnerpotenzen.",
+   "sub": "Erde bis Universum:\ngut 20 Zehnerpotenzen"
+  },
+  {
+   "text": "Zusammen sind es rund zweiundvierzig Zehnerpotenzen vom Radius eines Protons bis zum Durchmesser des Universums.",
+   "sub": "Zusammen: rund 42\nZehnerpotenzen",
+   "mood": "alert"
+  },
+  {
+   "text": "Welche dieser Größen kannst du dir am schlechtesten vorstellen?",
+   "sub": "Welche Größe kannst du dir\nam schlechtesten vorstellen?",
+   "mood": "focus"
+  },
+  {
+   "text": "Schreib es in die Kommentare.",
+   "sub": "Schreib es in die Kommentare."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "exp_from": 26,
+   "exp": -15,
+   "color": "amber",
+   "label": "Proton bis Universum",
+   "mood": "alert",
+   "first": 0
+  },
+  {
+   "type": "counter",
+   "chapter": "Das Proton",
+   "title": "Das Proton",
+   "color": "teal",
+   "from": 0,
+   "to": 0.84,
+   "decimals": 2,
+   "unit": "Femtometer Radius",
+   "note": "10⁻¹⁵ m",
+   "note_at": 10,
+   "mood": "focus",
+   "first": 7
+  },
+  {
+   "type": "counter",
+   "chapter": "Die Erde",
+   "title": "Die Erde",
+   "color": "green",
+   "from": 0,
+   "to": 6371,
+   "decimals": 0,
+   "unit": "Kilometer Radius",
+   "note": "10⁶,⁸ m",
+   "note_color": "green",
+   "mood": "calm",
+   "first": 17,
+   "note_at": 19
+  },
+  {
+   "type": "counter",
+   "title": "Abstecher: der Mond",
+   "color": "teal",
+   "from": 0,
+   "to": 384400,
+   "decimals": 0,
+   "unit": "Kilometer Entfernung",
+   "note": "10⁸,⁶ m",
+   "note_color": "teal",
+   "mood": "calm",
+   "first": 25,
+   "note_at": 28
+  },
+  {
+   "type": "bars",
+   "chapter": "Die Sonne",
+   "title": "Die Sonne",
+   "color": "amber",
+   "exp_min": 6,
+   "exp_max": 11.5,
+   "items": [
+    {
+     "label": "Erdradius",
+     "exp": 6.8,
+     "text": "6.371 km",
+     "at": 40,
+     "color": "green"
+    },
+    {
+     "label": "Sonnenradius",
+     "exp": 8.84,
+     "text": "695.700 km",
+     "at": 39,
+     "color": "amber"
+    },
+    {
+     "label": "Erde bis Sonne",
+     "exp": 11.175,
+     "text": "149,6 Mio. km",
+     "at": 45,
+     "color": "teal"
+    }
+   ],
+   "mood": "alert",
+   "first": 38
+  },
+  {
+   "type": "counter",
+   "chapter": "Die Milchstraße",
+   "title": "Die Milchstraße",
+   "color": "violet",
+   "from": 0,
+   "to": 100000,
+   "decimals": 0,
+   "unit": "Lichtjahre Durchmesser",
+   "note": "ca. 10²¹ m",
+   "note_color": "violet",
+   "mood": "calm",
+   "first": 50,
+   "note_at": 53
+  },
+  {
+   "type": "counter",
+   "chapter": "Das Universum",
+   "title": "Das beobachtbare Universum",
+   "color": "pink",
+   "from": 0,
+   "to": 93,
+   "decimals": 0,
+   "unit": "Milliarden Lichtjahre Durchmesser",
+   "note": "ca. 8,8 · 10²⁶ m",
+   "note_color": "pink",
+   "mood": "alert",
+   "first": 58,
+   "note_at": 60
+  },
+  {
+   "type": "scale",
+   "chapter": "Rückblick",
+   "title": "Rückblick: die ganze Reise",
+   "color": "amber",
+   "from": -15,
+   "to": 27,
+   "step": 6,
+   "mood": "calm",
+   "marks": [
+    {
+     "at": 66,
+     "exp": -15,
+     "label": "Proton",
+     "value": "0,84 fm",
+     "color": "teal"
+    },
+    {
+     "at": 67,
+     "exp": 6.8,
+     "label": "Erde",
+     "value": "6.371 km",
+     "color": "green"
+    },
+    {
+     "at": 68,
+     "exp": 21,
+     "label": "Milchstraße",
+     "value": "100.000 Lj",
+     "color": "violet"
+    },
+    {
+     "at": 68,
+     "exp": 26.9,
+     "label": "Universum",
+     "value": "93 Mrd. Lj",
+     "color": "pink"
+    }
+   ],
+   "first": 66,
+   "note": null
+  },
+  {
+   "type": "outro",
+   "question": "Welche dieser Größen kannst du dir am schlechtesten vorstellen? Schreib es in die Kommentare.",
+   "mood": "calm",
+   "first": 70
+  }
+ ]
+}

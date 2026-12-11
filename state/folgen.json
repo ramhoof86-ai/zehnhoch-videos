@@ -71,6 +71,25 @@
     "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
    ],
    "hinweis": "Vom Auftraggeber selbst hochgeladen und veroeffentlicht (erste Fassung wegen Layout geloescht)."
+  },
+  {
+   "nr": 6,
+   "format": "lang",
+   "thema": "Zehnhoch: eine Reise durch die Zehnerpotenzen (Proton bis Universum)",
+   "titel": "Vom Proton bis zum Universum: 42 Zehnerpotenzen",
+   "status": "upload_gestartet",
+   "video_id": null,
+   "link": null,
+   "datum": null,
+   "quellen": [
+    "https://arxiv.org/abs/2409.03787",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+    "https://arxiv.org/abs/1510.07674",
+    "https://syrte.obspm.fr/IAU_resolutions/Res_IAU2012_B2.pdf",
+    "https://imagine.gsfc.nasa.gov/features/cosmic/milkyway_info.html",
+    "https://www.britannica.com/topic/observable-universe"
+   ]
   }
  ]
 }
