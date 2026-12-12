@@ -97,16 +97,17 @@
    "nr": 7,
    "thema": "Der Everest im Marianengraben",
    "titel": "Der Everest passt in den Marianengraben: Wie viel Wasser bleibt darüber? #Shorts",
-   "status": "bereit_privat_ungeprueft",
+   "status": "oeffentlich",
    "video_id": "Ss3x318IkHY",
    "link": "https://www.youtube.com/watch?v=Ss3x318IkHY",
-   "datum": null,
+   "datum": "2026-12-12",
    "quellen": [
     "https://www.npr.org/2020/12/08/944152693/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
     "https://www.ncei.noaa.gov/news/planet-postcard-mariana-trench",
     "https://science.nasa.gov/earth/earth-observatory/new-view-of-the-deepest-trench-77640"
    ],
-   "dauer": "0:32"
+   "dauer": "0:32",
+   "hinweis": "Auftraggeber hat im Chat am 2026-12-12 die sofortige Veroeffentlichung angewiesen; Lauf hat Sichtbarkeit per Windsor auf public gestellt."
   }
  ]
 }
