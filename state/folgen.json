@@ -77,10 +77,10 @@
    "format": "lang",
    "thema": "Zehnhoch: eine Reise durch die Zehnerpotenzen (Proton bis Universum)",
    "titel": "Vom Proton bis zum Universum: 42 Zehnerpotenzen",
-   "status": "bereit_privat",
+   "status": "oeffentlich",
    "video_id": "bpL-SrM4lYc",
    "link": "https://www.youtube.com/watch?v=bpL-SrM4lYc",
-   "datum": null,
+   "datum": "2026-12-11",
    "quellen": [
     "https://arxiv.org/abs/2409.03787",
     "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
@@ -92,6 +92,20 @@
    ],
    "dauer": "4:21",
    "hinweis": "Auftraggeber hat im Chat (2026-12-11) die Veroeffentlichung um 17:00 Uhr erlaubt; per publish_at 2026-12-11T17:00+01:00 bei YouTube eingeplant, bis dahin privat."
+  },
+  {
+   "nr": 7,
+   "thema": "Der Everest im Marianengraben",
+   "titel": "Der Everest passt in den Marianengraben: Wie viel Wasser bleibt darüber? #Shorts",
+   "status": "in_arbeit",
+   "video_id": null,
+   "link": null,
+   "datum": null,
+   "quellen": [
+    "https://www.npr.org/2020/12/08/944152693/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+    "https://www.ncei.noaa.gov/news/planet-postcard-mariana-trench",
+    "https://science.nasa.gov/earth/earth-observatory/new-view-of-the-deepest-trench-77640"
+   ]
   }
  ]
 }

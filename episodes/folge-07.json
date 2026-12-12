@@ -1,0 +1,122 @@
+{
+ "id": "folge-07-everest-marianengraben",
+ "sentences": [
+  {
+   "text": "Der Everest passt in den Marianengraben.",
+   "sub": "Der Everest passt in\nden Marianengraben."
+  },
+  {
+   "text": "Mit seinen achttausendachthundertneunundvierzig Metern ist er der höchste Berg der Erde.",
+   "sub": "Mit 8.849 Metern ist er\nder höchste Berg der Erde."
+  },
+  {
+   "text": "Der tiefste Punkt des Ozeans liegt rund zehntausendneunhundertvierundneunzig Meter unter dem Meeresspiegel.",
+   "sub": "Der tiefste Punkt des Ozeans:\nrund 10.994 Meter unter dem Meer."
+  },
+  {
+   "text": "Das sind gut zweitausendeinhundert Meter mehr.",
+   "sub": "Das sind gut\n2.100 Meter mehr."
+  },
+  {
+   "text": "Stellt man den Everest dorthin, endet sein Gipfel noch tief unter Wasser.",
+   "sub": "Stellt man den Everest dorthin,\nliegt sein Gipfel unter Wasser."
+  },
+  {
+   "text": "Über der Spitze lägen mehr als zwei Kilometer Meer.",
+   "sub": "Über der Spitze lägen\nmehr als 2 Kilometer Meer."
+  },
+  {
+   "text": "Darum passt der Everest in den Marianengraben.",
+   "sub": "Darum passt der Everest\nin den Marianengraben."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen.",
+   "sub": "Folge mir für mehr Zahlen."
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "title": "Höhe des Everest",
+   "color": "amber",
+   "from": 0,
+   "to": 8849,
+   "decimals": 0,
+   "unit": "Meter",
+   "note": "über dem Meeresspiegel",
+   "note_at": 1,
+   "note_color": "teal"
+  },
+  {
+   "first": 2,
+   "type": "bars",
+   "title": "Berg gegen Graben",
+   "color": "teal",
+   "note": "nicht maßstabsgetreu",
+   "note_at": 2,
+   "items": [
+    {
+     "at": 1,
+     "label": "Everest (Höhe)",
+     "value": 0.805,
+     "text": "8.849 m",
+     "color": "amber"
+    },
+    {
+     "at": 2,
+     "label": "Challenger Deep (Tiefe)",
+     "value": 1.0,
+     "text": "rund 10.994 m",
+     "color": "teal"
+    },
+    {
+     "at": 3,
+     "label": "Wasser über dem Gipfel",
+     "value": 0.195,
+     "text": "gut 2.100 m",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Everest",
+     "value": "8.849 m",
+     "color": "amber"
+    },
+    {
+     "label": "Tiefstes Meer",
+     "value": "10.994 m",
+     "color": "teal"
+    },
+    {
+     "label": "Wasser darüber",
+     "value": "über 2 km",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "type": "cards",
+   "brand": true,
+   "items": [
+    {
+     "label": "Everest",
+     "value": "passt hinein",
+     "color": "amber"
+    },
+    {
+     "label": "Rest",
+     "value": "2 km Meer",
+     "color": "teal"
+    }
+   ]
+  }
+ ]
+}
