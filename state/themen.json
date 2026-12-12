@@ -2,10 +2,6 @@
  "regel": "Jedes Thema nur einmal. Vor der Wahl state/folgen.json und diese Liste lesen. Neue Themen müssen eine Größenordnung, einen Maßstab oder einen Vergleich erklären, der sich animieren lässt, und jede Kernzahl braucht eine Primär- oder Behördenquelle.",
  "vorgemerkt": [
   {
-   "thema": "Der Everest im Marianengraben",
-   "idee": "Tiefe Challenger-Tief vs. Höhe Everest; Quellen NOAA/NASA/Nepal-China-Vermessung prüfen"
-  },
-  {
    "thema": "Zellen im Körper",
    "idee": "Hook: rund dreißig Billionen Zellen; Quelle Sender/Fuchs/Milo 2016 (PLOS Biology) prüfen"
   },
@@ -31,6 +27,7 @@
   "Erdgeschichte als 24-Stunden-Tag",
   "Sonnenlicht ist 8 Minuten alt",
   "Eine Billion Sekunden",
-  "Papier 42-mal falten bis zum Mond"
+  "Papier 42-mal falten bis zum Mond",
+  "Der Everest im Marianengraben"
  ]
 }
