@@ -1,0 +1,134 @@
+{
+ "id": "folge-08-zellen-im-koerper",
+ "sentences": [
+  {
+   "text": "Dein Körper besteht aus dreißig Billionen Zellen.",
+   "sub": "Dein Körper besteht aus\n30 Billionen Zellen."
+  },
+  {
+   "text": "Das schätzt eine Studie für einen Mann mit siebzig Kilogramm.",
+   "sub": "Schätzung einer Studie für\neinen Mann mit 70 kg."
+  },
+  {
+   "text": "Zählst du eine Zelle pro Sekunde, brauchst du fast eine Million Jahre.",
+   "sub": "Eine Zelle pro Sekunde:\nfast eine Million Jahre."
+  },
+  {
+   "text": "Ein Jahr hat gut einunddreißig Millionen Sekunden.",
+   "sub": "Ein Jahr hat gut\n31 Millionen Sekunden."
+  },
+  {
+   "text": "Dreißig Billionen Sekunden sind rund neunhundertfünfzigtausend Jahre.",
+   "sub": "30 Billionen Sekunden sind\nrund 950.000 Jahre."
+  },
+  {
+   "text": "Mehr als vier von fünf dieser Zellen sind rote Blutkörperchen.",
+   "sub": "Mehr als 4 von 5 Zellen\nsind rote Blutkörperchen."
+  },
+  {
+   "text": "Dazu kommen ähnlich viele Bakterien, rund achtunddreißig Billionen.",
+   "sub": "Dazu ähnlich viele Bakterien:\nrund 38 Billionen."
+  },
+  {
+   "text": "Darum besteht dein Körper aus dreißig Billionen Zellen.",
+   "sub": "Darum besteht dein Körper\naus 30 Billionen Zellen."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen.",
+   "sub": "Folge mir für mehr Zahlen."
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "title": "Zellen im Körper",
+   "color": "amber",
+   "from": 0,
+   "to": 30,
+   "decimals": 0,
+   "unit": "Billionen Zellen",
+   "note": "Referenzmann, 70 kg",
+   "note_at": 1,
+   "note_color": "teal"
+  },
+  {
+   "first": 2,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Zählen",
+     "value": "1 Zelle pro Sekunde",
+     "color": "teal"
+    },
+    {
+     "label": "1 Jahr",
+     "value": "31,6 Mio. Sekunden",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "type": "counter",
+   "title": "Zählzeit",
+   "color": "pink",
+   "from": 0,
+   "to": 950000,
+   "decimals": 0,
+   "unit": "Jahre",
+   "note": "30 Billionen Sekunden",
+   "note_at": 4,
+   "note_color": "amber"
+  },
+  {
+   "first": 5,
+   "type": "bars",
+   "title": "Zellen in Billionen",
+   "color": "teal",
+   "note": "Schätzung, Referenzmann",
+   "note_at": 5,
+   "items": [
+    {
+     "at": 5,
+     "label": "Menschliche Zellen",
+     "value": 0.79,
+     "text": "rund 30",
+     "color": "amber"
+    },
+    {
+     "at": 5,
+     "label": "davon rote Blutkörperchen",
+     "value": 0.66,
+     "text": "rund 25",
+     "color": "pink"
+    },
+    {
+     "at": 6,
+     "label": "Bakterien",
+     "value": 1.0,
+     "text": "rund 38",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "type": "cards",
+   "brand": true,
+   "items": [
+    {
+     "label": "Zellen",
+     "value": "30 Billionen",
+     "color": "amber"
+    },
+    {
+     "label": "Zählzeit",
+     "value": "950.000 Jahre",
+     "color": "teal"
+    }
+   ]
+  }
+ ]
+}
