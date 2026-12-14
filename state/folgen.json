@@ -113,14 +113,17 @@
    "nr": 8,
    "thema": "Zellen im Körper",
    "titel": "30 Billionen Zellen: Wie lange dauert das Zählen? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-14",
    "quellen": [
     "https://doi.org/10.1371/journal.pbio.1002533",
     "https://pmc.ncbi.nlm.nih.gov/articles/4991899",
     "https://www.britannica.com/science/time/Lengths-of-years-and-months"
    ],
-   "dauer": "0:35"
+   "dauer": "0:35",
+   "video_id": "dPyHpRoLCu0",
+   "link": "https://www.youtube.com/watch?v=dPyHpRoLCu0",
+   "hinweis": "Automatisch hochgeladen 15:1x Uhr, privat mit publish_at 2026-12-14T17:00+01:00 (Upload-Antwort bestaetigt). Windsor-Liste zeigte das Video noch nicht (Zwischenspeicher); naechster Lauf prueft Sichtbarkeit."
   }
  ]
 }
