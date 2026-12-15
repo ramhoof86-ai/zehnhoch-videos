@@ -2,10 +2,6 @@
  "regel": "Jedes Thema nur einmal. Vor der Wahl state/folgen.json und diese Liste lesen. Neue Themen müssen eine Größenordnung, einen Maßstab oder einen Vergleich erklären, der sich animieren lässt, und jede Kernzahl braucht eine Primär- oder Behördenquelle.",
  "vorgemerkt": [
   {
-   "thema": "Herzschläge im Leben",
-   "idee": "Hook: rund zweieinhalb Milliarden Schläge; Quelle Herzfrequenz/Lebenserwartung (WHO/Destatis) prüfen und selbst rechnen"
-  },
-  {
    "thema": "Reiskörner auf dem Schachbrett",
    "idee": "Hook: 2^64 minus 1 Körner; reine Rechnung, Masse je Korn per Quelle prüfen"
   },
@@ -25,6 +21,7 @@
   "Eine Billion Sekunden",
   "Papier 42-mal falten bis zum Mond",
   "Der Everest im Marianengraben",
-  "Zellen im Körper"
+  "Zellen im Körper",
+  "Herzschläge im Leben"
  ]
 }
