@@ -129,12 +129,13 @@
    "nr": 9,
    "thema": "Herzschläge im Leben",
    "titel": "Dein Herz schlägt fast 3 Milliarden Mal: Wie kommt das? #Shorts",
-   "status": "in_arbeit",
+   "status": "upload_gestartet",
    "datum": "2026-12-15",
    "quellen": [
     "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_236_12621.html",
     "https://www.mayoclinic.org/healthy-lifestyle/fitness/expert-answers/heart-rate/faq-20057979"
-   ]
+   ],
+   "dauer": "0:35"
   }
  ]
 }
