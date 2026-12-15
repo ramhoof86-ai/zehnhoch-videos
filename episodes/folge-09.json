@@ -1,0 +1,138 @@
+{
+ "id": "folge-09-herzschlaege-im-leben",
+ "sentences": [
+  {
+   "text": "Dein Herz schlägt fast drei Milliarden Mal.",
+   "sub": "Dein Herz schlägt fast\n3 Milliarden Mal."
+  },
+  {
+   "text": "Ein Ruhepuls von siebzig liegt im normalen Bereich von sechzig bis hundert.",
+   "sub": "Ruhepuls 70: normal ist\n60 bis 100 pro Minute."
+  },
+  {
+   "text": "Das sind gut hunderttausend Schläge pro Tag.",
+   "sub": "Gut 100.000 Schläge\npro Tag."
+  },
+  {
+   "text": "Ein Jahr hat rund fünfhundertsechsundzwanzigtausend Minuten.",
+   "sub": "Ein Jahr hat rund\n526.000 Minuten."
+  },
+  {
+   "text": "Das sind rund siebenunddreißig Millionen Schläge pro Jahr.",
+   "sub": "Rund 37 Millionen\nSchläge pro Jahr."
+  },
+  {
+   "text": "Bei achtzig Jahren Leben ergibt das fast drei Milliarden.",
+   "sub": "Bei 80 Jahren Leben:\nfast 3 Milliarden."
+  },
+  {
+   "text": "Frauen werden in Deutschland im Schnitt knapp vierundachtzig Jahre alt, Männer rund neunundsiebzig.",
+   "sub": "Lebenserwartung 2025: Frauen\n83,6 Jahre, Männer 79,1."
+  },
+  {
+   "text": "Dein Herz schlägt also fast drei Milliarden Mal.",
+   "sub": "Dein Herz schlägt also fast\n3 Milliarden Mal."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen.",
+   "sub": "Folge mir für mehr Zahlen."
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "title": "Herzschläge im Leben",
+   "color": "pink",
+   "from": 0,
+   "to": 2.9,
+   "decimals": 1,
+   "unit": "Milliarden Schläge",
+   "note": "bei 70 pro Minute, 80 Jahre",
+   "note_at": 1,
+   "note_color": "teal"
+  },
+  {
+   "first": 2,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Pro Tag",
+     "value": "100.800 Schläge",
+     "color": "pink"
+    },
+    {
+     "label": "Pro Jahr",
+     "value": "36,8 Mio. Schläge",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "type": "bars",
+   "title": "Schläge in 80 Jahren (Mrd.)",
+   "color": "pink",
+   "note": "je nach Ruhepuls",
+   "note_at": 5,
+   "items": [
+    {
+     "at": 5,
+     "label": "60 pro Minute",
+     "value": 0.6,
+     "text": "2,5",
+     "color": "teal"
+    },
+    {
+     "at": 5,
+     "label": "70 pro Minute",
+     "value": 0.69,
+     "text": "2,9",
+     "color": "pink"
+    },
+    {
+     "at": 5,
+     "label": "100 pro Minute",
+     "value": 1.0,
+     "text": "4,2",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Frauen 2025",
+     "value": "83,6 Jahre",
+     "color": "amber"
+    },
+    {
+     "label": "Männer 2025",
+     "value": "79,1 Jahre",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "type": "cards",
+   "brand": true,
+   "items": [
+    {
+     "label": "Herzschläge",
+     "value": "2,9 Milliarden",
+     "color": "pink"
+    },
+    {
+     "label": "Lebenszeit",
+     "value": "80 Jahre",
+     "color": "teal"
+    }
+   ]
+  }
+ ]
+}

@@ -113,7 +113,7 @@
    "nr": 8,
    "thema": "Zellen im Körper",
    "titel": "30 Billionen Zellen: Wie lange dauert das Zählen? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-14",
    "quellen": [
     "https://doi.org/10.1371/journal.pbio.1002533",
@@ -123,7 +123,18 @@
    "dauer": "0:35",
    "video_id": "dPyHpRoLCu0",
    "link": "https://www.youtube.com/watch?v=dPyHpRoLCu0",
-   "hinweis": "Automatisch hochgeladen 15:1x Uhr, privat mit publish_at 2026-12-14T17:00+01:00 (Upload-Antwort bestaetigt). Windsor-Liste zeigte das Video noch nicht (Zwischenspeicher); naechster Lauf prueft Sichtbarkeit."
+   "hinweis": "Windsor 2026-12-15: public (published_at 2026-12-14T16:00Z)."
+  },
+  {
+   "nr": 9,
+   "thema": "Herzschläge im Leben",
+   "titel": "Dein Herz schlägt fast 3 Milliarden Mal: Wie kommt das? #Shorts",
+   "status": "in_arbeit",
+   "datum": "2026-12-15",
+   "quellen": [
+    "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_236_12621.html",
+    "https://www.mayoclinic.org/healthy-lifestyle/fitness/expert-answers/heart-rate/faq-20057979"
+   ]
   }
  ]
 }
