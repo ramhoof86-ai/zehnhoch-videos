@@ -144,14 +144,17 @@
    "nr": 10,
    "thema": "Das Licht der Nachbarsterne (Reise nach Proxima Centauri)",
    "titel": "Über 70.000 Jahre bis zum nächsten Stern: Wie kommt das? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-16",
    "quellen": [
     "https://eso.org/public/news/eso0232/",
     "https://science.nasa.gov/mission/voyager/voyager-1/",
     "https://syrte.obspm.fr/IAU_resolutions/Res_IAU2012_B2.pdf"
    ],
-   "dauer": "0:34"
+   "dauer": "0:34",
+   "video_id": "-5qARBuykQI",
+   "link": "https://www.youtube.com/watch?v=-5qARBuykQI",
+   "hinweis": "Automatisch hochgeladen ~15:25 Uhr, privat mit publish_at 2026-12-16T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
   }
  ]
 }
