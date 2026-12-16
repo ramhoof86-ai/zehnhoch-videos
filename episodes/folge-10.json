@@ -1,0 +1,131 @@
+{
+ "id": "folge-10-nachbarstern",
+ "sentences": [
+  {
+   "text": "Zum nächsten Stern fliegst du über siebzigtausend Jahre.",
+   "sub": "Zum nächsten Stern fliegst du\nüber 70.000 Jahre."
+  },
+  {
+   "text": "Proxima Centauri ist rund vier Komma zwei Lichtjahre entfernt.",
+   "sub": "Proxima Centauri:\nrund 4,2 Lichtjahre."
+  },
+  {
+   "text": "Ein Lichtjahr sind fast zehn Billionen Kilometer.",
+   "sub": "Ein Lichtjahr: fast\n10 Billionen Kilometer."
+  },
+  {
+   "text": "So weit kommt das Licht in einem Jahr.",
+   "sub": "So weit kommt Licht\nin einem Jahr."
+  },
+  {
+   "text": "Bis Proxima sind das knapp vierzig Billionen Kilometer.",
+   "sub": "Bis Proxima: knapp\n40 Billionen Kilometer."
+  },
+  {
+   "text": "Die Raumsonde Voyager eins fliegt rund siebzehn Kilometer pro Sekunde.",
+   "sub": "Voyager 1 fliegt rund\n17 Kilometer pro Sekunde."
+  },
+  {
+   "text": "Mit diesem Tempo brauchst du rund vierundsiebzigtausend Jahre.",
+   "sub": "Mit diesem Tempo:\nrund 74.000 Jahre."
+  },
+  {
+   "text": "Zum nächsten Stern fliegst du also über siebzigtausend Jahre.",
+   "sub": "Zum nächsten Stern fliegst du\nalso über 70.000 Jahre."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen.",
+   "sub": "Folge mir für mehr Zahlen."
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "title": "Reise zum nächsten Stern",
+   "color": "teal",
+   "from": 0,
+   "to": 74,
+   "decimals": 0,
+   "unit": "Tausend Jahre",
+   "note": "mit Voyager-Tempo",
+   "note_at": 1,
+   "note_color": "amber"
+  },
+  {
+   "first": 2,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Ein Lichtjahr",
+     "value": "9,46 Bio. km",
+     "color": "amber"
+    },
+    {
+     "label": "Bis Proxima",
+     "value": "rund 40 Bio. km",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Voyager 1",
+     "value": "17 km/s",
+     "color": "pink"
+    },
+    {
+     "label": "Das sind",
+     "value": "61.000 km/h",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "type": "timeline",
+   "title": "Die Reise zu Proxima",
+   "color": "teal",
+   "top": "Start",
+   "bottom": "Ankunft",
+   "markers": [
+    {
+     "at": 6,
+     "pos": 0.0,
+     "time": "Jahr 0",
+     "label": "Start mit 17 km/s",
+     "color": "teal"
+    },
+    {
+     "at": 7,
+     "pos": 1.0,
+     "time": "74.000 Jahre",
+     "label": "Ankunft bei Proxima",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "type": "cards",
+   "brand": true,
+   "items": [
+    {
+     "label": "Entfernung",
+     "value": "4,2 Lichtjahre",
+     "color": "teal"
+    },
+    {
+     "label": "Reisezeit",
+     "value": "74.000 Jahre",
+     "color": "pink"
+    }
+   ]
+  }
+ ]
+}
