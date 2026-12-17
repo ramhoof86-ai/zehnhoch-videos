@@ -7,11 +7,11 @@
   },
   {
    "text": "Der Ozean fasst rund eins Komma drei Milliarden Kubikkilometer Wasser.",
-   "sub": "Der Ozean: rund 1,3 Milliarden\nKubikkilometer Wasser."
+   "sub": "Der Ozean: rund 1,3\nMilliarden Kubikkilometer"
   },
   {
    "text": "Das reicht für rund fünf Trilliarden Gläser, je einen Viertelliter.",
-   "sub": "Das sind rund 5 Trilliarden Gläser\nzu je 0,25 Liter."
+   "sub": "Das sind rund 5 Trilliarden\nGläser zu je 0,25 Liter."
   },
   {
    "text": "Achtzehn Gramm Wasser enthalten über sechshundert Trilliarden Moleküle.",
@@ -23,7 +23,7 @@
   },
   {
    "text": "Darin stecken rund acht Komma vier Quadrillionen Moleküle.",
-   "sub": "Darin: rund 8,4 Quadrillionen\nMoleküle."
+   "sub": "Darin: rund 8,4\nQuadrillionen Moleküle."
   },
   {
    "text": "Das ist über fünfzehnhundert Mal so viel, wie der Ozean Gläser hat.",
@@ -68,7 +68,7 @@
      "color": "amber"
     },
     {
-     "label": "Gläser im Ozean",
+     "label": "Gläser",
      "value": "5 Trilliarden",
      "color": "pink"
     }
@@ -80,12 +80,12 @@
    "brand": false,
    "items": [
     {
-     "label": "18 g Wasser",
+     "label": "18 g",
      "value": "über 600 Trilliarden",
      "color": "amber"
     },
     {
-     "label": "250 g Wasser",
+     "label": "250 g",
      "value": "8,4 Quadrillionen",
      "color": "teal"
     }
@@ -94,7 +94,7 @@
   {
    "first": 5,
    "type": "bars",
-   "title": "Zehnerpotenz (Länge = Exponent)",
+   "title": "Größenordnungen",
    "color": "amber",
    "note": "Über 1.500-mal so viele",
    "note_at": 6,
@@ -121,12 +121,12 @@
    "brand": true,
    "items": [
     {
-     "label": "Moleküle im Glas",
+     "label": "Moleküle",
      "value": "8,4 Quadrillionen",
      "color": "teal"
     },
     {
-     "label": "Gläser im Ozean",
+     "label": "Gläser",
      "value": "5,3 Trilliarden",
      "color": "pink"
     }
