@@ -144,7 +144,7 @@
    "nr": 10,
    "thema": "Das Licht der Nachbarsterne (Reise nach Proxima Centauri)",
    "titel": "Über 70.000 Jahre bis zum nächsten Stern: Wie kommt das? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-16",
    "quellen": [
     "https://eso.org/public/news/eso0232/",
@@ -154,7 +154,18 @@
    "dauer": "0:34",
    "video_id": "-5qARBuykQI",
    "link": "https://www.youtube.com/watch?v=-5qARBuykQI",
-   "hinweis": "Automatisch hochgeladen ~15:25 Uhr, privat mit publish_at 2026-12-16T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
+   "hinweis": "Automatisch hochgeladen ~15:25 Uhr, privat mit publish_at 2026-12-16T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Windsor 2026-12-17: public (published_at 2026-12-16T16:00Z)."
+  },
+  {
+   "nr": 11,
+   "thema": "Moleküle im Glas Wasser gegen Gläser im Ozean",
+   "status": "in_arbeit",
+   "datum": "2026-12-17",
+   "quellen": [
+    "https://oceanservice.noaa.gov/facts/oceanwater.html",
+    "https://www.nist.gov/si-redefinition/constants",
+    "https://ciaaw.org/abridged-atomic-weights.htm"
+   ]
   }
  ]
 }

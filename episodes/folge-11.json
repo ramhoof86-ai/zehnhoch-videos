@@ -1,0 +1,136 @@
+{
+ "id": "folge-11-glas-ozean",
+ "sentences": [
+  {
+   "text": "Im Glas stecken mehr Moleküle als Gläser im Ozean.",
+   "sub": "Im Glas stecken mehr Moleküle\nals Gläser im Ozean."
+  },
+  {
+   "text": "Der Ozean fasst rund eins Komma drei Milliarden Kubikkilometer Wasser.",
+   "sub": "Der Ozean: rund 1,3 Milliarden\nKubikkilometer Wasser."
+  },
+  {
+   "text": "Das reicht für rund fünf Trilliarden Gläser, je einen Viertelliter.",
+   "sub": "Das sind rund 5 Trilliarden Gläser\nzu je 0,25 Liter."
+  },
+  {
+   "text": "Achtzehn Gramm Wasser enthalten über sechshundert Trilliarden Moleküle.",
+   "sub": "18 Gramm Wasser: über\n600 Trilliarden Moleküle."
+  },
+  {
+   "text": "Ein Glas wiegt zweihundertfünfzig Gramm, also fast vierzehnmal so viel.",
+   "sub": "Ein Glas wiegt 250 Gramm:\nfast 14-mal so viel."
+  },
+  {
+   "text": "Darin stecken rund acht Komma vier Quadrillionen Moleküle.",
+   "sub": "Darin: rund 8,4 Quadrillionen\nMoleküle."
+  },
+  {
+   "text": "Das ist über fünfzehnhundert Mal so viel, wie der Ozean Gläser hat.",
+   "sub": "Über 1.500-mal so viele,\nwie der Ozean Gläser hat."
+  },
+  {
+   "text": "Im Glas stecken mehr Moleküle als Gläser im Ozean.",
+   "sub": "Im Glas stecken mehr Moleküle\nals Gläser im Ozean."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen.",
+   "sub": "Folge mir für mehr Zahlen."
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "title": "Glas Wasser gegen Ozean",
+   "color": "teal",
+   "from": 0,
+   "to": 1565,
+   "decimals": 0,
+   "unit": "Mal so viele Moleküle",
+   "note": "als Gläser im Ozean",
+   "note_at": 1,
+   "note_color": "amber"
+  },
+  {
+   "first": 1,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "Ozean",
+     "value": "1,3 Mrd. km³",
+     "color": "teal"
+    },
+    {
+     "label": "Ein Glas",
+     "value": "0,25 Liter",
+     "color": "amber"
+    },
+    {
+     "label": "Gläser im Ozean",
+     "value": "5 Trilliarden",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "type": "cards",
+   "brand": false,
+   "items": [
+    {
+     "label": "18 g Wasser",
+     "value": "über 600 Trilliarden",
+     "color": "amber"
+    },
+    {
+     "label": "250 g Wasser",
+     "value": "8,4 Quadrillionen",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "type": "bars",
+   "title": "Zehnerpotenz (Länge = Exponent)",
+   "color": "amber",
+   "note": "Über 1.500-mal so viele",
+   "note_at": 6,
+   "items": [
+    {
+     "at": 5,
+     "label": "Gläser im Ozean",
+     "value": 0.875,
+     "text": "rund 5 Trilliarden",
+     "color": "teal"
+    },
+    {
+     "at": 5,
+     "label": "Moleküle im Glas",
+     "value": 1.0,
+     "text": "rund 8 Quadrillionen",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "type": "cards",
+   "brand": true,
+   "items": [
+    {
+     "label": "Moleküle im Glas",
+     "value": "8,4 Quadrillionen",
+     "color": "teal"
+    },
+    {
+     "label": "Gläser im Ozean",
+     "value": "5,3 Trilliarden",
+     "color": "pink"
+    }
+   ]
+  }
+ ]
+}
