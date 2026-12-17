@@ -4,10 +4,6 @@
   {
    "thema": "Reiskörner auf dem Schachbrett",
    "idee": "Hook: 2^64 minus 1 Körner; reine Rechnung, Masse je Korn per Quelle prüfen"
-  },
-  {
-   "thema": "Atome im Wassertropfen",
-   "idee": "Hook: Zahl Wassermoleküle je Tropfen; Avogadro-Konstante BIPM, Tropfenmasse als Annahme kennzeichnen"
   }
  ],
  "verbraucht": [
@@ -19,6 +15,7 @@
   "Der Everest im Marianengraben",
   "Zellen im Körper",
   "Herzschläge im Leben",
-  "Das Licht der Nachbarsterne (Reise nach Proxima Centauri)"
+  "Das Licht der Nachbarsterne (Reise nach Proxima Centauri)",
+  "Moleküle im Glas Wasser gegen Gläser im Ozean"
  ]
 }

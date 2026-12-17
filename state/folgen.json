@@ -159,7 +159,7 @@
   {
    "nr": 11,
    "thema": "Moleküle im Glas Wasser gegen Gläser im Ozean",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-17",
    "quellen": [
     "https://oceanservice.noaa.gov/facts/oceanwater.html",
@@ -167,7 +167,10 @@
     "https://ciaaw.org/abridged-atomic-weights.htm"
    ],
    "titel": "Mehr Moleküle im Glas als Gläser im Ozean: Wie kommt das? #Shorts",
-   "dauer": "0:39"
+   "dauer": "0:39",
+   "video_id": "V9JhEzydBpY",
+   "link": "https://www.youtube.com/watch?v=V9JhEzydBpY",
+   "hinweis": "Automatisch hochgeladen ~15:15 Uhr, privat mit publish_at 2026-12-17T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
   }
  ]
 }
