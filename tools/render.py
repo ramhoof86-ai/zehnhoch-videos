@@ -4,7 +4,10 @@ Aufruf: render.py <audio.mp3> <words.json> <episode.json> <outdir>
   words.json  = Liste {"text","start"} aus ElevenLabs (Audio-Tags wie "[curious," werden ignoriert)
   episode.json = {"sentences":[{"text","sub"}], "scenes":[{"first":int,"type":...}]}
 Schreibt <outdir>/video.mp4 und <outdir>/kontaktbogen.png und gibt einen JSON-Pruefbericht aus.
-Szenentypen: counter, timeline, cards, bars. Letzte Szene zeigt Marke ZEHNHOCH.
+Szenentypen: counter, timeline, cards, bars, board. Letzte Szene zeigt Marke ZEHNHOCH.
+Optional "okto": true in der Episode: Okto (tools/maskottchen.py, muss neben render.py liegen) moderiert unten
+ueber den Untertiteln; Stimmung pro Szene mit "mood" (calm, alert, focus). Inhalte bleiben dann oberhalb y 1190.
+counter mit "static": true zeigt die Zielzahl sofort (Hook im ersten Bild).
 """
 import sys, json, subprocess, re, os
 from PIL import Image, ImageDraw, ImageFont
@@ -105,19 +108,21 @@ def center(d, text, y, font, fill):
     d.text(((W - (bb[2] - bb[0])) / 2 - bb[0], y), text, font=font, fill=fill)
 def rr(d, box, r, fill=None, outline=None, width=2): d.rounded_rectangle(box, r, fill=fill, outline=outline, width=width)
 
+OKTO = {"on": False}
 def sc_counter(d, t, a, b, sc, T_):
     col = C(sc.get("color", "amber"))
     center(d, sc["title"], 200, F(66), col)
-    p = prog(t, a + 0.5, b - 1.2)
+    p = 1.0 if sc.get("static") else prog(t, a + 0.5, b - 1.2)
     v = sc["from"] + (sc["to"] - sc["from"]) * p
     dec = sc.get("decimals", 0)
     center(d, de(v, dec) if p < 0.995 else de(sc["to"], dec), 560, F(170), C("white"))
     center(d, sc.get("unit", ""), 790, F(76), col)
     ni = sc.get("note_at")
-    if ni is not None and t >= T_.sent(ni):
-        q = prog(t, T_.sent(ni), T_.sent(ni) + 0.5)
-        rr(d, (90, 980 + int((1 - q) * 40), 990, 1180 + int((1 - q) * 40)), 40, fill=CARD, outline=C(sc.get("note_color", "teal")), width=5)
-        center(d, sc["note"], 1040 + int((1 - q) * 40), F(72), C(sc.get("note_color", "teal")))
+    if ni is not None and (t >= T_.sent(ni) or (sc.get("static") and ni == 0)):
+        q = 1.0 if (sc.get("static") and ni == 0) else prog(t, T_.sent(ni), T_.sent(ni) + 0.5)
+        oy = -70 if OKTO["on"] else 0
+        rr(d, (90, 980 + oy + int((1 - q) * 40), 990, 1180 + oy + int((1 - q) * 40)), 40, fill=CARD, outline=C(sc.get("note_color", "teal")), width=5)
+        center(d, sc["note"], 1040 + oy + int((1 - q) * 40), F(72), C(sc.get("note_color", "teal")))
 
 def sc_timeline(d, t, a, b, sc, T_):
     center(d, sc["title"], 170, F(60), C(sc.get("color", "teal")))
@@ -152,8 +157,9 @@ def sc_cards(d, t, a, b, sc, T_):
     if sc.get("brand", True):
         q = prog(t, a + 1.8, a + 2.4)
         k = lambda c: tuple(int(C("white")[i] * q + C("dim")[i] * (1 - q)) for i in range(3))
-        center(d, "ZEHNHOCH", 1150, F(100), k(0))
-        center(d, "Zahlen, die man nicht fühlen kann", 1280, F(42), C("amber"))
+        yb = 860 if OKTO["on"] else 1150
+        center(d, "ZEHNHOCH", yb, F(100), k(0))
+        center(d, "Zahlen, die man nicht fühlen kann", yb + 130, F(42), C("amber"))
 
 def sc_bars(d, t, a, b, sc, T_):
     center(d, sc["title"], 200, F(64), C(sc.get("color", "amber")))
@@ -169,9 +175,51 @@ def sc_bars(d, t, a, b, sc, T_):
         if q > 0.95: d.text((90, y + 175), it["text"], font=F(44), fill=col)
         y += 330
     if sc.get("note") and t >= T_.sent(sc.get("note_at", sc["first"])):
-        center(d, sc["note"], 1400 - 30, F(46), C("pink"))
+        center(d, sc["note"], (1080 if OKTO["on"] else 1370), F(46), C("pink"))
 
-SC_FN = {"counter": sc_counter, "timeline": sc_timeline, "cards": sc_cards, "bars": sc_bars}
+def sc_board(d, t, a, b, sc, T_):
+    """Schachbrett: Felder fuellen sich nacheinander (Verdopplung), Beschriftungen je Satz."""
+    center(d, sc["title"], 170, F(60), C(sc.get("color", "amber")))
+    n, cs, x0, y0 = 8, 96, 156, 330
+    t0 = T_.sent(sc.get("fill_from", sc["first"])); t1 = T_.sent(sc.get("fill_to", sc["first"] + 1))
+    k = int(64 * prog(t, t0, t1)) if t >= t0 else 0
+    if t >= t1: k = 64
+    for i in range(64):
+        r, c = divmod(i, 8)
+        X, Y = x0 + c * cs, y0 + (7 - r) * cs if sc.get("bottom_up", False) else y0 + r * cs
+        base = (34, 48, 88) if (r + c) % 2 == 0 else (22, 32, 64)
+        d.rectangle((X, Y, X + cs - 2, Y + cs - 2), fill=base)
+        if i < k:
+            q = (i + 1) / 64; col = C(sc.get("fill", "amber"))
+            f = tuple(int(base[j] + (col[j] - base[j]) * (0.25 + 0.75 * q)) for j in range(3))
+            m = int(4 + 40 * q ** 0.8)
+            d.rectangle((X + 48 - m, Y + 48 - m, X + 48 + m - 2, Y + 48 + m - 2), fill=f)
+            if i < sc.get("numbers", 6):
+                center_txt = str(2 ** i); fnt = F(34)
+                bb = d.textbbox((0, 0), center_txt, font=fnt)
+                d.text((X + 47 - (bb[2] - bb[0]) / 2 - bb[0], Y + 28), center_txt, font=fnt, fill=C("white"), stroke_width=3, stroke_fill=BG)
+    if k >= 64:
+        X, Y = x0 + 7 * cs, y0 + 7 * cs
+        d.rectangle((X - 3, Y - 3, X + cs + 1, Y + cs + 1), outline=C("pink"), width=7)
+    for lab in sc.get("labels", []):
+        ts = T_.sent(lab["at"])
+        if t < ts or ("until" in lab and t >= T_.sent(lab["until"])): continue
+        q = prog(t, ts, ts + 0.4); col = C(lab.get("color", "white"))
+        y = lab.get("y", 1110) + int((1 - q) * 30)
+        center(d, lab["text"], y, F(lab.get("size", 54)), col)
+
+SC_FN = {"counter": sc_counter, "timeline": sc_timeline, "cards": sc_cards, "bars": sc_bars, "board": sc_board}
+
+_SPR = {}
+def okto_layer(im, t, mood):
+    import maskottchen
+    PH = 48; per = 2 * 3.14159265 / 1.7
+    ph = int((t % per) / per * PH)
+    key = (mood, ph)
+    if key not in _SPR: _SPR[key] = maskottchen.okto_sprite(OKTO["size"], mood, ph / PH * per)
+    sp = _SPR[key]; n, nh = sp.size
+    bob = int(7 * __import__("math").sin(t * 2.4))
+    im.paste(sp, (int(W / 2 - n / 2), int(OKTO["y"] - nh * 0.37 + bob)), sp)
 
 def subtitle(d, t, ep, T_):
     for i, s in enumerate(ep["sentences"]):
@@ -187,6 +235,7 @@ def frame(t, ep, T_, ranges):
     im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
     k = max(i for i in range(len(ranges)) if t >= ranges[i][0] - 1e-9)
     sc = ep["scenes"][k]; SC_FN[sc["type"]](d, t, ranges[k][0], ranges[k][1], sc, T_)
+    if OKTO["on"]: okto_layer(im, t, sc.get("mood", "calm")); d = ImageDraw.Draw(im)
     subtitle(d, t, ep, T_)
     return im
 
@@ -194,6 +243,9 @@ def main():
     audio, wj, ej, out = sys.argv[1:5]
     os.makedirs(out, exist_ok=True)
     words = json.load(open(wj)); ep = json.load(open(ej))
+    if ep.get("okto"):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        OKTO.update(on=True, size=ep.get("okto_size", 105), y=ep.get("okto_y", 1300))
     p = plan(audio, words, ep); T_ = T(p)
     ep["scenes"][0]["first"] = 0
     ranges = []

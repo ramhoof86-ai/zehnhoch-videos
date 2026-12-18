@@ -1,11 +1,6 @@
 {
  "regel": "Jedes Thema nur einmal. Vor der Wahl state/folgen.json und diese Liste lesen. Neue Themen müssen eine Größenordnung, einen Maßstab oder einen Vergleich erklären, der sich animieren lässt, und jede Kernzahl braucht eine Primär- oder Behördenquelle.",
- "vorgemerkt": [
-  {
-   "thema": "Reiskörner auf dem Schachbrett",
-   "idee": "Hook: 2^64 minus 1 Körner; reine Rechnung, Masse je Korn per Quelle prüfen"
-  }
- ],
+ "vorgemerkt": [],
  "verbraucht": [
   "1 Million vs. 1 Milliarde Sekunden",
   "Erdgeschichte als 24-Stunden-Tag",
@@ -16,6 +11,7 @@
   "Zellen im Körper",
   "Herzschläge im Leben",
   "Das Licht der Nachbarsterne (Reise nach Proxima Centauri)",
-  "Moleküle im Glas Wasser gegen Gläser im Ozean"
+  "Moleküle im Glas Wasser gegen Gläser im Ozean",
+  "Reiskörner auf dem Schachbrett"
  ]
 }

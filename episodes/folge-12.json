@@ -1,0 +1,140 @@
+{
+ "id": "folge-12-reis-schachbrett",
+ "okto": true,
+ "okto_size": 130,
+ "okto_y": 1270,
+ "sentences": [
+  {
+   "text": "Dieses Schachbrett braucht über fünfhundert Jahre Welternte.",
+   "sub": "Dieses Schachbrett braucht\nüber 500 Jahre Welternte."
+  },
+  {
+   "text": "Ein Reiskorn aufs erste Feld, zwei aufs zweite.",
+   "sub": "Ein Reiskorn aufs erste Feld,\nzwei aufs zweite."
+  },
+  {
+   "text": "Und auf jedes weitere Feld doppelt so viele.",
+   "sub": "Und auf jedes weitere Feld\ndoppelt so viele."
+  },
+  {
+   "text": "Auf Feld vierundsechzig liegen allein über neun Trillionen Körner.",
+   "sub": "Feld 64 allein: über\n9 Trillionen Körner."
+  },
+  {
+   "text": "Zusammen sind es über achtzehn Trillionen.",
+   "sub": "Zusammen: über\n18 Trillionen Körner."
+  },
+  {
+   "text": "Ein Reiskorn wiegt rund sechzehn Milligramm.",
+   "sub": "Ein Reiskorn wiegt\nrund 16 Milligramm."
+  },
+  {
+   "text": "Das sind fast dreihundert Milliarden Tonnen Reis.",
+   "sub": "Das sind fast 300\nMilliarden Tonnen Reis."
+  },
+  {
+   "text": "Die ganze Welt erntet im Jahr rund fünfhundertfünfzig Millionen Tonnen.",
+   "sub": "Die Welt erntet im Jahr\nrund 550 Millionen Tonnen."
+  },
+  {
+   "text": "Zahlen lügen nicht. Gefühle schon.",
+   "sub": "Zahlen lügen nicht.\nGefühle schon."
+  },
+  {
+   "text": "Dieses Schachbrett braucht über fünfhundert Jahre Welternte.",
+   "sub": "Dieses Schachbrett braucht\nüber 500 Jahre Welternte."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen.",
+   "sub": "Folge mir für mehr Zahlen."
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "static": true,
+   "mood": "alert",
+   "title": "Reis auf dem Schachbrett",
+   "color": "amber",
+   "from": 0,
+   "to": 500,
+   "decimals": 0,
+   "unit": "Jahre Welternte",
+   "note": "für ein Schachbrett",
+   "note_at": 0,
+   "note_color": "pink"
+  },
+  {
+   "first": 1,
+   "type": "board",
+   "mood": "focus",
+   "title": "Jedes Feld: doppelt so viel",
+   "color": "amber",
+   "fill": "amber",
+   "fill_from": 1,
+   "fill_to": 3,
+   "numbers": 6,
+   "labels": [
+    {
+     "at": 3,
+     "until": 4,
+     "text": "Feld 64: 9,2 Trillionen",
+     "color": "pink",
+     "y": 1110,
+     "size": 50
+    },
+    {
+     "at": 4,
+     "text": "Gesamt: 18,4 Trillionen",
+     "color": "teal",
+     "y": 1110,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "type": "bars",
+   "mood": "alert",
+   "title": "Gewicht in Tonnen",
+   "color": "amber",
+   "note": "Über 500-mal die Welternte",
+   "note_at": 7,
+   "items": [
+    {
+     "at": 6,
+     "label": "Reis auf dem Schachbrett",
+     "value": 1.0,
+     "text": "fast 300 Milliarden t",
+     "color": "amber"
+    },
+    {
+     "at": 7,
+     "label": "Welternte in einem Jahr",
+     "value": 0.0019,
+     "text": "rund 0,55 Milliarden t",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "type": "cards",
+   "mood": "calm",
+   "brand": true,
+   "items": [
+    {
+     "label": "Schachbrett",
+     "value": "500+ Jahre",
+     "color": "amber"
+    },
+    {
+     "label": "Reiskörner",
+     "value": "18,4 Trillionen",
+     "color": "teal"
+    }
+   ]
+  }
+ ]
+}
