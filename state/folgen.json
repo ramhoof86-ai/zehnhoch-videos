@@ -176,16 +176,22 @@
    "nr": 12,
    "thema": "Reiskörner auf dem Schachbrett",
    "titel": "Reis auf dem Schachbrett: Über 500 Jahre Welternte? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-18",
    "quellen": [
     "https://npgstest.ars-grin.gov/gringlobal/descriptordetail?id=75030",
     "https://openknowledge.fao.org/server/api/core/bitstreams/0640f1d6-f2a3-4282-87c7-e0be6a4df820/content"
    ],
    "dauer": "0:37",
-   "hinweis": "Erste Folge im neuen Muster mit Okto als Moderator (Auftraggeber im Chat 2026-12-17: heute nur Short, kein Langvideo). In separater Sitzung produziert. Hochgeladen 09:05 Uhr, privat mit publish_at 2026-12-18T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit.",
+   "hinweis": "Erste Folge im neuen Muster mit Okto als Moderator (Auftraggeber im Chat 2026-12-17: heute nur Short, kein Langvideo). In separater Sitzung produziert. Hochgeladen 09:05 Uhr, privat mit publish_at 2026-12-18T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Windsor 2026-12-19: public (published_at 2026-12-18T16:00Z).",
    "video_id": "YGuQhGxwF4Y",
    "link": "https://www.youtube.com/watch?v=YGuQhGxwF4Y"
+  },
+  {
+   "nr": 13,
+   "thema": "Mit dem Auto zur Sonne",
+   "status": "in_arbeit",
+   "datum": "2026-12-19"
   }
  ]
 }

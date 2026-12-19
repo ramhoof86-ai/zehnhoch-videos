@@ -1,0 +1,135 @@
+{
+ "id": "folge-13-auto-zur-sonne",
+ "okto": true,
+ "okto_size": 130,
+ "okto_y": 1270,
+ "sentences": [
+  {
+   "text": "Mit dem Auto zur Sonne dauert es über hundertsiebzig Jahre.",
+   "sub": "Mit dem Auto zur Sonne:\nüber 170 Jahre."
+  },
+  {
+   "text": "Du fährst hundert Kilometer pro Stunde, ohne Pause.",
+   "sub": "100 km/h,\nohne Pause."
+  },
+  {
+   "text": "Zum Mond bist du schon nach hundertsechzig Tagen da.",
+   "sub": "Zum Mond: nach\n160 Tagen da."
+  },
+  {
+   "text": "Er ist rund dreihundertvierundachtzigtausend Kilometer entfernt.",
+   "sub": "Der Mond: rund\n384.400 Kilometer."
+  },
+  {
+   "text": "Die Sonne ist rund hundertfünfzig Millionen Kilometer entfernt.",
+   "sub": "Die Sonne: rund\n150 Millionen Kilometer."
+  },
+  {
+   "text": "Das ist fast vierhundertmal so weit.",
+   "sub": "Fast 400-mal\nso weit."
+  },
+  {
+   "text": "Aus hundertsechzig Tagen werden über hundertsiebzig Jahre.",
+   "sub": "Aus 160 Tagen werden\nüber 170 Jahre."
+  },
+  {
+   "text": "Das Licht braucht für den Weg gut acht Minuten.",
+   "sub": "Das Licht braucht\ngut 8 Minuten."
+  },
+  {
+   "text": "Zahlen lügen nicht. Gefühle schon.",
+   "sub": "Zahlen lügen nicht.\nGefühle schon."
+  },
+  {
+   "text": "Mit dem Auto zur Sonne dauert es über hundertsiebzig Jahre.",
+   "sub": "Mit dem Auto zur Sonne:\nüber 170 Jahre."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen.",
+   "sub": "Folge mir für mehr Zahlen."
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "static": true,
+   "mood": "alert",
+   "title": "Mit dem Auto zur Sonne",
+   "color": "amber",
+   "from": 0,
+   "to": 170,
+   "decimals": 0,
+   "unit": "Jahre Fahrt",
+   "note": "bei 100 km/h, ohne Pause",
+   "note_at": 0,
+   "note_color": "pink"
+  },
+  {
+   "first": 2,
+   "type": "bars",
+   "mood": "focus",
+   "title": "Entfernung in Millionen km",
+   "color": "amber",
+   "note": "Fast 400-mal so weit",
+   "note_at": 5,
+   "items": [
+    {
+     "at": 3,
+     "label": "Erde bis Mond",
+     "value": 0.0026,
+     "text": "rund 0,38 Mio. km",
+     "color": "teal"
+    },
+    {
+     "at": 4,
+     "label": "Erde bis Sonne",
+     "value": 1.0,
+     "text": "rund 150 Mio. km",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "type": "cards",
+   "mood": "alert",
+   "brand": false,
+   "items": [
+    {
+     "label": "Auto zum Mond",
+     "value": "160 Tage",
+     "color": "teal"
+    },
+    {
+     "label": "Auto zur Sonne",
+     "value": "170 Jahre",
+     "color": "amber"
+    },
+    {
+     "label": "Licht zur Sonne",
+     "value": "8 Minuten",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "type": "cards",
+   "mood": "calm",
+   "brand": true,
+   "items": [
+    {
+     "label": "Auto zur Sonne",
+     "value": "170+ Jahre",
+     "color": "amber"
+    },
+    {
+     "label": "Entfernung",
+     "value": "150 Mio. km",
+     "color": "teal"
+    }
+   ]
+  }
+ ]
+}
