@@ -190,10 +190,17 @@
   {
    "nr": 13,
    "thema": "Mit dem Auto zur Sonne",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-19",
    "titel": "Mit dem Auto: 160 Tage zum Mond, aber wie lange zur Sonne? #Shorts",
-   "dauer": "0:37"
+   "dauer": "0:37",
+   "video_id": "inTYHAkdQNQ",
+   "link": "https://www.youtube.com/watch?v=inTYHAkdQNQ",
+   "quellen": [
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+    "https://syrte.obspm.fr/IAU_resolutions/Res_IAU2012_B2.pdf"
+   ],
+   "hinweis": "Automatisch hochgeladen ~15:27 Uhr, privat mit publish_at 2026-12-19T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
   }
  ]
 }
