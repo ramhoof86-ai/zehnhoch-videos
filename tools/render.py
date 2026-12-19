@@ -67,6 +67,7 @@ def plan(audio, words, ep):
         st.append(chunk[0]["start"]); last = chunk[-1]["start"]; idx += n
         e = next((a for a, b in sil if a >= last), total)
         en.append(e)
+    for i in range(len(en) - 1): en[i] = min(en[i], st[i + 1])
     if idx != len(ws): print("WARNUNG: uebrige Woerter", len(ws) - idx, file=sys.stderr)
     cuts = []
     for sc in ep["scenes"][1:]:
@@ -222,7 +223,7 @@ def okto_layer(im, t, mood):
     im.paste(sp, (int(W / 2 - n / 2), int(OKTO["y"] - nh * 0.37 + bob)), sp)
 
 def subtitle(d, t, ep, T_):
-    for i, s in enumerate(ep["sentences"]):
+    for i, s in reversed(list(enumerate(ep["sentences"]))):
         a, b = T_.sent(i) - 0.05, T_.sent_end(i) + 0.2
         if a <= t <= b:
             lines = s["sub"].split("\n"); fnt = F(60); y = 1480 - (len(lines) - 1) * 40

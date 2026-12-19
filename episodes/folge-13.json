@@ -61,7 +61,7 @@
    "to": 170,
    "decimals": 0,
    "unit": "Jahre Fahrt",
-   "note": "bei 100 km/h, ohne Pause",
+   "note": "bei 100 km/h",
    "note_at": 0,
    "note_color": "pink"
   },
