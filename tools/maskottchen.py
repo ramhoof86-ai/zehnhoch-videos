@@ -65,49 +65,6 @@ def okto_sprite(size, mood="calm", t=0.0):
     # Arme (hintere zuerst)
     for i in (0, 7, 1, 6, 2, 5, 3, 4):
         _arm(layer, d, ox + (i - 3.5) * 6.2 * u, oy + 20 * u, u, i, t)
-    d.ellipse((ox - 24 * u, oy + 12 * u, ox + 24 * u, oy + 36 * u), fill=(170, 60, 94, 255))   # Ansatz der Arme
-    # Mantel: Dunkelviolett -> Burgund -> Koralle
-ARM  = [(0, (140, 44, 90)), (0.5, (196, 78, 94)), (1, (240, 150, 120))]       # Arme: Basis dunkel, Spitze hell
-SUCK = (252, 214, 196); SUCK_D = (214, 120, 118)
-GLOW = (255, 196, 70); GLOW_L = (255, 238, 170); IRIS = (232, 160, 40); INK = (14, 10, 28); SCL = (238, 226, 200)
-
-def _arm(layer, d, x0, y0, u, i, t):
-    side = -1 if i < 4 else 1                       # links / rechts
-    k4 = abs(i - 3.5) / 3.5                         # 0 innen .. 1 aussen
-    th0 = math.pi / 2 - side * (0.20 + 0.95 * k4)    # Startrichtung: nach unten, aussen flacher
-    L = (74 + 26 * k4) * u
-    n = 130; ds = L / n; x, y = x0, y0
-    pts = []
-    ph = i * 1.3
-    for k in range(n):
-        s = k / (n - 1)
-        sway = math.sin(s * 3.4 + ph + t * 1.7) * 0.42 * (0.3 + s)
-        back = side * (0.55 * k4) * (s ** 0.8)                    # aussen: Bogen nach unten/innen zurueck
-        curl = ((max(0, s - 0.62) / 0.38) ** 1.7) * (2.6 + 0.5 * k4) * (-side)
-        ang = th0 + sway + back + curl
-        x += math.cos(ang) * ds; y += math.sin(ang) * ds
-        r = (8.4 * (1 - s) ** 0.9 + 1.0) * u
-        pts.append((x, y, r, ang, s))
-    for (px, py, r, ang, s) in pts:                                     # Koerper des Arms
-        c = _grad(ARM, s)
-        d.ellipse((px - r, py - r, px + r, py + r), fill=c + (255,))
-    for j, (px, py, r, ang, s) in enumerate(pts):                       # Saugnaepfe, zwei Reihen, zur Spitze kleiner
-        if 0.07 < s < 0.93 and j % 5 == 0:
-            nx, ny = -math.sin(ang) * (-side), math.cos(ang) * (-side)  # Innenseite der Kruemmung
-            for off in (0.32, 0.72):
-                cx_, cy_ = px + nx * r * off, py + ny * r * off
-                rr = r * 0.26
-                d.ellipse((cx_ - rr, cy_ - rr, cx_ + rr, cy_ + rr), fill=SUCK + (255,))
-    return pts
-
-def okto_sprite(size, mood="calm", t=0.0):
-    """liefert Okto als RGBA-Bild (Breite 2.5*size, Hoehe 2*size); Kopfmitte bei 37 % der Hoehe"""
-    n = int(size * 2.5); nh = int(size * 2.0); W, H = n * S, nh * S
-    u = size * S / 100.0; ox, oy = W / 2, H * 0.37
-    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
-    # Arme (hintere zuerst)
-    for i in (0, 7, 1, 6, 2, 5, 3, 4):
-        _arm(layer, d, ox + (i - 3.5) * 6.2 * u, oy + 20 * u, u, i, t)
     # Schwimmhaut zwischen den Armen (dunkler Verlauf am Ansatz)
     web = Image.new("L", (W, H), 0); wd = ImageDraw.Draw(web)
     wd.polygon([(ox - 31 * u, oy + 18 * u), (ox + 31 * u, oy + 18 * u), (ox + 20 * u, oy + 46 * u), (ox - 20 * u, oy + 46 * u)], fill=255)
