@@ -206,14 +206,17 @@
    "nr": 14,
    "thema": "Die ganze Menschheit im Würfel",
    "titel": "Alle 8,2 Milliarden Menschen in einen Würfel: Wie groß wäre er? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-20",
    "dauer": "0:36",
    "quellen": [
     "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3408371",
     "https://www.igkb.org/fileadmin/user_upload/Downloads/Publikationen/Fachpublikationen/IGKB_Bilanz_Bodensee_Zustand-Fakten-Perspektiven_komp.pdf"
-   ]
+   ],
+   "video_id": "lb7EIkaUe2I",
+   "link": "https://www.youtube.com/watch?v=lb7EIkaUe2I",
+   "hinweis": "Automatisch hochgeladen ~15:20 Uhr, privat mit publish_at 2026-12-20T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
   }
  ]
 }
