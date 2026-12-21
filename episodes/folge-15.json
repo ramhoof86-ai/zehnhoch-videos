@@ -1,0 +1,145 @@
+{
+ "id": "folge-15-erden-in-der-sonne",
+ "okto": true,
+ "okto_size": 130,
+ "okto_y": 1270,
+ "sentences": [
+  {
+   "text": "Für die Sonne ist die Erde eine Erbse.",
+   "sub": "Für die Sonne ist\ndie Erde eine Erbse."
+  },
+  {
+   "text": "Der Sonnenradius misst fast siebenhunderttausend Kilometer.",
+   "sub": "Sonnenradius: fast\n700.000 Kilometer."
+  },
+  {
+   "text": "Der Erdradius kommt auf gut sechstausenddreihundert.",
+   "sub": "Erdradius: gut\n6.300 Kilometer."
+  },
+  {
+   "text": "Die Sonne ist also gut hundertneunmal so breit.",
+   "sub": "Die Sonne ist gut\n109-mal so breit."
+  },
+  {
+   "text": "Fürs Volumen rechnet man das dreimal.",
+   "sub": "Fürs Volumen rechnet\nman das dreimal."
+  },
+  {
+   "text": "Das macht rund eine Million dreihunderttausend Erden.",
+   "sub": "Das macht rund 1,3 Millionen\nErden."
+  },
+  {
+   "text": "Wäre die Erde eine Erbse von einem Zentimeter, wäre die Sonne über einen Meter groß.",
+   "sub": "Erde = Erbse (1 cm)?\nSonne = über 1 Meter."
+  },
+  {
+   "text": "Für die Sonne ist die Erde eine Erbse.",
+   "sub": "Für die Sonne ist\ndie Erde eine Erbse."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen.",
+   "sub": "Folge mir für mehr Zahlen."
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "static": true,
+   "mood": "alert",
+   "title": "Erden in der Sonne",
+   "color": "amber",
+   "from": 0,
+   "to": 1300000,
+   "decimals": 0,
+   "unit": "Erden passen hinein",
+   "note": "Erde = Erbse",
+   "note_at": 0,
+   "note_color": "pink"
+  },
+  {
+   "first": 1,
+   "type": "cards",
+   "mood": "focus",
+   "brand": false,
+   "items": [
+    {
+     "label": "Sonnenradius",
+     "value": "695.700 km",
+     "color": "amber"
+    },
+    {
+     "label": "Erdradius",
+     "value": "6.378 km",
+     "color": "teal"
+    },
+    {
+     "label": "Verhältnis",
+     "value": "109 : 1",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "type": "bars",
+   "mood": "alert",
+   "title": "Rauminhalt in Erdvolumen",
+   "color": "amber",
+   "note": "109 × 109 × 109",
+   "note_at": 4,
+   "items": [
+    {
+     "at": 4,
+     "label": "Erde",
+     "value": 0.02,
+     "text": "1",
+     "color": "teal"
+    },
+    {
+     "at": 5,
+     "label": "Sonne",
+     "value": 1.0,
+     "text": "1,3 Mio.",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "type": "cards",
+   "mood": "focus",
+   "brand": false,
+   "items": [
+    {
+     "label": "Erde",
+     "value": "Erbse, 1 cm",
+     "color": "teal"
+    },
+    {
+     "label": "Sonne",
+     "value": "Ball, 1,09 m",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "type": "cards",
+   "mood": "calm",
+   "brand": true,
+   "items": [
+    {
+     "label": "Schätzung?",
+     "value": "Kommentare",
+     "color": "pink"
+    },
+    {
+     "label": "Erden in der Sonne",
+     "value": "1,3 Mio.",
+     "color": "amber"
+    }
+   ]
+  }
+ ]
+}

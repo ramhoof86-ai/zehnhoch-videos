@@ -206,7 +206,7 @@
    "nr": 14,
    "thema": "Die ganze Menschheit im Würfel",
    "titel": "Alle 8,2 Milliarden Menschen in einen Würfel: Wie groß wäre er? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-20",
    "dauer": "0:36",
    "quellen": [
@@ -216,7 +216,18 @@
    ],
    "video_id": "lb7EIkaUe2I",
    "link": "https://www.youtube.com/watch?v=lb7EIkaUe2I",
-   "hinweis": "Automatisch hochgeladen ~15:20 Uhr, privat mit publish_at 2026-12-20T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
+   "hinweis": "Automatisch hochgeladen ~15:20 Uhr, privat mit publish_at 2026-12-20T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Windsor 2026-12-21: public (published_at 2026-12-20T16:00Z)."
+  },
+  {
+   "nr": 15,
+   "thema": "Wie viele Erden passen in die Sonne?",
+   "titel": "Für die Sonne ist die Erde eine Erbse: Wie viele passen hinein? #Shorts",
+   "status": "upload_gestartet",
+   "datum": "2026-12-21",
+   "dauer": "0:28",
+   "quellen": [
+    "https://www.iau.org/common/Uploaded%20files/IAUGA2015-Resolution-B3-recommended-nominal-conversion.pdf"
+   ]
   }
  ]
 }
