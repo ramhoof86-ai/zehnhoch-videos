@@ -25,7 +25,8 @@ COL = {"amber": (255, 183, 51), "teal": (45, 212, 191), "pink": (244, 114, 182),
        "green": (74, 222, 128), "red": (248, 90, 90), "white": (240, 244, 255), "dim": (130, 146, 184)}
 def C(x): return COL.get(x, x if isinstance(x, (tuple, list)) else COL["white"])
 
-PAD_START, PAD_END = 0.45, 1.4
+# 2026-12-21: Stille am Anfang und kuenstliche Pausen fast entfernt (Wegwisch-Quote zu hoch).
+PAD_START, PAD_END = 0.05, 1.0
 
 def sh(cmd): return subprocess.run(cmd, capture_output=True, text=True)
 
@@ -75,9 +76,7 @@ def plan(audio, words, ep):
         cand = [(a, b) for a, b in sil if s0 - 0.2 <= b <= s0 + 0.08]
         cuts.append((cand[-1][0] + cand[-1][1]) / 2 if cand else s0 - 0.05)
     n = len(ep["scenes"])
-    gap = 0.95
-    base = total + PAD_START + PAD_END + gap * (n - 1)
-    if base < 31: gap = min(1.5, (31 - total - PAD_START - PAD_END) / (n - 1))
+    gap = 0.3  # kurzer Atemzug am Szenenwechsel; KEIN Strecken auf eine Mindestlaenge mehr
     return dict(total=total, st=st, en=en, cuts=cuts, gap=gap)
 
 # ---------- Zeitabbildung ----------
@@ -275,7 +274,7 @@ def main():
     rep = dict(dauer=round(float(info["format"]["duration"]), 2), streams=[s["codec_type"] for s in info["streams"]],
                aufloesung=[(s.get("width"), s.get("height")) for s in info["streams"] if s["codec_type"] == "video"],
                lueckenlaenge=round(p["gap"], 2), satz_starts=[round(T_.sent(i), 2) for i in range(len(ep["sentences"]))],
-               szenen=[(round(a, 2), round(b, 2)) for a, b in ranges], dauer_ok=30 <= dur <= 45)
+               szenen=[(round(a, 2), round(b, 2)) for a, b in ranges], dauer_ok=18 <= dur <= 40)
     json.dump(rep, open(os.path.join(out, "bericht.json"), "w"), indent=1)
     print(json.dumps(rep, ensure_ascii=False))
 

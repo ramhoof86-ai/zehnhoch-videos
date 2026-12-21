@@ -1,6 +1,8 @@
 # Zehnhoch: Ablauf eines täglichen Laufs
 
-Kanal: "Zehnhoch – Zahlen, die man nicht fühlen kann" (deutsch, YouTube Shorts, 9:16, 30–45 s).
+Kanal: "Zehnhoch – Zahlen, die man nicht fühlen kann" (deutsch, YouTube Shorts, 9:16, 18–35 s).
+
+**NEU ab 2026-12-21 (Auftraggeber im Chat): Hook-Regeln (`WACHSTUM.md`, Abschnitt "Hook 2.0") und Affiliate-Block in der Beschreibung (Schritt 9) sind Pflicht.** Grund: Seit Folge 3 wischen 60–77 % der Zuschauer in den ersten Sekunden weg; der Kanal soll zudem über Amazon-Affiliate-Links Geld einbringen.
 Jeder Lauf ist eine neue Sitzung ohne Gedächtnis. Alles Dauerhafte steht in diesem Repository
 (ramhoof86-ai/zehnhoch-videos): `state/folgen.json`, `state/themen.json`, `state/stimmprofil.json`,
 `state/modus.json`, `tools/render.py`, `episodes/`, `lauf-log/`.
@@ -15,7 +17,7 @@ Jeder Lauf ist eine neue Sitzung ohne Gedächtnis. Alles Dauerhafte steht in die
 - Pro Lauf höchstens eine Veröffentlichung. Ist heute (Europe/Berlin) schon eine Folge mit `datum` von heute und Status `oeffentlich` eingetragen: nichts tun.
 - Jede Kernzahl der Folge hat eine Quelle (Link in `quellen`). Ohne belegbaren Fakt keine Folge.
 - Nie eine Aufnahme zweimal erzeugen "zum Probieren" (jede kostet Credits). Nie einen Upload wiederholen, ohne vorher zu prüfen, ob die Folge schon online ist.
-- Skript fürs Ohr: kein "Wusstest du schon", direkt beginnen, enden, wenn die Frage beantwortet ist; letzter Satz immer "Folge mir für mehr Zahlen, die man nicht fühlen kann." Zahlen im gesprochenen Text ausschreiben (viereinhalb, einundzwanzig), keine Abkürzungen. Gesprochen 62–85 Wörter (ergibt mit den Pausen 30–45 s).
+- Skript fürs Ohr: kein "Wusstest du schon", direkt beginnen, enden, wenn die Frage beantwortet ist; letzter Satz immer "Folge mir für mehr Zahlen, die man nicht fühlen kann." Zahlen im gesprochenen Text ausschreiben (viereinhalb, einundzwanzig), keine Abkürzungen. Gesprochen 50–75 Wörter (ergibt 18–35 s; kürzer ist besser, nie mit Pausen strecken).
 
 ## Schritte
 1. **Start**: Repository bereitstellen: liegt es schon im Arbeitsordner (git remote zeigt auf ramhoof86-ai/zehnhoch-videos), `git pull --rebase`; sonst add_repo (ramhoof86-ai/zehnhoch-videos, access push), klonen, register_repo_root. `state/modus.json` lesen. Bei `"testlauf": true`: nur die Zugriffe prüfen (Repo schreiben, ElevenLabs `creative_get_available_assets`, Windsor `get_connectors` und `get_data`, Datum und Uhrzeit in Europe/Berlin) und in `lauf-log/testlauf.md` berichten, sonst nichts erzeugen, nichts veröffentlichen, nichts bezahlen. Liegt das heutige Datum (Europe/Berlin) vor `start_ab`: nichts tun und beenden.
@@ -30,16 +32,29 @@ Jeder Lauf ist eine neue Sitzung ohne Gedächtnis. Alles Dauerhafte steht in die
    `set -euo pipefail` / `python3 "$RENDER_PY_FILE" "$VOICE" "$WORDS_FILE" "$EPISODE_FILE" "$TMP/r" >&2` / `cp "$TMP/r/video.mp4" "$OUT/folge.mp4"`.
    Mit `creative_run_flow_nodes` starten, per `creative_get_flow_run_status` abwarten. Ergebnis: `content_url` des Videos (zeitlich begrenzt gültig, sofort hochladen) plus `duration_secs`, `width`, `height`.
 8. **Prüfung** (alles muss bestehen, sonst Fehler beheben und neu rendern – höchstens 2 Wiederholungen des Renderns, die Aufnahme bleibt dieselbe, nur bei falschem gesprochenem Text eine neue Aufnahme):
-   - Dauer 30–45 s, 1080×1920, Video- und Audiospur vorhanden.
+   - Dauer 18–35 s (bis 40 s erlaubt, wenn der Inhalt es braucht), 1080×1920, Video- und Audiospur vorhanden.
+   - Hook 2.0 (WACHSTUM.md): erstes gesprochenes Wort bei unter 0,3 s, im ersten Bild steht schon die große Zahl oder das Rätsel, erster Satz höchstens 8 Wörter, Pointe nicht im ersten Satz verraten.
    - Stimme: in der Generierung der Aufnahme steht die voice_id aus dem Profil.
    - Aussprache: `creative_transcribe_audio` (model eleven_scribe_v1) auf dem Audio-Knoten; Zahlen und Namen mit dem Skript vergleichen.
    - Verständlichkeit: Sätze kurz, Zahlen ausgeschrieben, Frage in den ersten 5 Sekunden, Antwort am Ende.
    - Untertitel: stammen aus den Wortzeiten (Beginn je Satz); zusätzlich ein Kontrollbogen: zweiten Sandbox-Knoten mit `clip` = Video bauen, der mit ffmpeg 12 Bilder zu einem Bild kachelt (Ausgabe .png), mit `creative_get_generations` ansehen: Text lesbar, nichts abgeschnitten, Untertitel nicht im unteren YouTube-Bereich (y > 1600), Inhalt passt zum Gesprochenen.
    - Fakten: jede Zahl im Video gegen die Quelle und die Rechnung aus Schritt 4.
-9. **Upload** (Der Lauf startet um 15:00 Uhr Europe/Berlin (Auftraggeber, 2026-12-13: früher beginnen, damit die Recherche Zeit hat); der Upload soll bis 16:50 Uhr fertig sein; Veröffentlichung 17:00 Uhr über `publish_at`; die Adresse aus Schritt 7 läuft ab, deshalb unmittelbar vor dem Upload `creative_get_flow_run_status` erneut abfragen und die frische `content_url` nehmen; vorher in `folgen.json` Status `upload_gestartet` mit Titel eintragen, committen und pushen): Windsor `execute_action` connector `youtube`, action `upload_video`, account `160236`, params: `video_url` = content_url, `title` (≤ 100 Zeichen, Frage oder Aussage, endet mit ` #Shorts`), `description` (Zusammenfassung, Rechnung, Quellenlinks, "Zehnhoch: Zahlen, die man nicht fühlen kann." und Hashtags), `tags`, `made_for_kids: false`, `privacy_status: private`, `publish_at` = heutiges Datum 17:00 Uhr Europe/Berlin (ISO 8601 mit Offset, z. B. 2026-12-13T17:00:00+01:00). Nur ein Versuch; bei Fehler erst Schritt 2 (offener Upload) prüfen, dann höchstens ein zweiter Versuch.
+9. **Upload** (Der Lauf startet um 15:00 Uhr Europe/Berlin (Auftraggeber, 2026-12-13: früher beginnen, damit die Recherche Zeit hat); der Upload soll bis 16:50 Uhr fertig sein; Veröffentlichung 17:00 Uhr über `publish_at`; die Adresse aus Schritt 7 läuft ab, deshalb unmittelbar vor dem Upload `creative_get_flow_run_status` erneut abfragen und die frische `content_url` nehmen; vorher in `folgen.json` Status `upload_gestartet` mit Titel eintragen, committen und pushen): Windsor `execute_action` connector `youtube`, action `upload_video`, account `160236`, params: `video_url` = content_url, `title` (≤ 100 Zeichen, Frage oder Aussage, endet mit ` #Shorts`), `description` (Zusammenfassung, Rechnung, Quellenlinks, "Zehnhoch: Zahlen, die man nicht fühlen kann.", Hashtags und **am Ende immer der Affiliate-Block** nach der Vorlage unten), `tags`, `made_for_kids: false`, `privacy_status: private`, `publish_at` = heutiges Datum 17:00 Uhr Europe/Berlin (ISO 8601 mit Offset, z. B. 2026-12-13T17:00:00+01:00). Nur ein Versuch; bei Fehler erst Schritt 2 (offener Upload) prüfen, dann höchstens ein zweiter Versuch.
 10. **Sichtbarkeit prüfen**: Antwort des Uploads und Windsor get_data (Felder video_title, privacy_status, videourl; Daten kommen aus dem Zwischenspeicher und können hinterherhinken). Ziel ist `private` mit Planzeit 17:00 Uhr (oder bereits `public`). Zeigt es `unlisted`: update_video_details korrigieren. Ist das Video noch nicht in der Liste: Status `bereit_privat_ungeprueft` und beim nächsten Lauf in Schritt 2 nachprüfen.
 11. **Speichern**: `state/folgen.json` (nr, thema, titel, status `eingeplant` (Planzeit 17:00 Uhr gesetzt; erst öffentlich, wenn Windsor `public` zeigt, dann `oeffentlich`), video_id, link, datum = heutiges Datum, quellen), `state/themen.json` (Thema nach `verbraucht`), `episodes/folge-NN.json`, kurzer Bericht in `lauf-log/JJJJ-MM-TT.md`. Committen und pushen (`git -c push.negotiate=true push origin HEAD`); Commit-Nachrichten enden mit den Attributionszeilen aus dem System-Hinweis.
 12. **Abschluss**: PushNotification an den Auftraggeber (Push aufs Handy; der erste Satz wird zum Banner und muss ohne Öffnen verständlich sein, z. B. "Folge eingeplant, erscheint um 17:00 Uhr: <Thema>."; danach Link und Kurzinfo). Bei Fehlern entsprechend zuerst der Fehler: "Folge NICHT bereit: <Grund>." Genauso bei Langvideos (LANGFORM.md). Kurzbericht: Thema, Link, Sichtbarkeit, Credits (ca. 470 pro Folge), Auffälligkeiten.
+
+## Affiliate-Block (Pflicht in jeder Beschreibung, Shorts und Langvideos; Auftraggeber 2026-12-21)
+Amazon-PartnerNet-Tracking-ID: `phinuatray-21` (gehört dem Auftraggeber). Nur Amazon-Suchlinks verwenden, keine einzelnen Produkte (die können ausverkauft sein). Zwei Links, passend zum Thema der Folge, Suchbegriff mit `urllib.parse.quote_plus` kodieren:
+
+```
+🛒 Passend zum Video (Affiliate-Links*):
+▸ <Kategorie 1>: https://www.amazon.de/s?k=<suchbegriff>&tag=phinuatray-21
+▸ <Kategorie 2>: https://www.amazon.de/s?k=<suchbegriff>&tag=phinuatray-21
+
+*Kaufst du über diese Links, bekomme ich eine kleine Provision. Für dich ändert sich am Preis nichts.
+```
+Bewährte Zuordnung: Weltall/Sonne/Sterne → "weltall buch" + "teleskop einsteiger"; Zahlen/Mathe → "zahlen wissen buch" + "mathe rätsel buch"; Körper → "menschlicher körper sachbuch" (+ "mikroskop einsteiger" bei Zellen); Ozean → "tiefsee ozean buch"; Chemie → "chemie experimentierkasten"; Erdgeschichte → "erdgeschichte buch" + "dinosaurier sachbuch"; Geografie → "weltatlas". Keine Medikamente, keine Waffen, keine Produkte für Kinder unter 3 Jahren. Nach dem Upload per get_data (Feld video_description) prüfen, dass `tag=phinuatray-21` in der Beschreibung steht; fehlt er, per `update_video_details` nachtragen. Die Folgen 1 bis 14 wurden am 2026-12-21 nachgerüstet.
 
 ## Kosten pro Folge (Stand 2026-12-06)
 ElevenLabs: Sprachaufnahme ca. 440–470 Credits (ca. 9 US-Cent), Rendern im Flow (Sandbox) einige Credits, Transkription geringfügig. Windsor: Upload über den YouTube-Anschluss, Tageskontingent der YouTube-Schnittstelle (ein Upload kostet ca. 1600 von 10 000 Einheiten). GitHub: kostenlos.

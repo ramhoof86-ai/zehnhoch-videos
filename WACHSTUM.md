@@ -22,6 +22,16 @@
 7. **Analyse jeden Lauf**: vor der neuen Folge per Windsor get_data (Felder video, views, engaged_views, average_view_percentage, likes, comments, shares, subscribers_gained) die Zahlen aller Folgen abrufen und in `state/analyse.json` mit Datum ergänzen. Windsor hängt 1 bis 3 Tage nach; Studio-Zahlen des Auftraggebers haben Vorrang.
 8. Themen mit starkem Hook zuerst (siehe `state/themen.json`).
 
+## Hook 2.0 (ab 2026-12-21, Auftraggeber im Chat; geht Regel 1 vor)
+Befund (Windsor, Folgen 1–14, Stand 2026-12-18): Folge 1 hielt 53 % der Zuschauer über die ersten Sekunden ("engaged views" je Aufruf), seitdem meist nur 23–40 %. Folgen mit unter 30 % bekamen vom Feed kaum Aufrufe (Folge 8: 2, Folge 9: 92, Folge 11: 100). 97 % der Aufrufe kommen aus dem Shorts-Feed, also entscheidet die erste Sekunde. Ursachen im Renderer: 0,45 s Stille am Anfang und bis zu 1,5 s Pause an jedem Szenenwechsel, um auf 31 s zu strecken (am 2026-12-21 entfernt). Ursache im Skript: Der erste Satz verrät die ganze Antwort, danach gibt es keinen Grund mehr dranzubleiben.
+1. **Sofort-Start**: Das erste Wort fällt bei unter 0,3 s. Im ersten Bild steht schon die große Zahl (counter mit `"static": true`) oder das Rätsel als Titel. Kein Logo, kein Okto-Auftritt vor dem ersten Wort.
+2. **Neugier-Lücke**: Der erste Satz (höchstens 8 Wörter) stellt eine kaum glaubliche Behauptung oder einen Gegensatz auf, verrät aber NICHT das Endergebnis. Gut: "Dieses Glas Wasser schlägt den ganzen Ozean." Schlecht: "Alle Menschen passen in einen Würfel unter achthundert Metern." (Antwort schon verraten.) Die genaue Zahl kommt erst im vorletzten Satz.
+3. **Bild bewegt sich in der ersten Sekunde** (Zähler läuft, Balken wächst, Zoom). Kein stehendes Titelbild länger als 1 s.
+4. **Kürzer**: 18–35 s. Jeder Satz muss etwas Neues bringen; Herleitung in höchstens 3 Schritten.
+5. **Schluss**: Der letzte Inhaltssatz führt zum ersten Satz zurück (Schleife). Danach "Folge mir für mehr Zahlen." (höchstens 5 Wörter) und die Kommentarfrage als Karte.
+6. **Titel**: Behauptung oder Gegensatz, Ergebnis nicht verraten, keine Wiederholung von "Wie kommt das?" in zwei Folgen hintereinander.
+7. **Messen**: In `state/analyse.json` je Folge `engaged_views / views` eintragen (Ziel: über 45 %). Nach 5 Folgen mit Hook 2.0 vergleichen und in `lauf-log/` festhalten, was gewirkt hat.
+
 ## Monetarisierungs-Risiko (zur Beachtung)
 - Aussagen zu "inauthentic content" und KI-Stimmen stammen aus Blogs, die auf https://support.google.com/youtube/answer/1311392 und https://support.google.com/youtube/answer/14328491 verweisen. Diese beiden offiziellen Seiten sind noch nicht selbst gelesen: bei Gelegenheit prüfen.
 - Als sicher gilt nur: Der Kanal wird als Ganzes geprüft. Gleiches Intro/Outro ist laut den Blogs erlaubt, wenn der Inhalt jeder Folge verschieden ist.
