@@ -2,11 +2,6 @@
  "regel": "Jedes Thema nur einmal. Vor der Wahl state/folgen.json und diese Liste lesen. Neue Themen müssen eine Größenordnung, einen Maßstab oder einen Vergleich erklären, der sich animieren lässt, und jede Kernzahl braucht eine Primär- oder Behördenquelle.",
  "vorgemerkt": [
   {
-   "thema": "Wie viele Erden passen in die Sonne?",
-   "hook_vorschlag": "Die Sonne frisst über eine Million Erden.",
-   "hinweis": "Hook 2.0: Volumenverhältnis aus Radien (IAU 2015 Sonnenradius, NASA Erdradius) selbst nachrechnen; Pointe: Vergleich, den man fühlt (z. B. Erbse vs. Gymnastikball). Affiliate: weltall buch + teleskop einsteiger."
-  },
-  {
    "thema": "Ein Lichtjahr zu Fuß",
    "hook_vorschlag": "Dieser Spaziergang dauert länger als die Menschheit existiert.",
    "hinweis": "Hook 2.0: 1 Lichtjahr (IAU) bei 5 km/h ohne Pause; Ergebnis erst am Ende. Affiliate: weltall buch + zahlen wissen buch."
@@ -30,6 +25,7 @@
   "Moleküle im Glas Wasser gegen Gläser im Ozean",
   "Reiskörner auf dem Schachbrett",
   "Mit dem Auto zur Sonne",
-  "Die ganze Menschheit im Würfel"
+  "Die ganze Menschheit im Würfel",
+  "Wie viele Erden passen in die Sonne?"
  ]
 }
