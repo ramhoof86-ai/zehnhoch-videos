@@ -236,12 +236,16 @@
    "nr": 16,
    "thema": "Ein Lichtjahr zu Fuß",
    "titel": "Dieser Spaziergang dauert länger als die Menschheit #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-22",
    "quellen": [
     "https://barionleg.github.io/metpy/dev/_static/Res_IAU2012_B2.pdf",
     "https://pubmed.ncbi.nlm.nih.gov/28593953/"
-   ]
+   ],
+   "video_id": "KkOoKO44rO4",
+   "link": "https://www.youtube.com/watch?v=KkOoKO44rO4",
+   "dauer": "0:30",
+   "hinweis": "Automatisch hochgeladen ~15:40 Uhr, privat mit publish_at 2026-12-22T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
   }
  ]
 }

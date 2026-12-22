@@ -2,11 +2,6 @@
  "regel": "Jedes Thema nur einmal. Vor der Wahl state/folgen.json und diese Liste lesen. Neue Themen müssen eine Größenordnung, einen Maßstab oder einen Vergleich erklären, der sich animieren lässt, und jede Kernzahl braucht eine Primär- oder Behördenquelle.",
  "vorgemerkt": [
   {
-   "thema": "Ein Lichtjahr zu Fuß",
-   "hook_vorschlag": "Dieser Spaziergang dauert länger als die Menschheit existiert.",
-   "hinweis": "Hook 2.0: 1 Lichtjahr (IAU) bei 5 km/h ohne Pause; Ergebnis erst am Ende. Affiliate: weltall buch + zahlen wissen buch."
-  },
-  {
    "thema": "Wie lang ist die DNA in deinem Körper?",
    "hook_vorschlag": "In dir steckt ein Faden bis zur Sonne.",
    "hinweis": "Nur mit belastbarer Primärquelle (Länge DNA je Zelle, Zellzahl Sender et al. 2016); Spannweite offenlegen, sonst Thema überspringen. Affiliate: menschlicher körper sachbuch + mikroskop einsteiger."
@@ -26,6 +21,7 @@
   "Reiskörner auf dem Schachbrett",
   "Mit dem Auto zur Sonne",
   "Die ganze Menschheit im Würfel",
-  "Wie viele Erden passen in die Sonne?"
+  "Wie viele Erden passen in die Sonne?",
+  "Ein Lichtjahr zu Fuß"
  ]
 }
