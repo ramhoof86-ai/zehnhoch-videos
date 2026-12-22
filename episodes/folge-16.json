@@ -1,0 +1,140 @@
+{
+ "id": "folge-16-lichtjahr-zu-fuss",
+ "okto": true,
+ "okto_size": 130,
+ "okto_y": 1270,
+ "sentences": [
+  {
+   "text": "Dieser Spaziergang dauert länger als die Menschheit.",
+   "sub": "Dieser Spaziergang dauert\nlänger als die Menschheit."
+  },
+  {
+   "text": "Ein Lichtjahr ist die Strecke, die Licht in einem Jahr fliegt.",
+   "sub": "Ein Lichtjahr ist, was\nLicht in einem Jahr fliegt."
+  },
+  {
+   "text": "Das sind rund neuntausendvierhundertsechzig Milliarden Kilometer.",
+   "sub": "Das sind rund 9.460\nMilliarden Kilometer."
+  },
+  {
+   "text": "Du gehst fünf Kilometer pro Stunde, Tag und Nacht, ohne Pause.",
+   "sub": "Du gehst 5 km/h,\nTag und Nacht, ohne Pause."
+  },
+  {
+   "text": "Dann bist du rund zweihundertsechzehn Millionen Jahre unterwegs.",
+   "sub": "Dann bist du rund\n216 Mio. Jahre unterwegs."
+  },
+  {
+   "text": "Der moderne Mensch ist gut dreihunderttausend Jahre alt.",
+   "sub": "Der moderne Mensch ist\ngut 300.000 Jahre alt."
+  },
+  {
+   "text": "Du bräuchtest mehr als sechshundertmal so lange.",
+   "sub": "Du bräuchtest mehr als\n600-mal so lange."
+  },
+  {
+   "text": "Dieser Spaziergang dauert länger als die Menschheit.",
+   "sub": "Dieser Spaziergang dauert\nlänger als die Menschheit."
+  },
+  {
+   "text": "Folge mir für mehr Zahlen.",
+   "sub": "Folge mir für mehr Zahlen."
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "type": "counter",
+   "static": true,
+   "mood": "alert",
+   "title": "Ein Lichtjahr zu Fuß",
+   "color": "amber",
+   "from": 0,
+   "to": 216,
+   "decimals": 0,
+   "unit": "Millionen Jahre",
+   "note": "5 km/h, ohne Pause",
+   "note_at": 0,
+   "note_color": "pink"
+  },
+  {
+   "first": 1,
+   "type": "cards",
+   "mood": "focus",
+   "brand": false,
+   "items": [
+    {
+     "label": "1 Lichtjahr",
+     "value": "9.460 Mrd. km",
+     "color": "amber"
+    },
+    {
+     "label": "Dein Tempo",
+     "value": "5 km/h",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "type": "bars",
+   "mood": "alert",
+   "title": "Jahre unterwegs",
+   "color": "amber",
+   "note": "9,46 Billionen km ÷ 5 km/h",
+   "note_at": 4,
+   "items": [
+    {
+     "at": 4,
+     "label": "Spaziergang",
+     "value": 1.0,
+     "text": "216 Mio.",
+     "color": "amber"
+    },
+    {
+     "at": 5,
+     "label": "Mensch",
+     "value": 0.02,
+     "text": "0,3 Mio.",
+     "color": "teal"
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "type": "cards",
+   "mood": "focus",
+   "brand": false,
+   "items": [
+    {
+     "label": "Spaziergang",
+     "value": "216 Mio. Jahre",
+     "color": "amber"
+    },
+    {
+     "label": "Faktor",
+     "value": "über 600 ×",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "type": "cards",
+   "mood": "calm",
+   "brand": true,
+   "items": [
+    {
+     "label": "Schätzung?",
+     "value": "Kommentare",
+     "color": "pink"
+    },
+    {
+     "label": "Zu Fuß",
+     "value": "216 Mio. Jahre",
+     "color": "amber"
+    }
+   ]
+  }
+ ]
+}
