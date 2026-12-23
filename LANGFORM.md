@@ -1,3 +1,5 @@
+**AUSGESETZT seit 2026-12-23 (Auftraggeber im Chat): keine Langvideos, bis der Stil auf das Bildsystem 2.0 (PRODUKTION.md) umgestellt ist.**
+
 # Zehnhoch Langformat (ab 2026-12-09), jeden Freitag ein Langvideo statt eines Shorts
 
 Ziel: öffentliche Sehstunden für das YPP (Shorts-Feed-Stunden zählen nicht, siehe WACHSTUM.md) und Abonnenten.

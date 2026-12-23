@@ -1,7 +1,7 @@
 # Zehnhoch: Ablauf eines täglichen Laufs
 
 ## BILDSYSTEM 2.0 – PFLICHT AB 2026-12-23 (Auftraggeber im Chat: "Benutze alles weiter so, aber ändere die Videos")
-Geht allen älteren Angaben zu Bild, Szenentypen, Themen und Schlusssatz in dieser Datei, in WACHSTUM.md und im Aufgabentext vor. Unverändert bleiben: Stimme, Uhrzeiten, Veröffentlichung, Credits-, Quellen- und Affiliate-Regeln. Gilt für die Shorts; Langvideos laufen vorerst weiter nach LANGFORM.md.
+Geht allen älteren Angaben zu Bild, Szenentypen, Themen und Schlusssatz in dieser Datei, in WACHSTUM.md und im Aufgabentext vor. Unverändert bleiben: Stimme, Uhrzeiten, Veröffentlichung, Credits-, Quellen- und Affiliate-Regeln. Gilt für die Shorts; Langvideos sind seit 2026-12-23 ausgesetzt.
 
 **Warum:** 60–77 % wischen in den ersten Sekunden weg. Die alten Folgen bestanden aus Zählern, Karten und Balken auf dunkelblauem Grund und wirkten wie eine Präsentation.
 
@@ -36,7 +36,7 @@ Jeder Lauf ist eine neue Sitzung ohne Gedächtnis. Alles Dauerhafte steht in die
 
 **Wachstumsregeln (Hook, Schleife, Schluss-Test, Analyse jeden Lauf): siehe `WACHSTUM.md`; sie gelten ab Folge 4 und gehen dem Satz zum letzten "Folge mir"-Satz unten vor.**
 
-**Freitag:** Der Tageslauf läuft nur Samstag bis Donnerstag. Am Freitag entsteht statt eines Shorts ein Langvideo (eigene Aufgabe "Zehnhoch Wochenvideo", Ablauf in `LANGFORM.md`).
+**Freitag (ab 2026-12-23, Auftraggeber im Chat):** Das Langvideo ist ausgesetzt, bis es im Bildsystem 2.0 läuft (Aufgabe "Zehnhoch Wochenvideo" pausiert). Der Tageslauf läuft jeden Tag, auch freitags, und macht einen normalen Short.
 
 ## Harte Regeln
 - Stimme: nur die Stimme aus `state/stimmprofil.json` (voice_id V0F28cOOP3tX9DJ9XoxM, Modell eleven_v4, eine Aufnahme `generations_count 1`). Bei Ausfall der Stimme oder des Modells: NICHT veröffentlichen, NICHT auf eine andere Stimme wechseln, Grund in `lauf-log/` eintragen, Lauf beenden.
