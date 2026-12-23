@@ -84,7 +84,7 @@ class S:
     """Zeitachse einer Folge: S.a(i)/S.e(i) = Beginn/Ende von Satz i, S.szene(t) = (Nummer, Beginn, Ende)"""
     def __init__(s, mod, audio, words):
         s.mod = mod; s.audio = audio; ep = {"sentences": [{"text": x} for x in mod.SAETZE], "scenes": [{"first": k} for k in mod.SZENEN]}
-        s.p = R.plan(audio, words, ep); s.T = R.T(s.p); s.dauer = s.T.dur()
+        s.p = R.plan(audio, words, ep); s.p["gap"] = 0.0; s.T = R.T(s.p); s.dauer = s.T.dur()
         c = [0.0] + [s.T.new(x) - s.p["gap"] / 2 for x in s.p["cuts"]] + [s.dauer + 1]
         s.sz = list(zip(c, c[1:])); ws = [w for w in R.clean_words(words)]; z = getattr(mod, "ZEIGE", {})
         s.w = [(s.T.new(w["start"]), z.get(w["text"].strip(".,!?"), w["text"].strip(".,"))) for w in ws]
@@ -104,6 +104,7 @@ class S:
     def untertitel(s, im, t, y=1430):
         for n, g in enumerate(s.h):
             b = s.w[s.h[n + 1][0]][0] if n + 1 < len(s.h) else s.dauer
+            b = min(b, s.szene(s.w[g[0]][0] + 0.02)[2] + 0.04)      # nie in die naechste Szene hineinragen
             if not (s.w[g[0]][0] - 0.04 <= t < min(b - 0.04, s.w[g[-1]][0] + 1.3)): continue
             akt = max([j for j in g if t >= s.w[j][0] - 0.04] or [g[0]]); gr = 92
             while sum(F(gr).getlength(s.w[j][1] + " ") for j in g) > 930: gr -= 4
@@ -114,6 +115,14 @@ class S:
             return
     def frame(s, t):
         im = s.mod.bild(s, t).convert("RGB"); s.untertitel(im, t); return im
+
+def ton(src, out):
+    """Aufnahme UNGESCHNITTEN uebernehmen: nur Vorlauf, Nachlauf und gleichmaessige Lautstaerke (-15 LUFS).
+    Seit 2026-12-23 keine eingefuegten Pausen mehr: sie schnitten in Wortanfaenge, die Stimme hackte."""
+    import re
+    e = R.sh(["ffmpeg", "-v", "info", "-i", src, "-af", "ebur128", "-f", "null", "-"]).stderr
+    m = re.findall(r"^ +I: +(-?[\d.]+) LUFS", e, re.M); g = max(-9.0, min(12.0, -15.0 - float(m[-1]))) if m else 0.0
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", f"volume={g:.2f}dB,alimiter=limit=0.84:attack=5:release=80:level=disabled:latency=1,adelay={int(R.PAD_START * 1000)}:all=1,apad=pad_dur={R.PAD_END}", "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", out], check=True)
 
 _G = {}
 def _teil(a):
@@ -147,7 +156,7 @@ def start(mod):
     job = [(i, g[i], g[i + 1], os.path.join(out, f"teil{i}.mp4")) for i in range(k)]
     with ProcessPoolExecutor(k, mp_context=mp.get_context("fork")) as ex: teile = list(ex.map(_teil, job))
     li = os.path.join(out, "liste.txt"); open(li, "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in teile))
-    wav = os.path.join(out, "ton.wav"); R.make_audio(audio, wav, s.p); v = os.path.join(out, "video.mp4")
+    wav = os.path.join(out, "ton.wav"); ton(audio, wav); v = os.path.join(out, "video.mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", li, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", v], check=True)
     for p in teile + [li, wav]: os.remove(p)
     print(json.dumps(dict(dauer=round(s.dauer, 2), dauer_ok=18 <= s.dauer <= 40, erstes_wort=round(s.w[0][0], 2), szenen=[round(a, 2) for a, b in s.sz])))
