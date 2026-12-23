@@ -1,10 +1,43 @@
 {
- "regel": "Jedes Thema nur einmal. Vor der Wahl state/folgen.json und diese Liste lesen. Neue Themen müssen eine Größenordnung, einen Maßstab oder einen Vergleich erklären, der sich animieren lässt, und jede Kernzahl braucht eine Primär- oder Behördenquelle.",
+ "regel": "Jedes Thema nur einmal. Ab 2026-12-23: Alltagsrätsel, die jeder kennt und deren Antwort man zeigen kann. Jede Behauptung braucht eine belastbare Quelle; lässt sie sich nicht belegen, Thema überspringen.",
  "vorgemerkt": [
   {
-   "thema": "Wie lang ist die DNA in deinem Körper?",
-   "hook_vorschlag": "In dir steckt ein Faden bis zur Sonne.",
-   "hinweis": "Nur mit belastbarer Primärquelle (Länge DNA je Zelle, Zellzahl Sender et al. 2016); Spannweite offenlegen, sonst Thema überspringen. Affiliate: menschlicher körper sachbuch + mikroskop einsteiger."
+   "thema": "Warum drehen sich Räder im Film rückwärts?",
+   "hook_vorschlag": "Dieses Auto fährt vorwärts.",
+   "bild": "fertig gezeichnet",
+   "skript": "episodes/folge-17.py",
+   "titel_vorschlag": "Das Auto fährt vorwärts. Warum drehen die Räder rückwärts? #Shorts",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Wagon-wheel_effect",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8908081"
+   ]
+  },
+  {
+   "thema": "Wie öffnet ein Oktopus ein Schraubglas?",
+   "hook_vorschlag": "Okto sitzt vor einem verschlossenen Glas.",
+   "bild": "Okto und ein Glas mit Krabbe, Arme am Deckel, Drehung"
+  },
+  {
+   "thema": "Warum wirkt der Mond am Horizont so riesig?",
+   "hook_vorschlag": "Dieser Mond ist nicht größer geworden.",
+   "bild": "Mond über Stadt, dann derselbe Mond oben, Daumen davor",
+   "hinweis": "Ursache wissenschaftlich nicht abschließend geklärt, so sagen."
+  },
+  {
+   "thema": "Warum sieht man Blitze vor dem Donner?",
+   "hook_vorschlag": "Dieser Blitz ist längst vorbei.",
+   "bild": "Gewitter, Schallwelle läuft sichtbar los"
+  },
+  {
+   "thema": "Warum klebt der Duschvorhang am Bein?",
+   "hook_vorschlag": "Dein Duschvorhang greift dich an.",
+   "bild": "Okto unter der Dusche",
+   "hinweis": "Mehrere Erklärungen im Umlauf; nur belegte nennen."
+  },
+  {
+   "thema": "Warum schwimmt ein Schiff aus Stahl?",
+   "hook_vorschlag": "Diese Schraube sinkt. Dieses Schiff nicht.",
+   "bild": "Schraube und Frachter im selben Wasser"
   }
  ],
  "verbraucht": [
@@ -23,5 +56,12 @@
   "Die ganze Menschheit im Würfel",
   "Wie viele Erden passen in die Sonne?",
   "Ein Lichtjahr zu Fuß"
+ ],
+ "zurueckgestellt": [
+  {
+   "thema": "Wie lang ist die DNA in deinem Körper?",
+   "hook_vorschlag": "In dir steckt ein Faden bis zur Sonne.",
+   "hinweis": "Nur mit belastbarer Primärquelle (Länge DNA je Zelle, Zellzahl Sender et al. 2016); Spannweite offenlegen, sonst Thema überspringen. Affiliate: menschlicher körper sachbuch + mikroskop einsteiger."
+  }
  ]
 }

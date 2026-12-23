@@ -40,3 +40,9 @@ Befund (Windsor, Folgen 1–14, Stand 2026-12-18): Folge 1 hielt 53 % der Zuscha
 - Langformat (z. B. 8 bis 10 Minuten) für die 4.000 Sehstunden, da Shorts-Feed-Stunden nicht zählen.
 - Mehr als eine Folge pro Tag (Kosten: ca. 535 Credits je Aufnahme).
 - Kanalauftritt (Beschreibung, Banner, Profilbild, Playlist "Zahlen, die man nicht fühlen kann") im Studio manuell pflegen: per Windsor nicht möglich.
+
+## Bildsystem 2.0 (ab 2026-12-23, Auftraggeber im Chat)
+Ab Folge 17 gezeichnete Alltagsrätsel statt Zahlen-Karten (Regeln: PRODUKTION.md, erster Abschnitt). Die Hook-Regeln 1, 3, 4 und 7 oben gelten weiter.
+- Vergleichswerte der alten Folgen: Halte-Quote meist 23–40 %, 6 Abonnenten nach 16 Folgen, meist 400–800 Aufrufe.
+- Auswertung nach 6 Folgen im neuen Stil: Halte-Quote (Ziel über 45 %), Aufrufe, Abos je 1.000 Aufrufe, neu gegen alt. Ergebnis ehrlich an den Auftraggeber melden, auch wenn es nicht besser ist.
+- Die Wochenkontrolle darf Tempo, Themen und Einstiege anpassen, aber nicht zum Kartenstil zurückkehren.

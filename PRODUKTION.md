@@ -1,5 +1,32 @@
 # Zehnhoch: Ablauf eines täglichen Laufs
 
+## BILDSYSTEM 2.0 – PFLICHT AB 2026-12-23 (Auftraggeber im Chat: "Benutze alles weiter so, aber ändere die Videos")
+Geht allen älteren Angaben zu Bild, Szenentypen, Themen und Schlusssatz in dieser Datei, in WACHSTUM.md und im Aufgabentext vor. Unverändert bleiben: Stimme, Uhrzeiten, Veröffentlichung, Credits-, Quellen- und Affiliate-Regeln. Gilt für die Shorts; Langvideos laufen vorerst weiter nach LANGFORM.md.
+
+**Warum:** 60–77 % wischen in den ersten Sekunden weg. Die alten Folgen bestanden aus Zählern, Karten und Balken auf dunkelblauem Grund und wirkten wie eine Präsentation.
+
+**Themen:** Alltagsrätsel, die jeder schon gesehen hat ("Warum drehen sich Räder im Film rückwärts?"), mit einer Antwort, die man ZEIGEN kann. Zahlen sind nur noch Zutat. Nächstes Thema aus `state/themen.json`.
+
+**Bild:**
+- Jede Folge ist ein eigenes Python-Skript `episodes/folge-NN.py` mit eigens gezeichneten Szenen. Vorlage: `episodes/folge-17.py`, Bausteine: `tools/szene.py`. Die Typen counter, cards, bars, timeline, board aus `render.py` NICHT mehr verwenden (render.py liefert nur noch Zeitplanung und Ton).
+- Stil: bunter Comic, knallige Neonfarben, dicke dunkle Kontur (TINTE), Rasterpunkte, schräge fette Schrift mit Kontur. Jede Szene hat eine andere Grundfarbe.
+- Szene 1 zeigt ab Bild 1 das Rätsel selbst, groß und in Bewegung. Kein Titelbild, kein Logo.
+- Keine Textkästen, keine Tabellen, keine Balken. Höchstens EIN Comic-Wort pro Szene ("DANEBEN!"), höchstens 12 Zeichen bei Größe 112. Wörter NACH `zoom()` setzen, sonst werden sie abgeschnitten.
+- Okto spielt mit (fährt das Auto, öffnet das Glas), statt nur unten zu stehen.
+- Alle 2 bis 3 Sekunden passiert etwas Neues. Schlussbild führt in Szene 1 zurück (Schleife).
+- Bildfläche: Wichtiges zwischen y 180 und y 1550, Untertitel macht `szene.py` selbst (y 1430).
+- Jede Folge neue Zeichnungen und ein neuer Aufbau; nicht nur Wörter in folge-17.py austauschen.
+
+**Text:** 60–75 Wörter, 10–12 kurze Sätze. Satz 1 höchstens 6 Wörter, Satz 2 der Widerspruch. Letzter Satz: "Folge mir für mehr Rätsel." Zahlwörter ausschreiben und in `ZEIGE` die Ziffer für den Untertitel hinterlegen. SAETZE im Skript = gesprochener Text, Wort für Wort.
+
+**Ablauf (ersetzt Schritt 5 und 7, Rest bleibt):**
+1. Gibt es für die nächste Nummer schon ein fertiges `episodes/folge-NN.py` (Eintrag in `state/themen.json` mit `"skript"`), dieses verwenden und nur Quellen und Text gegenprüfen. Sonst neu schreiben.
+2. VOR der Aufnahme: `python3 episodes/folge-NN.py --bilder <ordner>`, `kontaktbogen.png` mit Read ansehen und verbessern, bis nichts abgeschnitten ist und man das Rätsel ohne Ton versteht. Das kostet keine Credits.
+3. Aufnahme nach Schritt 6.
+4. Rendern im Flow/Sandbox (`size: large`): `tools/render.py`, `tools/szene.py`, `tools/maskottchen.py` und `episodes/folge-NN.py` zusammen in EINEN Ordner legen (am einfachsten als tar.gz in base64, Hash prüfen), dann `python3 folge-NN.py voice.mp3 words.json "$TMP/r"`, Ergebnis `$TMP/r/video.mp4`. Lokal ca. 35 s Rechenzeit auf 2 Kernen. Braucht nur Pillow und numpy.
+5. Zusätzlich lokal mit den echten Wortzeiten und einem Platzhalter-Ton rendern und Standbilder ansehen (Szenenwechsel passen zum Gesprochenen).
+6. Scheitert das neue System zweimal: NICHT auf den alten Kartenstil ausweichen, nicht veröffentlichen, Fehler in `lauf-log/` und per PushNotification melden.
+
 Kanal: "Zehnhoch – Zahlen, die man nicht fühlen kann" (deutsch, YouTube Shorts, 9:16, 18–35 s).
 
 **NEU ab 2026-12-21 (Auftraggeber im Chat): Hook-Regeln (`WACHSTUM.md`, Abschnitt "Hook 2.0") sind Pflicht. NEU ab 2026-12-23 (Auftraggeber im Chat): Amazon-Links stehen nur noch in Langvideos und im Kanalprofil, NICHT mehr in Shorts (dort nicht anklickbar), siehe "Affiliate-Regel".** Grund: Seit Folge 3 wischen 60–77 % der Zuschauer in den ersten Sekunden weg; der Kanal soll zudem über Amazon-Affiliate-Links Geld einbringen.
@@ -17,7 +44,7 @@ Jeder Lauf ist eine neue Sitzung ohne Gedächtnis. Alles Dauerhafte steht in die
 - Pro Lauf höchstens eine Veröffentlichung. Ist heute (Europe/Berlin) schon eine Folge mit `datum` von heute und Status `oeffentlich` eingetragen: nichts tun.
 - Jede Kernzahl der Folge hat eine Quelle (Link in `quellen`). Ohne belegbaren Fakt keine Folge.
 - Nie eine Aufnahme zweimal erzeugen "zum Probieren" (jede kostet Credits). Nie einen Upload wiederholen, ohne vorher zu prüfen, ob die Folge schon online ist.
-- Skript fürs Ohr: kein "Wusstest du schon", direkt beginnen, enden, wenn die Frage beantwortet ist; letzter Satz immer "Folge mir für mehr Zahlen, die man nicht fühlen kann." Zahlen im gesprochenen Text ausschreiben (viereinhalb, einundzwanzig), keine Abkürzungen. Gesprochen 50–75 Wörter (ergibt 18–35 s; kürzer ist besser, nie mit Pausen strecken).
+- Skript fürs Ohr: kein "Wusstest du schon", direkt beginnen, enden, wenn die Frage beantwortet ist; letzter Satz siehe Bildsystem 2.0. Zahlen im gesprochenen Text ausschreiben (viereinhalb, einundzwanzig), keine Abkürzungen. Gesprochen 50–75 Wörter (ergibt 18–35 s; kürzer ist besser, nie mit Pausen strecken).
 
 ## Schritte
 1. **Start**: Repository bereitstellen: liegt es schon im Arbeitsordner (git remote zeigt auf ramhoof86-ai/zehnhoch-videos), `git pull --rebase`; sonst add_repo (ramhoof86-ai/zehnhoch-videos, access push), klonen, register_repo_root. `state/modus.json` lesen. Bei `"testlauf": true`: nur die Zugriffe prüfen (Repo schreiben, ElevenLabs `creative_get_available_assets`, Windsor `get_connectors` und `get_data`, Datum und Uhrzeit in Europe/Berlin) und in `lauf-log/testlauf.md` berichten, sonst nichts erzeugen, nichts veröffentlichen, nichts bezahlen. Liegt das heutige Datum (Europe/Berlin) vor `start_ab`: nichts tun und beenden.
