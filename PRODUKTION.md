@@ -36,7 +36,7 @@ Jeder Lauf ist eine neue Sitzung ohne Gedächtnis. Alles Dauerhafte steht in die
 
 **Wachstumsregeln (Hook, Schleife, Schluss-Test, Analyse jeden Lauf): siehe `WACHSTUM.md`; sie gelten ab Folge 4 und gehen dem Satz zum letzten "Folge mir"-Satz unten vor.**
 
-**Freitag (ab 2026-12-23, Auftraggeber im Chat):** Das Langvideo ist ausgesetzt, bis es im Bildsystem 2.0 läuft (Aufgabe "Zehnhoch Wochenvideo" pausiert). Der Tageslauf läuft jeden Tag, auch freitags, und macht einen normalen Short.
+**Freitag (ab 2026-12-23, Auftraggeber im Chat):** Das Langvideo ist ausgesetzt, bis es im Bildsystem 2.0 läuft (Aufgabe "Zehnhoch Wochenvideo" pausiert). Der Tageslauf läuft derzeit Samstag bis Donnerstag; freitags erscheint nichts, solange der Auftraggeber keinen Freitags-Short freigibt. Startet der Lauf an einem Freitag, macht er einen normalen Short.
 
 ## Harte Regeln
 - Stimme: nur die Stimme aus `state/stimmprofil.json` (voice_id V0F28cOOP3tX9DJ9XoxM, Modell eleven_v4, eine Aufnahme `generations_count 1`). Bei Ausfall der Stimme oder des Modells: NICHT veröffentlichen, NICHT auf eine andere Stimme wechseln, Grund in `lauf-log/` eintragen, Lauf beenden.
