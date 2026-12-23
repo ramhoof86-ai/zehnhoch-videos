@@ -63,5 +63,18 @@
    "hook_vorschlag": "In dir steckt ein Faden bis zur Sonne.",
    "hinweis": "Nur mit belastbarer Primärquelle (Länge DNA je Zelle, Zellzahl Sender et al. 2016); Spannweite offenlegen, sonst Thema überspringen. Affiliate: menschlicher körper sachbuch + mikroskop einsteiger."
   }
+ ],
+ "feste": [
+  {
+   "thema": "Warum leuchten Rentieraugen an Weihnachten blau?",
+   "datum": "2026-12-25",
+   "skript": "episodes/folge-weihnachten-2026.py",
+   "titel_vorschlag": "Dieses Rentier hat an Weihnachten blaue Augen. Warum? #Shorts",
+   "hinweis": "NUR am 25.12.2026 verwenden, an keinem anderen Tag. Die Farbe kommt vom Spiegel hinter der Netzhaut (Tapetum), nicht von der Iris: in der Beschreibung so erklären. Der Druck als Ursache ist die wahrscheinliche Erklärung der Forscher, nicht bewiesen.",
+   "quellen": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826237/",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9489282/"
+   ]
+  }
  ]
 }

@@ -7,6 +7,8 @@ Geht allen älteren Angaben zu Bild, Szenentypen, Themen und Schlusssatz in dies
 
 **Themen:** Alltagsrätsel, die jeder schon gesehen hat ("Warum drehen sich Räder im Film rückwärts?"), mit einer Antwort, die man ZEIGEN kann. Zahlen sind nur noch Zutat. Nächstes Thema aus `state/themen.json`.
 
+**Feste:** Einträge unter `feste` in `state/themen.json` gehören zu genau einem Datum: an diesem Tag verwenden (Skript nach `episodes/folge-NN.py` kopieren), sonst nie. Der 25.12.2026 hat dafür eine eigene einmalige Aufgabe.
+
 **Bild:**
 - Jede Folge ist ein eigenes Python-Skript `episodes/folge-NN.py` mit eigens gezeichneten Szenen. Vorlage: `episodes/folge-17.py`, Bausteine: `tools/szene.py`. Die Typen counter, cards, bars, timeline, board aus `render.py` NICHT mehr verwenden (render.py liefert nur noch Zeitplanung und Ton).
 - Stil: bunter Comic, knallige Neonfarben, dicke dunkle Kontur (TINTE), Rasterpunkte, schräge fette Schrift mit Kontur. Jede Szene hat eine andere Grundfarbe.
