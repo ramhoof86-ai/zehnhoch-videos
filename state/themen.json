@@ -2,26 +2,6 @@
  "regel": "Jedes Thema nur einmal. Ab 2026-12-23: Alltagsrätsel, die jeder kennt und deren Antwort man zeigen kann. Jede Behauptung braucht eine belastbare Quelle; lässt sie sich nicht belegen, Thema überspringen.",
  "vorgemerkt": [
   {
-   "thema": "Warum drehen sich Räder im Film rückwärts?",
-   "hook_vorschlag": "Dieses Auto fährt vorwärts.",
-   "bild": "fertig gerendert, mit Stimme, geprüft",
-   "skript": "episodes/folge-17.py",
-   "titel_vorschlag": "Das Auto fährt vorwärts. Warum drehen die Räder rückwärts? #Shorts",
-   "quellen": [
-    "https://en.wikipedia.org/wiki/Wagon-wheel_effect",
-    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8908081"
-   ],
-   "fertig": {
-    "stand": "2026-12-23",
-    "flow_id": "TCSn9ZlnA8ungEGck8jY",
-    "session_id": "Gz02jAcZ3r2YOvrbaGi5",
-    "generation_id": "Lp3LVcyFQykW912TcNNB",
-    "knoten": "5bsNHvsUPNoRHDm2R2Pi",
-    "dauer": "0:25",
-    "wortzeiten": "episodes/folge-17.words.json"
-   }
-  },
-  {
    "thema": "Wie öffnet ein Oktopus ein Schraubglas?",
    "hook_vorschlag": "Okto sitzt vor einem verschlossenen Glas.",
    "bild": "Okto und ein Glas mit Krabbe, Arme am Deckel, Drehung"
@@ -64,7 +44,8 @@
   "Mit dem Auto zur Sonne",
   "Die ganze Menschheit im Würfel",
   "Wie viele Erden passen in die Sonne?",
-  "Ein Lichtjahr zu Fuß"
+  "Ein Lichtjahr zu Fuß",
+  "Warum drehen sich Räder im Film rückwärts?"
  ],
  "zurueckgestellt": [
   {
