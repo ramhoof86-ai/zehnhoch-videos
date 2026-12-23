@@ -236,7 +236,7 @@
    "nr": 16,
    "thema": "Ein Lichtjahr zu Fuß",
    "titel": "Dieser Spaziergang dauert länger als die Menschheit #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-22",
    "quellen": [
     "https://barionleg.github.io/metpy/dev/_static/Res_IAU2012_B2.pdf",
@@ -245,7 +245,18 @@
    "video_id": "KkOoKO44rO4",
    "link": "https://www.youtube.com/watch?v=KkOoKO44rO4",
    "dauer": "0:30",
-   "hinweis": "Automatisch hochgeladen ~15:40 Uhr, privat mit publish_at 2026-12-22T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
+   "hinweis": "Automatisch hochgeladen ~15:40 Uhr, privat mit publish_at 2026-12-22T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Windsor 2026-12-23: public (published_at 2026-12-22T16:00Z)."
+  },
+  {
+   "nr": 17,
+   "thema": "Warum drehen sich Räder im Film rückwärts?",
+   "titel": "Das Auto fährt vorwärts. Warum drehen die Räder rückwärts? #Shorts",
+   "status": "upload_gestartet",
+   "datum": "2026-12-23",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Wagon-wheel_effect",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8908081"
+   ]
   }
  ]
 }
