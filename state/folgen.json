@@ -251,7 +251,7 @@
    "nr": 17,
    "thema": "Warum drehen sich Räder im Film rückwärts?",
    "titel": "Das Auto fährt vorwärts. Warum drehen die Räder rückwärts? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-23",
    "quellen": [
     "https://en.wikipedia.org/wiki/Wagon-wheel_effect",
@@ -260,7 +260,18 @@
    "video_id": "aWa2wluCNIk",
    "link": "https://www.youtube.com/watch?v=aWa2wluCNIk",
    "dauer": "0:25",
-   "hinweis": "Automatisch hochgeladen ~15:16 Uhr aus fertigem Render (Schritt 0), privat mit publish_at 2026-12-23T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
+   "hinweis": "Automatisch hochgeladen ~15:16 Uhr aus fertigem Render (Schritt 0), privat mit publish_at 2026-12-23T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Windsor 2026-12-24: public (published_at 2026-12-23T16:00Z)."
+  },
+  {
+   "nr": 18,
+   "thema": "Warum leuchten Rentieraugen an Weihnachten blau?",
+   "titel": "Dieses Rentier hat an Weihnachten blaue Augen. Warum? #Shorts",
+   "status": "upload_gestartet",
+   "datum": "2026-12-24",
+   "quellen": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826237/",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9489282/"
+   ]
   }
  ]
 }
