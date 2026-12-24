@@ -57,10 +57,10 @@
  "feste": [
   {
    "thema": "Warum leuchten Rentieraugen an Weihnachten blau?",
-   "datum": "2026-12-25",
+   "datum": "2026-12-24",
    "skript": "episodes/folge-weihnachten-2026.py",
    "titel_vorschlag": "Dieses Rentier hat an Weihnachten blaue Augen. Warum? #Shorts",
-   "hinweis": "NUR am 25.12.2026 verwenden, an keinem anderen Tag. Die Farbe kommt vom Spiegel hinter der Netzhaut (Tapetum), nicht von der Iris: in der Beschreibung so erklären. Der Druck als Ursache ist die wahrscheinliche Erklärung der Forscher, nicht bewiesen.",
+   "hinweis": "NUR am 24.12.2026 verwenden, an keinem anderen Tag (vom Auftraggeber am 24.12.2026 im Chat vom 25. auf den 24. vorgezogen). Die Farbe kommt vom Spiegel hinter der Netzhaut (Tapetum), nicht von der Iris: in der Beschreibung so erklären. Der Druck als Ursache ist die wahrscheinliche Erklärung der Forscher, nicht bewiesen.",
    "quellen": [
     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826237/",
     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9489282/"
@@ -74,6 +74,19 @@
     "dauer": "0:28",
     "wortzeiten": "episodes/folge-weihnachten-2026.words.json"
    }
+  },
+  {
+   "thema": "Warum riecht Weihnachten nach Kindheit?",
+   "datum": "2026-12-25",
+   "titel_vorschlag": "Warum riecht Weihnachten nach Kindheit? #Shorts",
+   "hook_vorschlag": "Dieses Plätzchen ist eine Zeitmaschine. Ein Atemzug, und du bist wieder sechs.",
+   "bild": "Okto riecht am Plätzchen, der Duft zieht als Neonband in den Kopf und reißt ihn in ein Kinderzimmer mit Weihnachtsbaum; Schlussbild führt zurück zum Plätzchen",
+   "hinweis": "Thema vom Auftraggeber am 24.12.2026 im Chat gewählt. NUR am 25.12.2026 verwenden, Aufgabe 'Zehnhoch Weihnachtsfolge 25.12.'. Noch kein Skript, keine Aufnahme. Belegt: Düfte rufen häufiger Erinnerungen aus den ersten zehn Lebensjahren hervor als Wörter oder Bilder (Studie mit älteren Erwachsenen); der Riechkolben ist ohne Umweg über den Thalamus mit Riechrinde und Amygdala verbunden, zum Hippocampus geht es über den entorhinalen Kortex, also NICHT 'direkt'. Dass die Verschaltung die Ursache ist, als wahrscheinliche Erklärung sprechen. Nicht behaupten, Düfte brächten mehr oder genauere Erinnerungen.",
+   "quellen": [
+    "https://doi.org/10.3758/BF03193837",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3990043",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3794443"
+   ]
   }
  ]
 }
