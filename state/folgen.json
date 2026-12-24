@@ -266,12 +266,16 @@
    "nr": 18,
    "thema": "Warum leuchten Rentieraugen an Weihnachten blau?",
    "titel": "Dieses Rentier hat an Weihnachten blaue Augen. Warum? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-24",
    "quellen": [
     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826237/",
     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9489282/"
-   ]
+   ],
+   "video_id": "KjDcNFNl4ag",
+   "link": "https://www.youtube.com/watch?v=KjDcNFNl4ag",
+   "dauer": "0:28",
+   "hinweis": "Fertiges Video aus Schritt 0 (27,9 s, 1080x1920, keine neue Aufnahme/Render). Hochgeladen ~15:12 Uhr, privat mit publish_at 2026-12-24T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
   }
  ]
 }

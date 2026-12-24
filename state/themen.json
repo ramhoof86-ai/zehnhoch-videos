@@ -45,7 +45,8 @@
   "Die ganze Menschheit im Würfel",
   "Wie viele Erden passen in die Sonne?",
   "Ein Lichtjahr zu Fuß",
-  "Warum drehen sich Räder im Film rückwärts?"
+  "Warum drehen sich Räder im Film rückwärts?",
+  "Warum leuchten Rentieraugen an Weihnachten blau?"
  ],
  "zurueckgestellt": [
   {
@@ -55,26 +56,6 @@
   }
  ],
  "feste": [
-  {
-   "thema": "Warum leuchten Rentieraugen an Weihnachten blau?",
-   "datum": "2026-12-24",
-   "skript": "episodes/folge-weihnachten-2026.py",
-   "titel_vorschlag": "Dieses Rentier hat an Weihnachten blaue Augen. Warum? #Shorts",
-   "hinweis": "NUR am 24.12.2026 verwenden, an keinem anderen Tag (vom Auftraggeber am 24.12.2026 im Chat vom 25. auf den 24. vorgezogen). Die Farbe kommt vom Spiegel hinter der Netzhaut (Tapetum), nicht von der Iris: in der Beschreibung so erklären. Der Druck als Ursache ist die wahrscheinliche Erklärung der Forscher, nicht bewiesen.",
-   "quellen": [
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3826237/",
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9489282/"
-   ],
-   "fertig": {
-    "stand": "2026-12-23",
-    "flow_id": "TCSn9ZlnA8ungEGck8jY",
-    "session_id": "LoMl8O5BhPqd4GndMkWG",
-    "generation_id": "UWHe3eDCEaYstGbAfEOa",
-    "knoten": "JaUbHkPYG3OOjj0F1bw3",
-    "dauer": "0:28",
-    "wortzeiten": "episodes/folge-weihnachten-2026.words.json"
-   }
-  },
   {
    "thema": "Warum riecht Weihnachten nach Kindheit?",
    "datum": "2026-12-25",
