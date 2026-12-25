@@ -155,7 +155,7 @@ def wagen():
     return sprite(390, 276, z)
 def kinderzimmer(t, u):
     im = zimmer().copy(); baum_an(im, 780, 760, 560, 860, t); setze(im, paket(190, 200, PINK, GELB), 600, 1130); setze(im, paket(230, 170, TUERKIS, ROT), 960, 1140)
-    x = lerp(-620, 330, ease(u / 1.0)) + 60 * max(0, u - .5); y = 1190 + 5 * math.sin(t * 22)
+    x = lerp(-620, 330, ease(u / .5)) + 60 * max(0, u - .5); y = 1190 + 5 * math.sin(t * 22)
     setze(im, kl(t, 210), x, y - 178); setze(im, wagen(), x, y); setze(im, lok(), x + 372, y); d = ImageDraw.Draw(im)
     for k in range(3): q = (t * 1.6 + k / 3) % 1; r = 16 + 34 * q; X, Y = x + 465 - 130 * q, y - 120 - 170 * q; d.ellipse((X - r, Y - r, X + r, Y + r), fill=WEISS, outline=TINTE, width=7)
     return im
@@ -348,7 +348,7 @@ def blitz(im, u, l=.18): return Image.blend(im, Image.new("RGB", (W, H), WEISS),
 def bild(S, t):
     k, a, b = S.szene(t); u = t - a
     if k == 0:
-        s1 = S.a(1); t2 = S.wort(1, 2) - .02; t3 = S.wort(1, 4) + .05    # Atemzug | Tunnel | Kinderzimmer
+        s1 = S.a(1); t2 = S.wort(1, 1) + .32; t3 = S.wort(1, 4) + .10    # Atemzug | Tunnel | Kinderzimmer
         if t < t2:
             im = kueche_t(t, -t * 200 - 700 * max(0, t - .5) ** 2 / 2, ease((t - s1 + .1) / .4)); z = 1.10 - .10 * ease(t / .5) + 2.6 * ease((t - s1 - .1) / (t2 - s1 - .05)) ** 2; im = zoom(im, z, 540, 640 + 130 * (1 - min(1, z - 1)))
             if .7 < t < s1 - .02: setze(im, text("TICK TACK!", 124, GELB), 540, 262, feder((t - .7) / .4), 3 * math.sin(t * 12))

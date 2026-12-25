@@ -281,8 +281,15 @@
    "nr": 19,
    "thema": "Warum riecht Weihnachten nach Kindheit?",
    "titel": "Warum riecht Weihnachten nach Kindheit? #Shorts",
-   "status": "in_arbeit",
-   "datum": "2026-12-25"
+   "status": "upload_gestartet",
+   "datum": "2026-12-25",
+   "dauer": "0:28",
+   "quellen": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4633501",
+    "https://www.frontiersin.org/articles/10.3389/fnsys.2013.00066/full",
+    "https://my.clevelandclinic.org/health/body/22652-thalamus",
+    "https://weizmann.elsevierpure.com/en/publications/the-privileged-brain-representation-of-first-olfactory-associatio/"
+   ]
   }
  ]
 }
