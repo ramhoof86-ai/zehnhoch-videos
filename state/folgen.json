@@ -298,12 +298,16 @@
    "nr": 20,
    "thema": "Warum wirkt der Mond am Horizont so riesig?",
    "titel": "Dieser Mond ist nicht größer geworden. Warum wirkt er so? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-26",
    "quellen": [
     "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
     "https://www.scientificamerican.com/article/why-does-the-moon-look-bigger-near-the-horizon/"
-   ]
+   ],
+   "video_id": "8tYcnqW6YKk",
+   "link": "https://www.youtube.com/watch?v=8tYcnqW6YKk",
+   "dauer": "0:23",
+   "hinweis": "Hochgeladen ~15:20 Uhr, privat mit publish_at 2026-12-26T17:00+01:00 (Upload-Antwort bestaetigt; Windsor-Cache zeigte das Video noch nicht). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links."
   }
  ]
 }
