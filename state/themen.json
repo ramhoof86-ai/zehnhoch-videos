@@ -2,17 +2,6 @@
  "regel": "Jedes Thema nur einmal. Ab 2026-12-23: Alltagsrätsel, die jeder kennt und deren Antwort man zeigen kann. Jede Behauptung braucht eine belastbare Quelle; lässt sie sich nicht belegen, Thema überspringen.",
  "vorgemerkt": [
   {
-   "thema": "Wie öffnet ein Oktopus ein Schraubglas?",
-   "hook_vorschlag": "Okto sitzt vor einem verschlossenen Glas.",
-   "bild": "Okto und ein Glas mit Krabbe, Arme am Deckel, Drehung"
-  },
-  {
-   "thema": "Warum wirkt der Mond am Horizont so riesig?",
-   "hook_vorschlag": "Dieser Mond ist nicht größer geworden.",
-   "bild": "Mond über Stadt, dann derselbe Mond oben, Daumen davor",
-   "hinweis": "Ursache wissenschaftlich nicht abschließend geklärt, so sagen."
-  },
-  {
    "thema": "Warum sieht man Blitze vor dem Donner?",
    "hook_vorschlag": "Dieser Blitz ist längst vorbei.",
    "bild": "Gewitter, Schallwelle läuft sichtbar los"
@@ -47,13 +36,20 @@
   "Ein Lichtjahr zu Fuß",
   "Warum drehen sich Räder im Film rückwärts?",
   "Warum leuchten Rentieraugen an Weihnachten blau?",
-  "Warum riecht Weihnachten nach Kindheit?"
+  "Warum riecht Weihnachten nach Kindheit?",
+  "Warum wirkt der Mond am Horizont so riesig?"
  ],
  "zurueckgestellt": [
   {
    "thema": "Wie lang ist die DNA in deinem Körper?",
    "hook_vorschlag": "In dir steckt ein Faden bis zur Sonne.",
    "hinweis": "Nur mit belastbarer Primärquelle (Länge DNA je Zelle, Zellzahl Sender et al. 2016); Spannweite offenlegen, sonst Thema überspringen. Affiliate: menschlicher körper sachbuch + mikroskop einsteiger."
+  },
+  {
+   "thema": "Wie öffnet ein Oktopus ein Schraubglas?",
+   "hook_vorschlag": "Okto sitzt vor einem verschlossenen Glas.",
+   "bild": "Okto und ein Glas mit Krabbe, Arme am Deckel, Drehung",
+   "hinweis": "2026-12-26 zurueckgestellt: nur Aquarium-Anekdoten (SciAm-Blog 54 s, Presse) und Richter 2016 (L-Behaelter, nennt Fiorito-Glas mit Gummistopfen); PubMed 2331233 und Ferrantia-PDF nicht lesbar. Nur mit lesbarer Primaerquelle zum Schraubdeckel-Oeffnen verwenden."
   }
  ],
  "feste": []

@@ -281,7 +281,7 @@
    "nr": 19,
    "thema": "Warum riecht Weihnachten nach Kindheit?",
    "titel": "Warum riecht Weihnachten nach Kindheit? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-25",
    "dauer": "0:28",
    "quellen": [
@@ -292,7 +292,18 @@
    ],
    "video_id": "mOtlMvfDaKE",
    "link": "https://www.youtube.com/watch?v=mOtlMvfDaKE",
-   "hinweis": "Hochgeladen ~11:18 Uhr, privat mit publish_at 2026-12-25T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
+   "hinweis": "Hochgeladen ~11:18 Uhr, privat mit publish_at 2026-12-25T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Windsor 2026-12-26: public (published_at 2026-12-25T16:00Z)."
+  },
+  {
+   "nr": 20,
+   "thema": "Warum wirkt der Mond am Horizont so riesig?",
+   "titel": "Dieser Mond ist nicht größer geworden. Warum wirkt er so? #Shorts",
+   "status": "in_arbeit",
+   "datum": "2026-12-26",
+   "quellen": [
+    "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+    "https://www.scientificamerican.com/article/why-does-the-moon-look-bigger-near-the-horizon/"
+   ]
   }
  ]
 }
