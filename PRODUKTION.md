@@ -19,7 +19,7 @@ Geht allen älteren Angaben zu Bild, Szenentypen, Themen und Schlusssatz in dies
 - Bildfläche: Wichtiges zwischen y 180 und y 1550, Untertitel macht `szene.py` selbst (y 1430).
 - Jede Folge neue Zeichnungen und ein neuer Aufbau; nicht nur Wörter in folge-17.py austauschen.
 
-**Text:** 60–75 Wörter, 10–12 kurze Sätze. Satz 1 höchstens 6 Wörter, Satz 2 der Widerspruch. Letzter Satz: "Folge mir für mehr Rätsel." Zahlwörter ausschreiben und in `ZEIGE` die Ziffer für den Untertitel hinterlegen. SAETZE im Skript = gesprochener Text, Wort für Wort.
+**Text (geändert 2026-12-27, Wochenkontrolle, Zahlen in WACHSTUM.md Hook 2.0 Regel 8–10):** 55–70 Wörter, 9–11 kurze Sätze, gesprochen höchstens 28 s. Satz 1 höchstens 6 Wörter und beginnt mit "Dieser/Diese/Dieses" + dem Ding im ersten Bild, Satz 2 der Widerspruch. Titel: das Ding + Gegensatz + "Warum?" + ` #Shorts`; nie "Wie kommt das?". Letzter Satz: "Folge mir für mehr Rätsel." Zahlwörter ausschreiben und in `ZEIGE` die Ziffer für den Untertitel hinterlegen. SAETZE im Skript = gesprochener Text, Wort für Wort.
 
 **Ablauf (ersetzt Schritt 5 und 7, Rest bleibt):**
 0. **Hat der Eintrag in `state/themen.json` ein Feld `fertig`, ist das Video schon vertont, gerendert und geprüft:** KEINE neue Aufnahme, KEIN neues Rendern (kostet Credits). Mit `creative_get_flow_run_status` (flow_id, session_ids=[session_id]) die frische `content_url` von `generation_id` holen und diese hochladen (Schritt 9). Ist sie nicht mehr abrufbar: nur den Knoten `knoten` mit `creative_run_flow_nodes` neu laufen lassen.
@@ -48,7 +48,7 @@ Jeder Lauf ist eine neue Sitzung ohne Gedächtnis. Alles Dauerhafte steht in die
 - Pro Lauf höchstens eine Veröffentlichung. Ist heute (Europe/Berlin) schon eine Folge mit `datum` von heute und Status `oeffentlich` eingetragen: nichts tun.
 - Jede Kernzahl der Folge hat eine Quelle (Link in `quellen`). Ohne belegbaren Fakt keine Folge.
 - Nie eine Aufnahme zweimal erzeugen "zum Probieren" (jede kostet Credits). Nie einen Upload wiederholen, ohne vorher zu prüfen, ob die Folge schon online ist.
-- Skript fürs Ohr: kein "Wusstest du schon", direkt beginnen, enden, wenn die Frage beantwortet ist; letzter Satz siehe Bildsystem 2.0. Zahlen im gesprochenen Text ausschreiben (viereinhalb, einundzwanzig), keine Abkürzungen. Gesprochen 50–75 Wörter (ergibt 18–35 s; kürzer ist besser, nie mit Pausen strecken).
+- Skript fürs Ohr: kein "Wusstest du schon", direkt beginnen, enden, wenn die Frage beantwortet ist; letzter Satz siehe Bildsystem 2.0. Zahlen im gesprochenen Text ausschreiben (viereinhalb, einundzwanzig), keine Abkürzungen. Gesprochen 55–70 Wörter, höchstens 28 s (seit 2026-12-27; kürzer ist besser, nie mit Pausen strecken).
 
 ## Schritte
 1. **Start**: Repository bereitstellen: liegt es schon im Arbeitsordner (git remote zeigt auf ramhoof86-ai/zehnhoch-videos), `git pull --rebase`; sonst add_repo (ramhoof86-ai/zehnhoch-videos, access push), klonen, register_repo_root. `state/modus.json` lesen. Bei `"testlauf": true`: nur die Zugriffe prüfen (Repo schreiben, ElevenLabs `creative_get_available_assets`, Windsor `get_connectors` und `get_data`, Datum und Uhrzeit in Europe/Berlin) und in `lauf-log/testlauf.md` berichten, sonst nichts erzeugen, nichts veröffentlichen, nichts bezahlen. Liegt das heutige Datum (Europe/Berlin) vor `start_ab`: nichts tun und beenden.
@@ -63,7 +63,7 @@ Jeder Lauf ist eine neue Sitzung ohne Gedächtnis. Alles Dauerhafte steht in die
    `set -euo pipefail` / `python3 "$RENDER_PY_FILE" "$VOICE" "$WORDS_FILE" "$EPISODE_FILE" "$TMP/r" >&2` / `cp "$TMP/r/video.mp4" "$OUT/folge.mp4"`.
    Mit `creative_run_flow_nodes` starten, per `creative_get_flow_run_status` abwarten. Ergebnis: `content_url` des Videos (zeitlich begrenzt gültig, sofort hochladen) plus `duration_secs`, `width`, `height`.
 8. **Prüfung** (alles muss bestehen, sonst Fehler beheben und neu rendern – höchstens 2 Wiederholungen des Renderns, die Aufnahme bleibt dieselbe, nur bei falschem gesprochenem Text eine neue Aufnahme):
-   - Dauer 18–35 s (bis 40 s erlaubt, wenn der Inhalt es braucht), 1080×1920, Video- und Audiospur vorhanden.
+   - Dauer 18–30 s (Ziel höchstens 28 s, seit 2026-12-27; über 30 s nur ausnahmsweise mit Begründung im Lauf-Log), 1080×1920, Video- und Audiospur vorhanden.
    - Hook 2.0 (WACHSTUM.md): erstes gesprochenes Wort bei unter 0,3 s, im ersten Bild steht schon die große Zahl oder das Rätsel, erster Satz höchstens 8 Wörter, Pointe nicht im ersten Satz verraten.
    - Stimme: in der Generierung der Aufnahme steht die voice_id aus dem Profil.
    - Aussprache: `creative_transcribe_audio` (model eleven_scribe_v1) auf dem Audio-Knoten; Zahlen und Namen mit dem Skript vergleichen.

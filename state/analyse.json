@@ -38,5 +38,333 @@
    "folge": 5,
    "schluss": "Schleife + kurzes Folge-mir"
   }
+ ],
+ "wochenkontrollen": [
+  {
+   "datum": "2026-12-27",
+   "quelle": "Windsor youtube 160236, date_preset last_29dT (Stand 2026-12-27; Folgen 19 und 20 noch nicht in den Daten / zu jung)",
+   "folgen": [
+    {
+     "nr": 1,
+     "video_id": "d8yr5AZW0Y8",
+     "datum": "2026-12-06",
+     "laenge_s": 31,
+     "aufrufe": 2182,
+     "engaged_views": 1148,
+     "halte_quote": 0.526,
+     "avg_view_pct": 94.5,
+     "likes": 21,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 1,
+     "abos_je_1000": 0.46
+    },
+    {
+     "nr": 2,
+     "video_id": "ZO2khZaibH4",
+     "datum": "2026-12-07",
+     "laenge_s": 31,
+     "aufrufe": 1219,
+     "engaged_views": 484,
+     "halte_quote": 0.397,
+     "avg_view_pct": 64.2,
+     "likes": 8,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 3,
+     "video_id": "1301vQB95qk",
+     "datum": "2026-12-08",
+     "laenge_s": 31,
+     "aufrufe": 515,
+     "engaged_views": 148,
+     "halte_quote": 0.287,
+     "avg_view_pct": 55.4,
+     "likes": 3,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 4,
+     "video_id": "r5Y3n4dcanA",
+     "datum": "2026-12-09",
+     "laenge_s": 32,
+     "aufrufe": 801,
+     "engaged_views": 357,
+     "halte_quote": 0.446,
+     "avg_view_pct": 47.9,
+     "likes": 5,
+     "kommentare": 1,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 5,
+     "video_id": "eROCs60Gzx0",
+     "datum": "2026-12-10",
+     "laenge_s": 40,
+     "aufrufe": 370,
+     "engaged_views": 119,
+     "halte_quote": 0.322,
+     "avg_view_pct": 56.2,
+     "likes": 2,
+     "kommentare": 1,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 6,
+     "video_id": "bpL-SrM4lYc",
+     "datum": "2026-12-11",
+     "laenge_s": 261,
+     "aufrufe": 8,
+     "engaged_views": 6,
+     "halte_quote": 0.75,
+     "avg_view_pct": 22.9,
+     "likes": 1,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 7,
+     "video_id": "Ss3x318IkHY",
+     "datum": "2026-12-12",
+     "laenge_s": 32,
+     "aufrufe": 774,
+     "engaged_views": 208,
+     "halte_quote": 0.269,
+     "avg_view_pct": 48.1,
+     "likes": 2,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 8,
+     "video_id": "dPyHpRoLCu0",
+     "datum": "2026-12-14",
+     "laenge_s": 36,
+     "aufrufe": 2,
+     "engaged_views": 1,
+     "halte_quote": 0.5,
+     "avg_view_pct": 44.7,
+     "likes": 0,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 9,
+     "video_id": "8GLCzYq53sA",
+     "datum": "2026-12-15",
+     "laenge_s": 36,
+     "aufrufe": 94,
+     "engaged_views": 21,
+     "halte_quote": 0.223,
+     "avg_view_pct": 33.4,
+     "likes": 1,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 10,
+     "video_id": "-5qARBuykQI",
+     "datum": "2026-12-16",
+     "laenge_s": 34,
+     "aufrufe": 493,
+     "engaged_views": 199,
+     "halte_quote": 0.404,
+     "avg_view_pct": 70.1,
+     "likes": 4,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 11,
+     "video_id": "V9JhEzydBpY",
+     "datum": "2026-12-17",
+     "laenge_s": 40,
+     "aufrufe": 103,
+     "engaged_views": 23,
+     "halte_quote": 0.223,
+     "avg_view_pct": 42.5,
+     "likes": 0,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 12,
+     "video_id": "YGuQhGxwF4Y",
+     "datum": "2026-12-18",
+     "laenge_s": 38,
+     "aufrufe": 587,
+     "engaged_views": 218,
+     "halte_quote": 0.371,
+     "avg_view_pct": 38.6,
+     "likes": 1,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 13,
+     "video_id": "inTYHAkdQNQ",
+     "datum": "2026-12-19",
+     "laenge_s": 38,
+     "aufrufe": 751,
+     "engaged_views": 309,
+     "halte_quote": 0.411,
+     "avg_view_pct": 39.6,
+     "likes": 4,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 1,
+     "abos_je_1000": 1.33
+    },
+    {
+     "nr": 14,
+     "video_id": "lb7EIkaUe2I",
+     "datum": "2026-12-20",
+     "laenge_s": 36,
+     "aufrufe": 472,
+     "engaged_views": 173,
+     "halte_quote": 0.367,
+     "avg_view_pct": 42.5,
+     "likes": 0,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 15,
+     "video_id": "Hwmf4Rg2Fs4",
+     "datum": "2026-12-21",
+     "laenge_s": 29,
+     "aufrufe": 856,
+     "engaged_views": 343,
+     "halte_quote": 0.401,
+     "avg_view_pct": 48.2,
+     "likes": 3,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 2,
+     "abos_je_1000": 2.34
+    },
+    {
+     "nr": 16,
+     "video_id": "KkOoKO44rO4",
+     "datum": "2026-12-22",
+     "laenge_s": 30,
+     "aufrufe": 1000,
+     "engaged_views": 484,
+     "halte_quote": 0.484,
+     "avg_view_pct": 51.9,
+     "likes": 5,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 1,
+     "abos_je_1000": 1.0
+    },
+    {
+     "nr": 17,
+     "video_id": "aWa2wluCNIk",
+     "datum": "2026-12-23",
+     "laenge_s": 26,
+     "aufrufe": 1283,
+     "engaged_views": 741,
+     "halte_quote": 0.578,
+     "avg_view_pct": 61.0,
+     "likes": 8,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 0,
+     "abos_je_1000": 0.0
+    },
+    {
+     "nr": 18,
+     "video_id": "KjDcNFNl4ag",
+     "datum": "2026-12-24",
+     "laenge_s": 28,
+     "aufrufe": 1024,
+     "engaged_views": 645,
+     "halte_quote": 0.63,
+     "avg_view_pct": 49.0,
+     "likes": 13,
+     "kommentare": 0,
+     "teilen": 0,
+     "abos": 2,
+     "abos_je_1000": 1.95
+    }
+   ],
+   "verkehrsquellen": {
+    "SHORTS": 11970,
+    "YT_OTHER_PAGE": 221,
+    "YT_SEARCH": 218,
+    "YT_CHANNEL": 84,
+    "SUBSCRIBER": 22,
+    "NOTIFICATION": 7,
+    "EXT_URL": 7,
+    "NO_LINK_OTHER": 4,
+    "SOUND_PAGE": 1
+   },
+   "vergleich": {
+    "bildsystem_2_0_folgen_17_18": {
+     "halte_quote": 0.601,
+     "aufrufe_schnitt": 1154,
+     "abos_je_1000": 0.87
+    },
+    "alt_folgen_2_16_ohne_6": {
+     "halte_quote": 0.384,
+     "aufrufe_schnitt": 574,
+     "abos_je_1000": 0.5
+    },
+    "laenge_bis_30s_15_18": {
+     "halte_quote": 0.532,
+     "aufrufe_schnitt": 1041,
+     "abos_je_1000": 1.2
+    },
+    "laenge_ab_34s_8_14": {
+     "halte_quote": 0.377,
+     "aufrufe_schnitt": 357,
+     "abos_je_1000": 0.4
+    },
+    "titel_dies_16_18": {
+     "halte_quote": 0.565,
+     "aufrufe_schnitt": 1102
+    },
+    "titel_wie_kommt_das_9_11": {
+     "halte_quote": 0.352,
+     "aufrufe_schnitt": 230
+    },
+    "titel_zahl_frage": {
+     "halte_quote": 0.372,
+     "aufrufe_schnitt": 635
+    }
+   },
+   "umgesetzt": [
+    "Länge höchstens 28 s / 55–70 Wörter",
+    "Einstieg und Titel im Dies…-Muster, kein 'Wie kommt das?'",
+    "Zählthemen zurückgestellt, 5 sichtbare Alltagsrätsel vorgemerkt"
+   ]
+  }
  ]
 }

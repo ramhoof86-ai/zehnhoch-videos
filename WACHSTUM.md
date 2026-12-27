@@ -32,6 +32,12 @@ Befund (Windsor, Folgen 1–14, Stand 2026-12-18): Folge 1 hielt 53 % der Zuscha
 6. **Titel**: Behauptung oder Gegensatz, Ergebnis nicht verraten, keine Wiederholung von "Wie kommt das?" in zwei Folgen hintereinander.
 7. **Messen**: In `state/analyse.json` je Folge `engaged_views / views` eintragen (Ziel: über 45 %). Nach 5 Folgen mit Hook 2.0 vergleichen und in `lauf-log/` festhalten, was gewirkt hat.
 
+### Hook 2.0, Anpassung Wochenkontrolle 2026-12-27 (Windsor last_29dT, Folgen 1–18 bewertet, 19/20 zu jung)
+Befund: Bildsystem 2.0 wirkt. Folgen 17+18 halten 60,1 % (engaged/views) gegen 38,4 % bei Folgen 2–16 und holen im Schnitt 1.154 statt 574 Aufrufe. Abos weiter sehr wenig (7 in 18 Folgen), deshalb dort keine Regel aus so kleinen Zahlen.
+8. **Länge höchstens 28 s** (letztes Wort spätestens bei 27 s, Text 55–70 Wörter). Zahlen: Folgen mit ≤ 30 s (15–18) halten 53,2 % und holen Ø 1.041 Aufrufe, 1,2 Abos je 1.000; Folgen mit ≥ 34 s (8–14) halten 37,7 %, Ø 357 Aufrufe, 0,4 Abos je 1.000. Ist die Aufnahme länger als 28 s, vor dem Rendern den Text kürzen (neue Aufnahme nur, wenn der Text vor der Aufnahme schon zu lang war: vorher Wörter zählen).
+9. **Einstieg und Titel im "Dies…"-Muster**: Satz 1 beginnt mit "Dieser/Diese/Dieses" + dem Ding, das im ersten Bild zu sehen ist, + eine unmögliche Eigenschaft ("Dieses Auto fährt vorwärts."). Titel = dieses Ding + Gegensatz + "Warum?" (z. B. "Das Auto fährt vorwärts. Warum drehen die Räder rückwärts?"). Zahlen: Titel/Einstieg im Muster (Folgen 16–18) halten 56,5 %, Ø 1.102 Aufrufe; Titel mit "Wie kommt das?" (9–11) 35,2 %, Ø 230 Aufrufe; Muster "Zahl: Frage?" (2–5, 7, 8, 12–15) 37,2 %, Ø 635. "Wie kommt das?" und "Zahl + Doppelpunkt + Frage" nicht mehr verwenden.
+10. **Themen: sichtbares Alltagsrätsel statt Zähl- oder Größenvergleich.** Schwächste Folgen waren Zählthemen über Körper und Moleküle: Zellen (8) 2 Aufrufe, Herzschläge (9) 22,3 % / 94 Aufrufe, Moleküle (11) 22,3 % / 103 Aufrufe. Solche Themen (DNA-Länge, Zellen, Atome zählen) bleiben zurückgestellt.
+
 ## Monetarisierungs-Risiko (zur Beachtung)
 - Aussagen zu "inauthentic content" und KI-Stimmen stammen aus Blogs, die auf https://support.google.com/youtube/answer/1311392 und https://support.google.com/youtube/answer/14328491 verweisen. Diese beiden offiziellen Seiten sind noch nicht selbst gelesen: bei Gelegenheit prüfen.
 - Als sicher gilt nur: Der Kanal wird als Ganzes geprüft. Gleiches Intro/Outro ist laut den Blogs erlaubt, wenn der Inhalt jeder Folge verschieden ist.
