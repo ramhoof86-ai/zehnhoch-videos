@@ -298,7 +298,7 @@
    "nr": 20,
    "thema": "Warum wirkt der Mond am Horizont so riesig?",
    "titel": "Dieser Mond ist nicht größer geworden. Warum wirkt er so? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-26",
    "quellen": [
     "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
@@ -307,7 +307,18 @@
    "video_id": "8tYcnqW6YKk",
    "link": "https://www.youtube.com/watch?v=8tYcnqW6YKk",
    "dauer": "0:23",
-   "hinweis": "Hochgeladen ~15:20 Uhr, privat mit publish_at 2026-12-26T17:00+01:00 (Upload-Antwort bestaetigt; Windsor-Cache zeigte das Video noch nicht). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links."
+   "hinweis": "Hochgeladen ~15:20 Uhr, privat mit publish_at 2026-12-26T17:00+01:00 (Upload-Antwort bestaetigt; Windsor-Cache zeigte das Video noch nicht). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links. Windsor 2026-12-27: public (published_at 2026-12-26T16:00Z)."
+  },
+  {
+   "nr": 21,
+   "thema": "Warum schwimmt ein Schiff aus Stahl?",
+   "titel": "Diese Schraube sinkt. Warum schwimmt das Schiff aus Stahl? #Shorts",
+   "status": "upload_gestartet",
+   "datum": "2026-12-27",
+   "quellen": [
+    "https://openstax.org/books/college-physics/pages/11-7-archimedes-principle",
+    "https://www.scientificamerican.com/article/bring-science-home-shipping-science/"
+   ]
   }
  ]
 }
