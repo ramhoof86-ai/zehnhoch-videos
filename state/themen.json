@@ -2,50 +2,65 @@
  "regel": "Jedes Thema nur einmal. Ab 2026-12-23: Alltagsrätsel, die jeder kennt und deren Antwort man zeigen kann. Jede Behauptung braucht eine belastbare Quelle; lässt sie sich nicht belegen, Thema überspringen.",
  "vorgemerkt": [
   {
-   "thema": "Warum sieht man Blitze vor dem Donner?",
-   "hook_vorschlag": "Dieser Blitz ist längst vorbei.",
-   "bild": "Gewitter, Schallwelle läuft sichtbar los"
-  },
-  {
-   "thema": "Warum klebt der Duschvorhang am Bein?",
-   "hook_vorschlag": "Dieser Duschvorhang greift dich an.",
-   "bild": "Okto unter der Dusche",
-   "hinweis": "Mehrere Erklärungen im Umlauf; nur belegte nennen."
-  },
-  {
    "thema": "Warum schwimmt ein Schiff aus Stahl?",
-   "hook_vorschlag": "Diese Schraube sinkt. Dieses Schiff nicht.",
-   "bild": "Schraube und Frachter im selben Wasser"
+   "hook_vorschlag": "Diese Schraube sinkt sofort.",
+   "bild": "Schraube und Frachter im selben Wasser",
+   "zweiter_knall": "Okto knüllt das Schiff zur Kugel, gleiches Gewicht, und es sinkt.",
+   "skript": "episodes/folge-21.py",
+   "titel": "Diese Schraube sinkt. Warum schwimmt das Schiff aus Stahl? #Shorts",
+   "quellen": [
+    "https://openstax.org/books/college-physics/pages/11-7-archimedes-principle",
+    "https://www.scientificamerican.com/article/bring-science-home-shipping-science/"
+   ],
+   "hinweis": "2026-12-27: Skript und Bilder fertig, Standbilder geprüft, noch NICHT vertont. Text und Bilder unverändert übernehmen, nur Quellen gegenlesen. 'millionenfach': Frachter mehrere tausend Tonnen gegen Schraube unter 1 kg."
   },
   {
    "thema": "Warum sieht der Löffel im Wasserglas geknickt aus?",
    "hook_vorschlag": "Dieser Löffel ist nicht kaputt.",
    "bild": "Löffel im Glas, Knick an der Wasseroberfläche; Okto zieht ihn heraus, er ist gerade",
-   "hinweis": "Lichtbrechung; Quelle z. B. Lehrbuch/Universitätsseite zur Brechung. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18)."
+   "hinweis": "Lichtbrechung; Quelle z. B. Lehrbuch/Universitätsseite zur Brechung. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18).",
+   "zweiter_knall": "Okto zieht den Löffel heraus: kerzengerade. Wieder hinein: geknickt."
+  },
+  {
+   "thema": "Warum sieht man Blitze vor dem Donner?",
+   "hook_vorschlag": "Dieser Blitz ist längst vorbei.",
+   "bild": "Gewitter, Schallwelle läuft sichtbar los",
+   "zweiter_knall": "Blitz und Donner starten gleichzeitig ein Wettrennen, der Donner bleibt sofort weit zurück."
   },
   {
    "thema": "Warum dreht sich ein gekochtes Ei, ein rohes kaum?",
    "hook_vorschlag": "Dieses Ei weigert sich zu drehen.",
    "bild": "Okto dreht zwei Eier; eins kreiselt, eins eiert und bleibt stehen",
-   "hinweis": "Flüssiges Inneres bremst; belastbare Physik-Quelle nötig. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18)."
+   "hinweis": "Flüssiges Inneres bremst; belastbare Physik-Quelle nötig. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18).",
+   "zweiter_knall": "Okto stoppt das rohe Ei kurz mit einem Arm und lässt los: Es dreht sich von allein weiter."
   },
   {
    "thema": "Warum beschlägt der Spiegel nach dem Duschen?",
    "hook_vorschlag": "Dieser Spiegel wird plötzlich blind.",
    "bild": "Okto duscht, Spiegel wird weiß, Tröpfchen im Zoom",
-   "hinweis": "Taupunkt/Kondensation; Quelle z. B. DWD oder Lehrbuch. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18)."
+   "hinweis": "Taupunkt/Kondensation; Quelle z. B. DWD oder Lehrbuch. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18).",
+   "zweiter_knall": "Okto föhnt eine Stelle warm: Genau dort bleibt der Spiegel klar (nur mit Beleg)."
   },
   {
    "thema": "Warum ist ein Flug nach Osten oft schneller als zurück?",
    "hook_vorschlag": "Dieses Flugzeug kommt eine Stunde früher an.",
    "bild": "Zwei Flugzeuge, eins reitet auf einem breiten Windband",
-   "hinweis": "Jetstream; Quelle NOAA/DWD, Zeitersparnis nur als 'oft bis zu' mit Beleg. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18)."
+   "hinweis": "Jetstream; Quelle NOAA/DWD, Zeitersparnis nur als 'oft bis zu' mit Beleg. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18).",
+   "zweiter_knall": "Gleiches Flugzeug, gleiche Strecke, umgedreht: Jetzt kommt es viel später an."
   },
   {
    "thema": "Warum ist der Himmel blau, aber das Abendrot rot?",
    "hook_vorschlag": "Dieser Himmel wechselt die Farbe.",
    "bild": "Sonnenstrahl als Ballwurf durch Luftteilchen, blaue Kugeln prallen ab",
-   "hinweis": "Rayleigh-Streuung; Quelle NASA/NOAA. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18)."
+   "hinweis": "Rayleigh-Streuung; Quelle NASA/NOAA. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18).",
+   "zweiter_knall": "Dieselbe Sonne, dasselbe Licht: Okto dreht die Erde ein Stück, und alles wird rot."
+  },
+  {
+   "thema": "Warum klebt der Duschvorhang am Bein?",
+   "hook_vorschlag": "Dieser Duschvorhang greift dich an.",
+   "bild": "Okto unter der Dusche",
+   "hinweis": "Mehrere Erklärungen im Umlauf; nur belegte nennen.",
+   "zweiter_knall": "Okto stellt das Wasser ab: Der Vorhang lässt sofort los."
   }
  ],
  "verbraucht": [

@@ -10,7 +10,7 @@ Geht allen älteren Angaben zu Bild, Szenentypen, Themen und Schlusssatz in dies
 **Feste:** Einträge unter `feste` in `state/themen.json` gehören zu genau einem Datum: an diesem Tag verwenden (Skript nach `episodes/folge-NN.py` kopieren), sonst nie. Der 25.12.2026 hat dafür eine eigene einmalige Aufgabe.
 
 **Bild:**
-- Jede Folge ist ein eigenes Python-Skript `episodes/folge-NN.py` mit eigens gezeichneten Szenen. Vorlage: `episodes/folge-17.py`, Bausteine: `tools/szene.py`. Die Typen counter, cards, bars, timeline, board aus `render.py` NICHT mehr verwenden (render.py liefert nur noch Zeitplanung und Ton).
+- Jede Folge ist ein eigenes Python-Skript `episodes/folge-NN.py` mit eigens gezeichneten Szenen. Vorlage: `episodes/folge-21.py` (auch `folge-17.py`), Bausteine: `tools/szene.py`. Die Typen counter, cards, bars, timeline, board aus `render.py` NICHT mehr verwenden (render.py liefert nur noch Zeitplanung und Ton).
 - Stil: bunter Comic, knallige Neonfarben, dicke dunkle Kontur (TINTE), Rasterpunkte, schräge fette Schrift mit Kontur. Jede Szene hat eine andere Grundfarbe.
 - Szene 1 zeigt ab Bild 1 das Rätsel selbst, groß und in Bewegung. Kein Titelbild, kein Logo.
 - Keine Textkästen, keine Tabellen, keine Balken. Höchstens EIN Comic-Wort pro Szene ("DANEBEN!"), höchstens 12 Zeichen bei Größe 112. Wörter NACH `zoom()` setzen, sonst werden sie abgeschnitten.
@@ -20,6 +20,8 @@ Geht allen älteren Angaben zu Bild, Szenentypen, Themen und Schlusssatz in dies
 - Jede Folge neue Zeichnungen und ein neuer Aufbau; nicht nur Wörter in folge-17.py austauschen.
 
 **Text (geändert 2026-12-27, Wochenkontrolle, Zahlen in WACHSTUM.md Hook 2.0 Regel 8–10):** 55–70 Wörter, 9–11 kurze Sätze, gesprochen höchstens 28 s. Satz 1 höchstens 6 Wörter und beginnt mit "Dieser/Diese/Dieses" + dem Ding im ersten Bild, Satz 2 der Widerspruch. Titel: das Ding + Gegensatz + "Warum?" + ` #Shorts`; nie "Wie kommt das?". Letzter Satz: "Folge mir für mehr Rätsel." Zahlwörter ausschreiben und in `ZEIGE` die Ziffer für den Untertitel hinterlegen. SAETZE im Skript = gesprochener Text, Wort für Wort.
+
+**Aufbau (Pflicht ab 2026-12-27, WACHSTUM.md Regel 11):** Satz 1–3 Rätsel, Satz 4–5 "zweiter Knall" (sichtbares Experiment mit neuer Überraschung, Feld `zweiter_knall` in `state/themen.json`; nur, wenn es belegt und physikalisch richtig ist, sonst ein anderes), Satz 6–8 genau eine Ursache, Satz 9–10 Schleife zum Anfang, dann Schlusssatz. Beste Vorlage: `episodes/folge-21.py`.
 
 **Ablauf (ersetzt Schritt 5 und 7, Rest bleibt):**
 0. **Hat der Eintrag in `state/themen.json` ein Feld `fertig`, ist das Video schon vertont, gerendert und geprüft:** KEINE neue Aufnahme, KEIN neues Rendern (kostet Credits). Mit `creative_get_flow_run_status` (flow_id, session_ids=[session_id]) die frische `content_url` von `generation_id` holen und diese hochladen (Schritt 9). Ist sie nicht mehr abrufbar: nur den Knoten `knoten` mit `creative_run_flow_nodes` neu laufen lassen.
