@@ -2,19 +2,6 @@
  "regel": "Jedes Thema nur einmal. Ab 2026-12-23: Alltagsrätsel, die jeder kennt und deren Antwort man zeigen kann. Jede Behauptung braucht eine belastbare Quelle; lässt sie sich nicht belegen, Thema überspringen.",
  "vorgemerkt": [
   {
-   "thema": "Warum schwimmt ein Schiff aus Stahl?",
-   "hook_vorschlag": "Diese Schraube sinkt sofort.",
-   "bild": "Schraube und Frachter im selben Wasser",
-   "zweiter_knall": "Okto knüllt das Schiff zur Kugel, gleiches Gewicht, und es sinkt.",
-   "skript": "episodes/folge-21.py",
-   "titel": "Diese Schraube sinkt. Warum schwimmt das Schiff aus Stahl? #Shorts",
-   "quellen": [
-    "https://openstax.org/books/college-physics/pages/11-7-archimedes-principle",
-    "https://www.scientificamerican.com/article/bring-science-home-shipping-science/"
-   ],
-   "hinweis": "2026-12-27: Skript und Bilder fertig, Standbilder geprüft, noch NICHT vertont. Text und Bilder unverändert übernehmen, nur Quellen gegenlesen. 'millionenfach': Frachter mehrere tausend Tonnen gegen Schraube unter 1 kg."
-  },
-  {
    "thema": "Warum sieht der Löffel im Wasserglas geknickt aus?",
    "hook_vorschlag": "Dieser Löffel ist nicht kaputt.",
    "bild": "Löffel im Glas, Knick an der Wasseroberfläche; Okto zieht ihn heraus, er ist gerade",
@@ -82,7 +69,8 @@
   "Warum drehen sich Räder im Film rückwärts?",
   "Warum leuchten Rentieraugen an Weihnachten blau?",
   "Warum riecht Weihnachten nach Kindheit?",
-  "Warum wirkt der Mond am Horizont so riesig?"
+  "Warum wirkt der Mond am Horizont so riesig?",
+  "Warum schwimmt ein Schiff aus Stahl?"
  ],
  "zurueckgestellt": [
   {

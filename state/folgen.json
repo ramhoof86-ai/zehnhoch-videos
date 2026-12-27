@@ -313,12 +313,16 @@
    "nr": 21,
    "thema": "Warum schwimmt ein Schiff aus Stahl?",
    "titel": "Diese Schraube sinkt. Warum schwimmt das Schiff aus Stahl? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-27",
    "quellen": [
     "https://openstax.org/books/college-physics/pages/11-7-archimedes-principle",
     "https://www.scientificamerican.com/article/bring-science-home-shipping-science/"
-   ]
+   ],
+   "video_id": "hNYd6QtLIJw",
+   "link": "https://www.youtube.com/watch?v=hNYd6QtLIJw",
+   "dauer": "0:25",
+   "hinweis": "Hochgeladen ~15:12 Uhr, privat mit publish_at 2026-12-27T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links."
   }
  ]
 }
