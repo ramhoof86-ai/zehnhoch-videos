@@ -328,7 +328,7 @@
    "nr": 22,
    "thema": "Warum sieht der Löffel im Wasserglas geknickt aus?",
    "titel": "Dieser Löffel ist gerade. Warum sieht er geknickt aus? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-28",
    "dauer": "0:23",
    "quellen": [
@@ -336,7 +336,10 @@
     "https://www.amnh.org/explore/ology/physics/see-the-light2/refraction",
     "https://physicslabs.colorado.edu/demos/optics/geometrical-optics/refraction-from-flat-surfaces/ruler-in-water/",
     "https://www.physics.unlv.edu/~jeffery/astro/optics/refraction_water.html"
-   ]
+   ],
+   "video_id": "PUeOtbYV8Us",
+   "link": "https://www.youtube.com/watch?v=PUeOtbYV8Us",
+   "hinweis": "Hochgeladen ~15:14 Uhr, privat mit publish_at 2026-12-28T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links."
   }
  ]
 }

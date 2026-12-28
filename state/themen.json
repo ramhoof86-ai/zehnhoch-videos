@@ -2,13 +2,6 @@
  "regel": "Jedes Thema nur einmal. Ab 2026-12-23: Alltagsrätsel, die jeder kennt und deren Antwort man zeigen kann. Jede Behauptung braucht eine belastbare Quelle; lässt sie sich nicht belegen, Thema überspringen.",
  "vorgemerkt": [
   {
-   "thema": "Warum sieht der Löffel im Wasserglas geknickt aus?",
-   "hook_vorschlag": "Dieser Löffel ist nicht kaputt.",
-   "bild": "Löffel im Glas, Knick an der Wasseroberfläche; Okto zieht ihn heraus, er ist gerade",
-   "hinweis": "Lichtbrechung; Quelle z. B. Lehrbuch/Universitätsseite zur Brechung. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18).",
-   "zweiter_knall": "Okto zieht den Löffel heraus: kerzengerade. Wieder hinein: geknickt."
-  },
-  {
    "thema": "Warum sieht man Blitze vor dem Donner?",
    "hook_vorschlag": "Dieser Blitz ist längst vorbei.",
    "bild": "Gewitter, Schallwelle läuft sichtbar los",
@@ -70,7 +63,8 @@
   "Warum leuchten Rentieraugen an Weihnachten blau?",
   "Warum riecht Weihnachten nach Kindheit?",
   "Warum wirkt der Mond am Horizont so riesig?",
-  "Warum schwimmt ein Schiff aus Stahl?"
+  "Warum schwimmt ein Schiff aus Stahl?",
+  "Warum sieht der Löffel im Wasserglas geknickt aus?"
  ],
  "zurueckgestellt": [
   {
