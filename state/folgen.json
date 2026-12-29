@@ -345,13 +345,16 @@
    "nr": 23,
    "thema": "Warum sieht man Blitze vor dem Donner?",
    "titel": "Dieser Blitz ist längst vorbei. Warum donnert es erst jetzt? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-29",
    "dauer": "0:24",
    "quellen": [
     "https://www.noaa.gov/jetstream/lightning/sound-of-thunder/learning-lesson-determining-distance-to-thunderstorm",
     "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/how-far-away-lightning"
-   ]
+   ],
+   "video_id": "xnJDpdxL5As",
+   "link": "https://www.youtube.com/watch?v=xnJDpdxL5As",
+   "hinweis": "Hochgeladen ~15:14 Uhr, privat mit publish_at 2026-12-29T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links."
   }
  ]
 }
