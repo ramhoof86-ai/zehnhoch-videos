@@ -345,7 +345,7 @@
    "nr": 23,
    "thema": "Warum sieht man Blitze vor dem Donner?",
    "titel": "Dieser Blitz ist längst vorbei. Warum donnert es erst jetzt? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-29",
    "dauer": "0:24",
    "quellen": [
@@ -354,7 +354,21 @@
    ],
    "video_id": "xnJDpdxL5As",
    "link": "https://www.youtube.com/watch?v=xnJDpdxL5As",
-   "hinweis": "Hochgeladen ~15:14 Uhr, privat mit publish_at 2026-12-29T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links."
+   "hinweis": "Hochgeladen ~15:14 Uhr, privat mit publish_at 2026-12-29T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links. Windsor 2026-12-30: public (published_at 2026-12-29T16:00Z)."
+  },
+  {
+   "nr": 24,
+   "thema": "Warum dreht sich ein gekochtes Ei, ein rohes kaum?",
+   "titel": "Dieses Ei dreht sich kaum. Warum kreiselt das andere? #Shorts",
+   "status": "upload_gestartet",
+   "datum": "2026-12-30",
+   "dauer": "0:24",
+   "quellen": [
+    "https://www.scienceworld.ca/resource/egg-spinning/",
+    "https://van.physics.illinois.edu/ask/listing/609",
+    "https://www.sciencebuddies.org/stem-activities/egg-cooked-raw"
+   ],
+   "hinweis": "Upload gestartet ~15:17 Uhr, privat mit publish_at 2026-12-30T17:00+01:00."
   }
  ]
 }
