@@ -1,5 +1,14 @@
 # Zehnhoch: Ablauf eines täglichen Laufs
 
+## BILDSYSTEM 2.1 – PFLICHT AB 2026-12-30 (Auftraggeber im Chat: "Du sollst die Videos besser machen")
+Ergänzt Bildsystem 2.0 und geht ihm bei Widerspruch vor. Anlass: Folge 23 (Blitz/Donner) hielt nur 47,3 % der Wiedergabedauer und stand nach 16 h bei 489 Aufrufen (Rang 8 von 10), Folge 22 (Löffel) hielt 57,6 % bei 1.055 Aufrufen nach 40 h (Studio-Screenshot 2026-12-30; Zeiträume nicht gleich lang, die Haltequote ist aber klar niedriger). Ursachen sind Vermutungen aus dem Vergleich der Szenen, nicht belegt:
+1. **Das Rätsel bleibt von Sekunde 0 bis zum letzten Satz im Bild.** Nichts Wesentliches verblasst oder verschwindet in den ersten 3 s (Folge 23: Blitz nach 0,5 s ausgeblendet, danach leere Wolke). Die Hauptfigur des ersten Bildes ist in Szene 1 und im Schlussbild gleich groß und gleich hell.
+2. **Zweiter Knall = Okto macht es sichtbar mit einem Alltagsgegenstand** (Löffel raus und rein, Schraube und Schiff), KEIN Diagramm. Keine Wettlauf-Bahnen, Balken, Pfeile oder Zähl-Sterne als Hauptbild. Okto greift den Gegenstand an und der Gegenstand verändert sich vor den Augen.
+3. **Vorschaubild:** Das Bild bei 0,3 s ist das Vorschaubild und muss allein verständlich sein: großes Ding, eine Figur, kein Text außer dem Comic-Wort. Vor dem Upload `bild-00.xx.png` bei 0,3 s ansehen; ist es schwach, Szene 1 umbauen.
+4. **Themen:** nur Dinge, die man in der Hand hat oder täglich sieht (Löffel, Schiff, Mond, Räder), nicht Wetter/Abstraktes. Ein Thema, das jeder schon als "Faustregel" kennt (Sekunden zählen), nur nehmen, wenn die Überraschung woanders liegt.
+5. **Prüfung vor dem Upload zusätzlich:** Kontrollbogen aus dem fertig gerenderten Video (nicht nur lokale Probe) und Wert "Szene 1 ab Bild 1 zeigt das Rätsel in Bewegung" abhaken; Ergebnis in `lauf-log/`.
+6. **Messen:** Im nächsten Lauf per Windsor (oder Studio-Zahlen des Auftraggebers) Haltequote und Aufrufe von Folge 22 und 23 vergleichen, in `state/analyse.json` eintragen. Hilft 2.1 nicht (Haltequote unter 50 %), ehrlich melden und weiter ändern.
+
 ## BILDSYSTEM 2.0 – PFLICHT AB 2026-12-23 (Auftraggeber im Chat: "Benutze alles weiter so, aber ändere die Videos")
 Geht allen älteren Angaben zu Bild, Szenentypen, Themen und Schlusssatz in dieser Datei, in WACHSTUM.md und im Aufgabentext vor. Unverändert bleiben: Stimme, Uhrzeiten, Veröffentlichung, Credits-, Quellen- und Affiliate-Regeln. Gilt für die Shorts; Langvideos sind seit 2026-12-23 ausgesetzt.
 
