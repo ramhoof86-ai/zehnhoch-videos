@@ -360,7 +360,7 @@
    "nr": 24,
    "thema": "Warum dreht sich ein gekochtes Ei, ein rohes kaum?",
    "titel": "Dieses Ei dreht sich kaum. Warum kreiselt das andere? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2026-12-30",
    "dauer": "0:24",
    "quellen": [
@@ -368,7 +368,9 @@
     "https://van.physics.illinois.edu/ask/listing/609",
     "https://www.sciencebuddies.org/stem-activities/egg-cooked-raw"
    ],
-   "hinweis": "Upload gestartet ~15:17 Uhr, privat mit publish_at 2026-12-30T17:00+01:00."
+   "hinweis": "Hochgeladen ~15:20 Uhr, privat mit publish_at 2026-12-30T17:00+01:00 (Upload-Antwort bestaetigt; Windsor-Cache zeigte das Video noch nicht). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links.",
+   "video_id": "s_pgOSyyCRc",
+   "link": "https://www.youtube.com/watch?v=s_pgOSyyCRc"
   }
  ]
 }

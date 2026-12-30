@@ -2,13 +2,6 @@
  "regel": "Jedes Thema nur einmal. Ab 2026-12-23: Alltagsrätsel, die jeder kennt und deren Antwort man zeigen kann. Jede Behauptung braucht eine belastbare Quelle; lässt sie sich nicht belegen, Thema überspringen.",
  "vorgemerkt": [
   {
-   "thema": "Warum dreht sich ein gekochtes Ei, ein rohes kaum?",
-   "hook_vorschlag": "Dieses Ei weigert sich zu drehen.",
-   "bild": "Okto dreht zwei Eier; eins kreiselt, eins eiert und bleibt stehen",
-   "hinweis": "Flüssiges Inneres bremst; belastbare Physik-Quelle nötig. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18).",
-   "zweiter_knall": "Okto stoppt das rohe Ei kurz mit einem Arm und lässt los: Es dreht sich von allein weiter."
-  },
-  {
    "thema": "Warum beschlägt der Spiegel nach dem Duschen?",
    "hook_vorschlag": "Dieser Spiegel wird plötzlich blind.",
    "bild": "Okto duscht, Spiegel wird weiß, Tröpfchen im Zoom",
@@ -59,7 +52,8 @@
   "Warum wirkt der Mond am Horizont so riesig?",
   "Warum schwimmt ein Schiff aus Stahl?",
   "Warum sieht der Löffel im Wasserglas geknickt aus?",
-  "Warum sieht man Blitze vor dem Donner?"
+  "Warum sieht man Blitze vor dem Donner?",
+  "Warum dreht sich ein gekochtes Ei, ein rohes kaum?"
  ],
  "zurueckgestellt": [
   {
