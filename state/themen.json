@@ -2,13 +2,6 @@
  "regel": "Jedes Thema nur einmal. Ab 2026-12-23: Alltagsrätsel, die jeder kennt und deren Antwort man zeigen kann. Jede Behauptung braucht eine belastbare Quelle; lässt sie sich nicht belegen, Thema überspringen.",
  "vorgemerkt": [
   {
-   "thema": "Warum beschlägt der Spiegel nach dem Duschen?",
-   "hook_vorschlag": "Dieser Spiegel wird plötzlich blind.",
-   "bild": "Okto duscht, Spiegel wird weiß, Tröpfchen im Zoom",
-   "hinweis": "Taupunkt/Kondensation; Quelle z. B. DWD oder Lehrbuch. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18).",
-   "zweiter_knall": "Okto föhnt eine Stelle warm: Genau dort bleibt der Spiegel klar (nur mit Beleg)."
-  },
-  {
    "thema": "Warum ist ein Flug nach Osten oft schneller als zurück?",
    "hook_vorschlag": "Dieses Flugzeug kommt eine Stunde früher an.",
    "bild": "Zwei Flugzeuge, eins reitet auf einem breiten Windband",
@@ -53,7 +46,8 @@
   "Warum schwimmt ein Schiff aus Stahl?",
   "Warum sieht der Löffel im Wasserglas geknickt aus?",
   "Warum sieht man Blitze vor dem Donner?",
-  "Warum dreht sich ein gekochtes Ei, ein rohes kaum?"
+  "Warum dreht sich ein gekochtes Ei, ein rohes kaum?",
+  "Warum beschlägt der Spiegel nach dem Duschen?"
  ],
  "zurueckgestellt": [
   {
