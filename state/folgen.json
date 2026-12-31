@@ -371,6 +371,18 @@
    "hinweis": "Hochgeladen ~15:20 Uhr, privat mit publish_at 2026-12-30T17:00+01:00 (Upload-Antwort bestaetigt; Windsor-Cache zeigte das Video noch nicht). Naechster Lauf prueft Sichtbarkeit. Keine Amazon-Links.",
    "video_id": "s_pgOSyyCRc",
    "link": "https://www.youtube.com/watch?v=s_pgOSyyCRc"
+  },
+  {
+   "nr": 25,
+   "thema": "Warum beschlägt der Spiegel nach dem Duschen?",
+   "titel": "Dieser Spiegel wird blind. Warum beschlägt er nach dem Duschen? #Shorts",
+   "status": "upload_gestartet",
+   "datum": "2026-12-31",
+   "quellen": [
+    "https://www.sanier.de/wissen/wasserdampfkondensation",
+    "https://www.t-online.de/heim-garten/wohnen/id_76139798/tipps-gegen-beschlagenen-spiegel-im-badezimmer.html",
+    "https://studyflix.de/physik/taupunkt-5144"
+   ]
   }
  ]
 }
