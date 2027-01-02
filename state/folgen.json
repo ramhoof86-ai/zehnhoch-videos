@@ -387,6 +387,19 @@
    "link": "https://www.youtube.com/watch?v=Mnfp9MgKnTg",
    "dauer": "0:23",
    "hinweis": "Hochgeladen ~15:17 Uhr, privat mit publish_at 2026-12-31T17:00+01:00 (Upload-Antwort bestaetigt). Keine Amazon-Links. Naechster Lauf prueft Sichtbarkeit."
+  },
+  {
+   "nr": 26,
+   "thema": "Warum ist der Himmel blau, aber das Abendrot rot?",
+   "titel": "Dieser Himmel ist blau. Warum ist er abends rot? #Shorts",
+   "status": "upload_gestartet",
+   "datum": "2027-01-02",
+   "dauer": "0:25",
+   "quellen": [
+    "https://www.scientificamerican.com/article/sunset-colors-in-a-glass/",
+    "https://scied.ucar.edu/kids/sky-wonders/colors-sky",
+    "https://cimss.ssec.wisc.edu/wxwise/bluesky.html"
+   ]
   }
  ]
 }
