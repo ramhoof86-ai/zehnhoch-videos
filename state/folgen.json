@@ -360,7 +360,7 @@
    "nr": 24,
    "thema": "Warum dreht sich ein gekochtes Ei, ein rohes kaum?",
    "titel": "Dieses Ei dreht sich kaum. Warum kreiselt das andere? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-30",
    "dauer": "0:24",
    "quellen": [
@@ -376,7 +376,7 @@
    "nr": 25,
    "thema": "Warum beschlägt der Spiegel nach dem Duschen?",
    "titel": "Dieser Spiegel wird blind. Warum beschlägt er nach dem Duschen? #Shorts",
-   "status": "eingeplant",
+   "status": "oeffentlich",
    "datum": "2026-12-31",
    "quellen": [
     "https://www.sanier.de/wissen/wasserdampfkondensation",
@@ -392,14 +392,17 @@
    "nr": 26,
    "thema": "Warum ist der Himmel blau, aber das Abendrot rot?",
    "titel": "Dieser Himmel ist blau. Warum ist er abends rot? #Shorts",
-   "status": "upload_gestartet",
+   "status": "eingeplant",
    "datum": "2027-01-02",
    "dauer": "0:25",
    "quellen": [
     "https://www.scientificamerican.com/article/sunset-colors-in-a-glass/",
     "https://scied.ucar.edu/kids/sky-wonders/colors-sky",
     "https://cimss.ssec.wisc.edu/wxwise/bluesky.html"
-   ]
+   ],
+   "video_id": "fW7FCfrpgTE",
+   "link": "https://www.youtube.com/watch?v=fW7FCfrpgTE",
+   "hinweis": "Hochgeladen ~15:12 Uhr, privat mit publish_at 2027-01-02T17:00+01:00 (Upload-Antwort bestaetigt). Naechster Lauf prueft Sichtbarkeit."
   }
  ]
 }

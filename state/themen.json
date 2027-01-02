@@ -9,13 +9,6 @@
    "zweiter_knall": "Gleiches Flugzeug, gleiche Strecke, umgedreht: Jetzt kommt es viel später an."
   },
   {
-   "thema": "Warum ist der Himmel blau, aber das Abendrot rot?",
-   "hook_vorschlag": "Dieser Himmel wechselt die Farbe.",
-   "bild": "Sonnenstrahl als Ballwurf durch Luftteilchen, blaue Kugeln prallen ab",
-   "hinweis": "Rayleigh-Streuung; Quelle NASA/NOAA. Vorgemerkt 2026-12-27 (Wochenkontrolle, Muster der besten Folgen 16–18).",
-   "zweiter_knall": "Dieselbe Sonne, dasselbe Licht: Okto dreht die Erde ein Stück, und alles wird rot."
-  },
-  {
    "thema": "Warum klebt der Duschvorhang am Bein?",
    "hook_vorschlag": "Dieser Duschvorhang greift dich an.",
    "bild": "Okto unter der Dusche",
@@ -47,7 +40,8 @@
   "Warum sieht der Löffel im Wasserglas geknickt aus?",
   "Warum sieht man Blitze vor dem Donner?",
   "Warum dreht sich ein gekochtes Ei, ein rohes kaum?",
-  "Warum beschlägt der Spiegel nach dem Duschen?"
+  "Warum beschlägt der Spiegel nach dem Duschen?",
+  "Warum ist der Himmel blau, aber das Abendrot rot?"
  ],
  "zurueckgestellt": [
   {
